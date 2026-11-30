@@ -78407,6 +78407,77 @@ As affiliate volumes increase, so do compliance requirements. Operators are audi
     metaDescription: "Affiliate platforms report record recruitment spend and CPA rate increases as iGaming operators compete aggressively for holiday player signups.",
     likes: 9,
     comments: [],
+  },
+
+  {
+    id: "1622",
+    slug: "igaming-dach-vienna-december-2026",
+    language: "en",
+    translationGroupId: "tg-1622",
+    title: "iGaming DACH Summit, Lottery CX Summit & AI in iGaming Summit Converge in Vienna This Week",
+    excerpt: "Three co-located events bring together regulators, operators, and AI innovators at Vienna's Eurostars Grand Hotel Wien on December 3–4, with BetConstruct AI among exhibitors showcasing AI tools tailored for the DACH market.",
+    content: `Vienna is set to become the centre of the iGaming world this week as three industry summits convene simultaneously at the Eurostars Grand Hotel Wien. The 3rd annual iGaming DACH Summit, the 3rd annual Lottery CX Summit, and the inaugural AI in iGaming Summit run across December 3–4, 2026, offering delegates access to dual conference streams, senior regulators, and a flagship awards evening.
+
+## A Turning Point for the DACH Market
+
+The iGaming DACH Summit opens Thursday morning with an address from Gustav Trefil, Senior Legal Expert at the Federal Ministry of Finance (Austria), who will set out the regulatory landscape across the German-speaking region. The session, titled "The DACH Market at a Turning Point: Regulation, Reform, and the Road Ahead," arrives as Germany continues refining its online gambling framework and Austria faces pressure from operators seeking clearer licensing pathways.
+
+Day one continues with panel discussions on affordability and player protection—comparing approaches to financial risk monitoring and proportional intervention—and a session on the black market challenge, examining whether regulation can outpace illegal gambling activity in channelling players toward licensed operators.
+
+## Lottery Sector Navigates Digital Shift
+
+Running concurrently, the Lottery CX Summit opens with a keynote from Mag. Stefanie Bardach of SHMP Schwartz Huber-Medek Partner Rechtsanwälte GmbH, who will draw on historical data to examine lottery's resilience during economic downturns—an increasingly relevant topic given inflationary pressures across European consumer markets.
+
+Further sessions tackle the future of retail lottery distribution and the role of performance marketing and affiliate channels for state-licensed lottery operators, as the sector balances land-based margins against accelerating digital migration.
+
+## Awards Evening Closes Day One
+
+Thursday evening brings the "Coolest" iGaming Welcoming and Awards Evening, an informal networking reception recognising thought leadership, regulatory excellence, and operational innovation across the industry.
+
+## AI in iGaming Summit Launches Friday
+
+Day two introduces the inaugural AI in iGaming Summit, chaired by Jochen Biewer, Managing Director at Chevron Group. His opening keynote—"The AI-Native iGaming Operator: What Changes Next?"—will examine how leading businesses are embedding AI across growth, operations, customer experience, and risk management ahead of 2027.
+
+Further sessions cover player behaviour prediction for next-best-action personalisation and, from Alexandru Popescu, Chief Product Officer at Diger, the practical deployment of agentic AI within iGaming workflows.
+
+The iGaming DACH programme on day two explores duty-of-care segmentation, the evidence base for player protection regulation, and the emerging regulatory status of prediction markets and sweepstakes in the DACH region.
+
+## BetConstruct AI on DACH Adoption
+
+Ahead of the event, Gor Mnatsakanyan, Regional Director at BetConstruct AI, described the company's approach to the market. He noted that DACH operators tend to treat AI as a compliance and operational efficiency tool first, rather than a commercial growth lever—a contrast to some other European markets.
+
+"The biggest difference is that operators in Germany and Austria approach AI more cautiously and from a compliance and operational efficiency perspective," Mnatsakanyan said, adding that this reflects a need for trust and regulatory compatibility before scaling AI for marketing and retention.
+
+BetConstruct's current suite for the DACH market spans Umbrella AI for responsible gambling monitoring, Betting Mate for sportsbook personalisation, an AI-powered CRM platform, and Hoory AI for customer support automation. Mnatsakanyan and colleagues will be available for executive meetings and live demos across both days.
+
+## Registration
+
+Delegates can register for the iGaming DACH Summit at eventus-international.com/igaming-dach, the Lottery CX Summit at eventus-international.com/lottery-cx, and the AI in iGaming Summit at eventus-international.com/ai-in-igaming. All three events are covered under a single ticket.`,
+    featuredImage: "/images/articles/igaming-dach-vienna-december-2026.jpg",
+    author: AUTHORS[0],
+    publishedAt: "2026-11-30T08:30:00Z",
+    category: "conferences-events",
+    tags: [
+      { id: "t12273", label: "iGaming DACH Summit", slug: "igaming-dach-summit" },
+      { id: "t12274", label: "Lottery CX Summit", slug: "lottery-cx-summit" },
+      { id: "t12275", label: "AI in iGaming Summit", slug: "ai-in-igaming-summit" },
+      { id: "t12276", label: "Vienna", slug: "vienna" },
+      { id: "t12277", label: "Eventus International", slug: "eventus-international" },
+      { id: "t12278", label: "DACH regulation", slug: "dach-regulation" },
+      { id: "t12279", label: "BetConstruct AI", slug: "betconstruct-ai" },
+      { id: "t12280", label: "player protection", slug: "player-protection" },
+      { id: "t12281", label: "responsible gambling", slug: "responsible-gambling" },
+      { id: "t12282", label: "AI iGaming", slug: "ai-igaming" },
+    ],
+    sourceName: "Eventus International",
+    sourceUrl: "https://www.eventus-international.com/igaming-dach",
+    featured: true,
+    trending: true,
+    sponsored: false,
+    seoTitle: "iGaming DACH Summit, Lottery CX & AI in iGaming Summit Vienna December 2026 | iGaming Pulse",
+    metaDescription: "Three co-located summits converge in Vienna December 3–4: iGaming DACH Summit, Lottery CX Summit, and the inaugural AI in iGaming Summit at Eurostars Grand Hotel Wien.",
+    likes: 4,
+    comments: [],
   }
 ];
 
