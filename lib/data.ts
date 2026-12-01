@@ -79269,6 +79269,477 @@ As casinos continue building heritage narratives around their properties and fou
     metaDescription: "Researchers challenge the decades-old claim that Benny Binion introduced Las Vegas's first carpeted casino.",
     likes: 21,
     comments: [],
+  },
+
+  {
+    id: "1638",
+    slug: "pointsbet-canada-brett-jackman-general-manager-2026",
+    language: "en",
+    translationGroupId: "tg-1638",
+    title: "PointsBet Canada Names Brett Jackman as GM Ahead of Alberta Launch 2026",
+    excerpt: "PointsBet Canada appoints Brett Jackman as general manager as it readies expansion into Alberta's regulated betting market.",
+    content: `## PointsBet Canada Installs Jackman as New General Manager
+
+PointsBet Canada has named Brett Jackman as general manager, effective immediately, the operator announced on November 30. Jackman replaces outgoing general manager Scott Vanderwel in the leadership role overseeing the company's Canadian operations.
+
+The appointment coincides with PointsBet's expansion strategy across Canada, particularly its planned market entry into Alberta, where sports betting regulation has begun to open following years of federal and provincial negotiations.
+
+## Timing the Alberta Push
+
+Alberta's regulated sports betting market represents a material growth opportunity for licensed operators, with multiple provincial licenses becoming available as the province implements its betting regulatory framework. PointsBet's move to elevate its Canadian leadership underscores the company's commitment to capturing early-mover advantage in the province.
+
+The sportsbook operator has been active in Ontario and other provinces where regulation permits, but Alberta's emergence as a fresh regulated market makes leadership depth essential. Jackman's appointment signals PointsBet's intent to execute a coordinated expansion across multiple Canadian jurisdictions.
+
+## What This Means
+
+Operator leadership changes in regulated markets often precede major product launches or geographic expansion. The timing of Jackman's appointment—paired with PointsBet's Alberta strategy—suggests the company is positioning for accelerated growth in one of Canada's larger provincial markets.
+
+For competing operators and provincial regulators, the move reinforces that Canada's fragmented provincial betting landscape continues to attract international sportsbook operators willing to invest in localized management and compliance infrastructure.`,
+    featuredImage: "/images/articles/pointsbet-canada-brett-jackman-general-manager-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-11-30T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t12414", label: "PointsBet", slug: "pointsbet" },
+      { id: "t12415", label: "Canada", slug: "canada" },
+      { id: "t12416", label: "sportsbook", slug: "sportsbook" },
+      { id: "t12417", label: "Alberta", slug: "alberta" },
+      { id: "t12418", label: "expansion", slug: "expansion" },
+      { id: "t12419", label: "leadership", slug: "leadership" },
+      { id: "t12420", label: "general manager", slug: "general-manager" },
+      { id: "t12421", label: "regulated market", slug: "regulated-market" },
+      { id: "t12422", label: "sports betting", slug: "sports-betting" },
+      { id: "t12423", label: "provincial regulation", slug: "provincial-regulation" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "PointsBet Canada Names Brett Jackman as GM Ahead of Alberta Launch 2026 | iGaming Pulse",
+    metaDescription: "PointsBet Canada appoints Brett Jackman as general manager as it readies expansion into Alberta's regulated betting market.",
+    likes: 22,
+    comments: [],
+  },
+
+  {
+    id: "1639",
+    slug: "betblocker-survey-unlicensed-gambling-users-skip-checks-2026",
+    language: "en",
+    translationGroupId: "tg-1639",
+    title: "Survey: 40% of Unlicensed Gamblers Skip License Verification Checks 2026",
+    excerpt: "BetBlocker survey finds 40% of unlicensed gambling users bypass license verification, with many migrating from regulated sites post-GAMSTOP enrollment.",
+    content: `## Nearly Half of Unlicensed Gamblers Skip License Checks, BetBlocker Data Shows
+
+A new survey from BetBlocker, the UK's prominent illegal gambling blocking tool, has revealed that approximately 40 percent of people using unlicensed gambling sites do not verify operator licensing before placing wagers. The finding underscores a significant consumer protection gap in the UK's online gambling market.
+
+More troubling still: the survey indicates that the majority of unlicensed users initially registered with UK-licensed operators, but subsequently migrated to unregulated alternatives after enrolling in GAMSTOP, the UK's national self-exclusion register.
+
+## The GAMSTOP Migration Problem
+
+The data suggests an unintended consequence of the UK's self-exclusion system. Players who register with GAMSTOP to restrict access to licensed operators may face limited options for continued gambling activity—leading some toward illegal sites rather than away from gambling entirely.
+
+This pattern challenges the assumption that self-exclusion acts as a full off-ramp from online wagering. For a subset of users, it appears to function as a redirect toward unregulated, and potentially riskier, platforms.
+
+The license verification finding is equally concerning. If 40 percent of unlicensed users do not check licensing status, basic consumer due diligence is breaking down. This suggests education campaigns alone may be insufficient; structural barriers or mandatory license verification may be required.
+
+## Regulatory Implications
+
+The UK Gambling Commission has prioritized enforcement against illegal operators, citing player protection risks ranging from unfair games to unprotected customer funds. BetBlocker's data provides empirical support for the harm argument—and identifies a specific vulnerability: GAMSTOP enrollment as a potential gateway to illegal gambling.
+
+Regulators and operators may need to reconsider how self-exclusion integrates with the broader player protection ecosystem. If GAMSTOP users are systematically finding alternative (illegal) gambling channels, the self-exclusion scheme requires structural revision.
+
+The survey also highlights the importance of tools like BetBlocker itself—third-party technology that can intercept access to unregulated sites. As compliance and enforcement efforts continue, operator and regulator collaboration on both legal market access and player safety will likely intensify.`,
+    featuredImage: "/images/articles/betblocker-survey-unlicensed-gambling-users-skip-checks-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-11-30T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t12424", label: "unlicensed gambling", slug: "unlicensed-gambling" },
+      { id: "t12425", label: "player protection", slug: "player-protection" },
+      { id: "t12426", label: "GAMSTOP", slug: "gamstop" },
+      { id: "t12427", label: "self-exclusion", slug: "self-exclusion" },
+      { id: "t12428", label: "UK regulation", slug: "uk-regulation" },
+      { id: "t12429", label: "consumer behavior", slug: "consumer-behavior" },
+      { id: "t12430", label: "responsible gambling", slug: "responsible-gambling" },
+      { id: "t12431", label: "illegal operators", slug: "illegal-operators" },
+      { id: "t12432", label: "license verification", slug: "license-verification" },
+      { id: "t12433", label: "compliance", slug: "compliance" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Survey: 40% of Unlicensed Gamblers Skip License Verification Checks 2026 | iGaming Pulse",
+    metaDescription: "BetBlocker survey finds 40% of unlicensed gambling users bypass license verification, with many migrating from regulated sites post-GAMSTOP enrollment.",
+    likes: 20,
+    comments: [],
+  },
+
+  {
+    id: "1640",
+    slug: "igb-pentasia-salary-survey-ai-tax-regulatory-2026",
+    language: "en",
+    translationGroupId: "tg-1640",
+    title: "2026 iGB-Pentasia Salary Survey: AI and Tax Changes Reshape iGaming Compensation",
+    excerpt: "The 2026 iGB-Pentasia Salary Survey identifies AI adoption and tax changes as primary drivers reshaping iGaming compensation and talent strategy.",
+    content: `## AI and Regulatory Shifts Drive 2026 iGaming Salary Trends, Survey Shows
+
+The 2026 edition of the iGB-Pentasia Salary Survey, released on November 30, identifies three critical factors reshaping compensation and staffing decisions across the global iGaming sector: artificial intelligence integration, tax policy adjustments, and regulatory compliance pressures.
+
+Pentasia managing director Alastair Cleland previewed the survey's findings, highlighting how AI automation is redefining skill demand—and wage pressures—in key operational roles. Meanwhile, tax rate changes in multiple jurisdictions and new regulatory requirements are driving increased investment in compliance and legal resources.
+
+## AI Reshaping Talent Requirements
+
+The survey data underscores accelerating AI adoption in areas ranging from customer service automation to fraud detection and responsible gambling monitoring. This shift is creating bifurcated labor demand: declining demand for routine analytical and customer-facing roles, coupled with growing demand for AI engineers, machine learning specialists, and AI governance professionals.
+
+Operators investing heavily in AI tools are reporting lower salary pressure in displaced roles but intense competition for specialized AI talent. This dynamic is pushing salary growth upward in technical and AI-focused positions while creating compression or stagnation in adjacent roles.
+
+## Tax Policy Volatility
+
+Multiple jurisdictions have implemented or proposed tax changes affecting iGaming profitability—including higher corporate tax rates, sports betting-specific levies, and online gaming excise taxes. These policy shifts are driving increased recruitment of tax specialists and regulatory affairs professionals, inflating compensation budgets in those functions.
+
+Operators are also shifting hiring patterns, investing in compliance infrastructure to navigate the increasingly complex tax environment. For headquarters and legal teams, 2026 salary data likely reflects the cost of regulatory navigation in an era of policy flux.
+
+## Regulatory Pressures and Compliance Costs
+
+Expanding regulation in markets including Italy, Spain, and several North American jurisdictions has increased demand for compliance officers, regulatory affairs managers, and legal counsel. The survey findings are expected to show elevated salary competition for these roles across the industry.
+
+Smaller operators and newer market entrants face particular pressure, as they often lack the internal compliance infrastructure of larger competitors and must pay premium salaries to attract experienced regulatory professionals.
+
+## What This Signals
+
+The 2026 salary survey provides a real-time snapshot of industry cost pressure and talent reallocation. For HR teams and finance planners, the data will inform compensation strategy heading into 2027. For the broader industry, it signals that sustainable growth increasingly depends on AI capability and regulatory infrastructure—not just customer acquisition volume.
+
+Full details from the iGB-Pentasia Salary Survey 2026 are expected to be published in coming weeks.`,
+    featuredImage: "/images/articles/igb-pentasia-salary-survey-ai-tax-regulatory-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-11-30T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t12434", label: "salary survey", slug: "salary-survey" },
+      { id: "t12435", label: "compensation", slug: "compensation" },
+      { id: "t12436", label: "recruitment", slug: "recruitment" },
+      { id: "t12437", label: "AI", slug: "ai" },
+      { id: "t12438", label: "tax policy", slug: "tax-policy" },
+      { id: "t12439", label: "regulatory compliance", slug: "regulatory-compliance" },
+      { id: "t12440", label: "talent acquisition", slug: "talent-acquisition" },
+      { id: "t12441", label: "iGaming", slug: "igaming" },
+      { id: "t12442", label: "2026", slug: "2026" },
+      { id: "t12443", label: "industry trends", slug: "industry-trends" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "2026 iGB-Pentasia Salary Survey: AI and Tax Changes Reshape iGaming Compensation | iGaming Pulse",
+    metaDescription: "The 2026 iGB-Pentasia Salary Survey identifies AI adoption and tax changes as primary drivers reshaping iGaming compensation and talent strategy.",
+    likes: 5,
+    comments: [],
+  },
+
+  {
+    id: "1641",
+    slug: "vnlok-meta-brussels-escalation-2026",
+    language: "en",
+    translationGroupId: "tg-1641",
+    title: "Dutch Operators Escalate Meta Legal Battle From Amsterdam to Brussels 2026",
+    excerpt: "Dutch gaming operators are taking their Meta dispute to Brussels regulators, signaling a broader European campaign against the tech giant's market dominance.",
+    content: `The standoff between Dutch-licensed gaming operators and Meta is intensifying as VNLOK pursues a multi-jurisdictional strategy that extends beyond the Netherlands into the European Union's regulatory apparatus.
+
+Two months after Dutch operators filed legal action against Meta in Amsterdam, the company has remained silent on the summons. Rather than wait for a response or pursue a purely domestic remedy, VNLOK is now mobilizing a Brussels-based offensive that chairman Björn Fuchs framed as part of a larger European struggle against concentrated platform power.
+
+"The best way to fight a juggernaut is with an even bigger juggernaut," Fuchs told iGaming Business, capturing the coalition's view that individual member-state litigation lacks the leverage needed to constrain Meta's conduct across the bloc.
+
+## Strategic Escalation
+
+The shift to Brussels reflects tactical confidence in EU institutional mechanisms and suggests VNLOK believes European competition law, digital services directives, and emerging AI regulation offer more effective tools than Dutch courts alone. Meta's continued non-responsiveness in Amsterdam may actually accelerate this approach—silence can be interpreted as corporate indifference to national processes, strengthening arguments for supranational intervention.
+
+Fuchs's comment hints at a coordinated effort possibly involving operators from other EU markets, transforming what started as a Dutch dispute into a bloc-wide regulatory campaign. This mirrors historical patterns in iGaming where individual regulator victories in one member state eventually cascade into broader EU policy shifts.
+
+## Implications for the Industry
+
+Meta's commercial relationship with iGaming operators hinges on advertising placement, audience targeting, and user acquisition at scale. If VNLOK prevails at the EU level, remedies could range from mandatory compliance audits to changes in algorithmic placement, affiliate disclosure rules, or account-verification protocols that ripple across all European operators reliant on Meta's ad infrastructure.
+
+The case also signals that European operators, historically fragmented by national licensing, are increasingly comfortable pursuing coordinated regulatory strategies. This coalition-building approach may set a precedent for future disputes with global tech platforms over market access and competitive conditions.`,
+    featuredImage: "/images/articles/vnlok-meta-brussels-escalation-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-11-30T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t12444", label: "Meta", slug: "meta" },
+      { id: "t12445", label: "VNLOK", slug: "vnlok" },
+      { id: "t12446", label: "Netherlands", slug: "netherlands" },
+      { id: "t12447", label: "regulation", slug: "regulation" },
+      { id: "t12448", label: "European-law", slug: "european-law" },
+      { id: "t12449", label: "operators-coalition", slug: "operators-coalition" },
+      { id: "t12450", label: "legal-action", slug: "legal-action" },
+      { id: "t12451", label: "Big-Tech", slug: "big-tech" },
+      { id: "t12452", label: "compliance", slug: "compliance" },
+    ],
+    sourceName: "iGaming Business",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Dutch Operators Escalate Meta Legal Battle From Amsterdam to Brussels 2026 | iGaming Pulse",
+    metaDescription: "Dutch gaming operators are taking their Meta dispute to Brussels regulators, signaling a broader European campaign against the tech giant's market dominance.",
+    likes: 9,
+    comments: [],
+  },
+
+  {
+    id: "1642",
+    slug: "us-prediction-market-federal-ban-2026",
+    language: "en",
+    translationGroupId: "tg-1642",
+    title: "U.S. Lawmakers Propose Ban on Federal Officials' Prediction Market Trading 2026",
+    excerpt: "Congressional lawmakers are proposing legislation to prevent federal officials from trading on prediction markets, citing insider-trading and corruption concerns.",
+    content: `Two U.S. House Democrats introduced a bill that would categorically prohibit elected federal officials and senior staff from participating in prediction market trading, citing concerns about insider-trading risk and the abuse of non-public information.
+
+Reps. Crow and Levin's proposal targets a gap in existing securities law. While traditional stock and commodity trading by federal employees is regulated under ethics rules and insider-trading statutes, prediction markets—which allow participants to bet on outcomes of future events, elections, and policy decisions—have operated in a legal gray zone, particularly as platforms like Kalshi and Polymarket have grown in mainstream visibility.
+
+## The Insider-Trading Problem
+
+The lawmakers' rationale centers on an obvious conflict: a federal official with knowledge of upcoming policy announcements, economic data, or regulatory decisions possesses material non-public information that could be weaponized on a prediction market. A Treasury official aware of an imminent interest-rate decision, for example, could profit by betting on market outcomes before the announcement goes public.
+
+Unlike stock markets, where SEC oversight and exchange surveillance are well-established, prediction markets operate with less institutional scrutiny. The platforms themselves are nascent, compliance frameworks are evolving, and enforcement mechanisms for insider trading are underdeveloped. This legislative push reflects frustration with the speed of regulatory adaptation.
+
+## Broader Implications
+
+The proposal signals that prediction markets are no longer niche betting platforms but are being taken seriously as financial instruments subject to traditional securities-law principles. If enacted, the bill would establish federal precedent and likely prompt state legislatures and regulators to revisit prediction market access rules.
+
+For operators, the legislation introduces regulatory risk but also legitimacy. A federal ban on official participation could paradoxically strengthen the market by clarifying that lawmakers view prediction markets as genuine financial infrastructure worthy of regulatory intervention—not frivolous betting. Platforms may respond by implementing robust know-your-customer protocols, beneficial ownership verification, and insider-status screening to demonstrate compliance readiness.
+
+The timing also matters: as prediction markets gain traction ahead of the 2028 election cycle, this legislative effort reflects preemptive concern about election-betting and information asymmetries. Expect this issue to accelerate as more prediction market platforms launch and trading volumes scale.`,
+    featuredImage: "/images/articles/us-prediction-market-federal-ban-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-11-30T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t12453", label: "prediction-markets", slug: "prediction-markets" },
+      { id: "t12454", label: "legislation", slug: "legislation" },
+      { id: "t12455", label: "insider-trading", slug: "insider-trading" },
+      { id: "t12456", label: "conflict-of-interest", slug: "conflict-of-interest" },
+      { id: "t12457", label: "federal-regulation", slug: "federal-regulation" },
+      { id: "t12458", label: "U.S.-Congress", slug: "u-s-congress" },
+      { id: "t12459", label: "market-integrity", slug: "market-integrity" },
+      { id: "t12460", label: "compliance", slug: "compliance" },
+    ],
+    sourceName: "Casino.org",
+    sourceUrl: "https://casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "U.S. Lawmakers Propose Ban on Federal Officials' Prediction Market Trading 2026 | iGaming Pulse",
+    metaDescription: "Congressional lawmakers are proposing legislation to prevent federal officials from trading on prediction markets, citing insider-trading and corruption concern",
+    likes: 7,
+    comments: [],
+  },
+
+  {
+    id: "1643",
+    slug: "eu-gambling-tax-proposal-dropped-budget-2026",
+    language: "en",
+    translationGroupId: "tg-1643",
+    title: "EU Shelves Unified Gambling Tax Plan in Budget Revision 2026",
+    excerpt: "Brussels drops proposed EU-wide gambling tax from budget plan, leaving member states to chart their own regulatory course.",
+    content: `## EU Abandons Unified Gambling Tax Framework
+
+European Council President António Costa's revised budget proposal, unveiled on November 30th, does not include provisions for an EU-wide gambling tax that had been subject to ongoing policy discussions among member states.
+
+The omission marks a turning point in Brussels' approach to gambling regulation. For several months, EU officials had entertained the possibility of establishing a harmonised tax rate across all member states, designed to level the playing field for operators and ensure consistent revenue collection.
+
+## Implications for the Regulated Sector
+
+The decision eliminates what many in the industry viewed as a potential regulatory burden, at least at the supranational level. Operators had expressed concern that an imposed EU tax could duplicate existing national levies, creating compounding fiscal pressures.
+
+However, the absence of an EU framework may also mean continued regulatory fragmentation. Individual member states retain full autonomy over their gambling taxation policies, potentially leading to a patchwork of competing rates and rules across the continent.
+
+## What Operators Should Watch
+
+While the unified tax proposal has been shelved from the current budget cycle, stakeholders should monitor whether Costa's administration revisits the idea in future fiscal planning rounds. National regulators in key markets such as Germany, Spain, and Italy may accelerate their own tax reform discussions, knowing they will not face a competing EU mandate.
+
+Meanwhile, operators already licensed in multiple jurisdictions will need to continue managing distinct tax obligations country by country, with no near-term relief from administrative complexity.`,
+    featuredImage: "/images/articles/eu-gambling-tax-proposal-dropped-budget-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-11-30T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t12461", label: "EU regulation", slug: "eu-regulation" },
+      { id: "t12462", label: "gambling tax", slug: "gambling-tax" },
+      { id: "t12463", label: "budget policy", slug: "budget-policy" },
+      { id: "t12464", label: "regulatory uncertainty", slug: "regulatory-uncertainty" },
+      { id: "t12465", label: "Europe", slug: "europe" },
+      { id: "t12466", label: "tax harmonisation", slug: "tax-harmonisation" },
+      { id: "t12467", label: "licensing", slug: "licensing" },
+      { id: "t12468", label: "compliance", slug: "compliance" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "EU Shelves Unified Gambling Tax Plan in Budget Revision 2026 | iGaming Pulse",
+    metaDescription: "Brussels drops proposed EU-wide gambling tax from budget plan, leaving member states to chart their own regulatory course.",
+    likes: 9,
+    comments: [],
+  },
+
+  {
+    id: "1644",
+    slug: "massachusetts-lottery-winner-deportation-halted-ice-2026",
+    language: "en",
+    translationGroupId: "tg-1644",
+    title: "Federal Judge Blocks Lottery Winner's Deportation Amid ICE Injury Claims",
+    excerpt: "Federal court intervenes in deportation case of Massachusetts lottery winner arrested by ICE days after claiming $1M prize.",
+    content: `## Federal Court Intervenes in High-Profile Deportation Case
+
+A U.S. federal judge has issued a temporary injunction blocking the deportation of Ariel Antonio Velasquez-Moral, a Massachusetts scratch-off lottery winner, following his arrest by U.S. Immigration and Customs Enforcement (ICE) agents just days after he claimed a $1 million prize.
+
+The legal action came after Velasquez-Moral's defence team filed allegations that ICE officers used excessive force during the arrest, resulting in a broken collarbone. The court's decision to halt deportation proceedings pending further review signals judicial concern over the enforcement circumstances.
+
+## Timing Raises Compliance Questions
+
+The case is notable for its proximity to the prize claim. State lottery operators typically conduct identity verification as part of the claims process, raising questions about whether and how immigration status information was disclosed to federal authorities. The incident highlights a potential gap in lottery operations security protocols.
+
+Massachusetts Lottery officials have not publicly commented on whether Velasquez-Moral's immigration status was flagged during the prize verification process or how the information may have reached ICE.
+
+## Industry Implications
+
+For state lottery and regulated gaming operators, the case serves as a cautionary example of unforeseen liability when player personal data intersects with federal enforcement activities. Operators already manage robust KYC (Know Your Customer) protocols for compliance purposes; this case suggests those same data points can create unexpected legal exposures.
+
+The temporary injunction remains in place pending further court review. The outcome could influence how state lotteries approach sensitive player information and their obligations—or lack thereof—when immigration questions arise during prize claims.`,
+    featuredImage: "/images/articles/massachusetts-lottery-winner-deportation-halted-ice-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-11-30T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t12469", label: "Massachusetts", slug: "massachusetts" },
+      { id: "t12470", label: "lottery", slug: "lottery" },
+      { id: "t12471", label: "ICE", slug: "ice" },
+      { id: "t12472", label: "immigration", slug: "immigration" },
+      { id: "t12473", label: "federal court", slug: "federal-court" },
+      { id: "t12474", label: "deportation", slug: "deportation" },
+      { id: "t12475", label: "legal challenge", slug: "legal-challenge" },
+      { id: "t12476", label: "compliance risk", slug: "compliance-risk" },
+      { id: "t12477", label: "player verification", slug: "player-verification" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Federal Judge Blocks Lottery Winner's Deportation Amid ICE Injury Claims | iGaming Pulse",
+    metaDescription: "Federal court intervenes in deportation case of Massachusetts lottery winner arrested by ICE days after claiming $1M prize.",
+    likes: 23,
+    comments: [],
+  },
+
+  {
+    id: "1645",
+    slug: "binnions-horseshoe-carpet-myth-debunked-2026",
+    language: "en",
+    translationGroupId: "tg-1645",
+    title: "Las Vegas History Revised: Binion's Horseshoe Carpet Myth Debunked 2026",
+    excerpt: "Researchers debunk the widely-repeated claim that Benny Binion's Horseshoe was Las Vegas's first carpeted casino.",
+    content: `## Historical Record Corrected on Binion's Horseshoe 'First'
+
+Casino historians and researchers have challenged a persistent claim in Las Vegas gaming lore: that Benny Binion's Horseshoe was the first casino to replace sawdust-covered floors with carpet.
+
+The myth has been repeatedly cited in media coverage and industry literature. As recently as August 14, 2025, a FOX5 Las Vegas news segment identified Binion's Horseshoe as holding this distinction. However, archival research and contemporary accounts suggest this narrative does not hold up to scrutiny.
+
+## Why the Myth Persisted
+
+The Horseshoe, opened in 1951, was certainly a pioneering property in many respects. Benny Binion's operational innovations—including an early player rewards philosophy and high-limit table games—became industry benchmarks. This broader reputation for innovation likely contributed to the carpet claim being accepted without rigorous verification.
+
+Historical documentation indicates other Las Vegas casinos installed carpet flooring earlier or contemporaneously with the Horseshoe. The reliance on sawdust as a casino floor covering was common in the 1930s and 1940s, but the transition to alternative flooring materials occurred gradually across multiple properties, not as a singular breakthrough moment.
+
+## Implications for Casino Branding
+
+For modern casino operators, particularly heritage properties seeking to leverage historical narratives, this correction underscores the importance of archival fact-checking before incorporating historical claims into marketing and customer experience storytelling.
+
+Brand narratives built on inaccurate historical foundations risk reputational damage if corrected by external researchers or media. As gaming history becomes increasingly documented and scrutinised, properties should prioritise accuracy in heritage communications.
+
+The Horseshoe remains a significant landmark in Las Vegas history, but its significance rests on its genuine innovations rather than potentially mythologised 'firsts.'`,
+    featuredImage: "/images/articles/binnions-horseshoe-carpet-myth-debunked-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-11-30T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t12478", label: "Las Vegas", slug: "las-vegas" },
+      { id: "t12479", label: "casino history", slug: "casino-history" },
+      { id: "t12480", label: "Benny Binion", slug: "benny-binion" },
+      { id: "t12481", label: "Binion's Horseshoe", slug: "binion-s-horseshoe" },
+      { id: "t12482", label: "brand narrative", slug: "brand-narrative" },
+      { id: "t12483", label: "historical accuracy", slug: "historical-accuracy" },
+      { id: "t12484", label: "gaming heritage", slug: "gaming-heritage" },
+      { id: "t12485", label: "fact-checking", slug: "fact-checking" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Las Vegas History Revised: Binion's Horseshoe Carpet Myth Debunked 2026 | iGaming Pulse",
+    metaDescription: "Researchers debunk the widely-repeated claim that Benny Binion's Horseshoe was Las Vegas's first carpeted casino.",
+    likes: 14,
+    comments: [],
+  },
+
+  {
+    id: "1646",
+    slug: "soldier-blocks-polymarket-evidence-trial-2026",
+    language: "en",
+    translationGroupId: "tg-1646",
+    title: "Soldier Challenges Polymarket Evidence in Prediction Market Trial 2026",
+    excerpt: "Federal court hears motion to exclude expanded Polymarket trading evidence in ongoing prediction market regulation case.",
+    content: `## Soldier Files Motion to Restrict Polymarket Evidence
+
+In an ongoing Second Circuit legal proceeding, a U.S. soldier has filed a motion seeking to exclude newly expanded evidence related to Polymarket trading activity that federal prosecutors have incorporated into their case analysis.
+
+Federal prosecutors have broadened their investigative scope to encompass additional Polymarket trading patterns and transactions beyond the original scope of the case. The defendant's legal team argues that this expanded evidence introduces new analytical material without adequate notice or opportunity for defence preparation.
+
+## Growing Industry Attention
+
+The case has become a focal point for the prediction market sector, attracting multiple amicus curiae (friend of the court) briefs from industry participants. Kalshi, a regulated prediction market platform, and Coinbase, the cryptocurrency exchange, have both filed briefs addressing the legal and regulatory implications of the proceedings.
+
+Their participation signals deep industry concern about how courts will ultimately classify and regulate prediction market platforms. The distinction between legal prediction markets and illegal gambling or unregistered securities offerings remains contested in U.S. jurisprudence.
+
+## Implications for the Sector
+
+The evidentiary dispute carries significance beyond this individual case. If the court permits expansive trading analysis as evidence, it may establish precedent for how regulatory agencies and prosecutors can investigate prediction market activity. Conversely, if defence motions to exclude evidence succeed, courts may impose stricter boundaries on the scope of trading data prosecutors can submit.
+
+The Second Circuit's eventual ruling could influence how platforms like Polymarket navigate compliance with federal financial and gaming regulations, particularly regarding transaction reporting and market surveillance obligations.
+
+The trial timeline has not been publicly disclosed, though the motion hearing is expected to proceed in the coming weeks.`,
+    featuredImage: "/images/articles/soldier-blocks-polymarket-evidence-trial-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-11-30T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t12486", label: "Polymarket", slug: "polymarket" },
+      { id: "t12487", label: "prediction markets", slug: "prediction-markets" },
+      { id: "t12488", label: "Second Circuit", slug: "second-circuit" },
+      { id: "t12489", label: "legal challenge", slug: "legal-challenge" },
+      { id: "t12490", label: "federal court", slug: "federal-court" },
+      { id: "t12491", label: "Kalshi", slug: "kalshi" },
+      { id: "t12492", label: "Coinbase", slug: "coinbase" },
+      { id: "t12493", label: "amicus briefs", slug: "amicus-briefs" },
+      { id: "t12494", label: "regulatory status", slug: "regulatory-status" },
+      { id: "t12495", label: "trading evidence", slug: "trading-evidence" },
+    ],
+    sourceName: "gamblinginsider.com",
+    sourceUrl: "https://www.gamblinginsider.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Soldier Challenges Polymarket Evidence in Prediction Market Trial 2026 | iGaming Pulse",
+    metaDescription: "Federal court hears motion to exclude expanded Polymarket trading evidence in ongoing prediction market regulation case.",
+    likes: 10,
+    comments: [],
   }
 ];
 
