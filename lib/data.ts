@@ -73557,7 +73557,7 @@ The legislative proposal, if advanced, would eliminate this ambiguity entirely b
 Operators should monitor both the AG's next litigation move and the legislative bill's progress through committee. If the bill gains traction and passes, it would represent a transformational moment for the prediction market vertical in a major state market. Conversely, if the AG prevails in the full litigation, it could embolden enforcement in other jurisdictions.
 
 The outcome also carries implications for how other states approach the category. A New York ban upheld by courts would signal enforceability of strict gambling statutes; a legislative accommodation would signal the opposite. The parallel developments on November 24 suggest the legal status of prediction markets in New York remains genuinely undetermined.`,
-    featuredImage: "/images/articles/ny-judge-blocks-kalshi-tro-senator-prediction-market-bill-2026.png",
+    featuredImage: "/images/articles/ny-judge-blocks-kalshi-tro-senator-prediction-market-bill-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "regulation",
@@ -73628,7 +73628,7 @@ Conversely, companies that treat compliance as a checkbox exercise—completing 
 Wyzia's advocacy for early dialogue reflects a broader maturation of the iGaming industry. As the market professionalized and enforcement intensified, the businesses that survived and thrived were those that treated compliance as a business function, not a legal burden. The next phase extends this logic: compliance works best when it's collaborative, continuous, and embedded in product development rather than imposed retroactively.
 
 For payment infrastructure providers, operators, and regulators, this model offers a path to faster innovation with lower risk—a potential win-win that benefits all three stakeholders.`,
-    featuredImage: "/images/articles/early-regulator-dialogue-compliance-gap-wyzia-2026.png",
+    featuredImage: "/images/articles/early-regulator-dialogue-compliance-gap-wyzia-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "industry-services",
@@ -73693,7 +73693,7 @@ The card rip market remains nascent, and Grail Network's success will depend on 
 If Grail Network establishes itself as the dominant B2B card rip supplier, it could validate the vertical as a core component of operator content libraries—similar to how live dealer content became essential infrastructure once a few platforms scaled it. Alternatively, if operator adoption remains niche, card rip may remain a supplementary rather than foundational content category.
 
 Meckenzie's involvement and capital deployment suggest confidence in the former outcome, but the market will ultimately decide.`,
-    featuredImage: "/images/articles/sbtech-founder-card-rip-platform-grail-network-2026.png",
+    featuredImage: "/images/articles/sbtech-founder-card-rip-platform-grail-network-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "slots-game-providers",
@@ -73762,7 +73762,7 @@ For operators and regulators, the enforcement pattern highlights several operati
 **Responsible gambling**: While not a direct solution to corruption, robust responsible gambling programs that include player account restrictions around betting on events they participate in can reduce corruption risk.
 
 The Salazar suspension and Vervoort investigation suggest that the ITIA's enforcement capacity continues to expand, and that sports betting operators should expect increasing pressure to participate in integrity monitoring and reporting frameworks. For operators that have already embedded these practices, the development is positive; for those still building compliance infrastructure, it represents an urgent priority.`,
-    featuredImage: "/images/articles/colombian-tennis-player-suspended-match-fixing-2026.png",
+    featuredImage: "/images/articles/colombian-tennis-player-suspended-match-fixing-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "regulation",
@@ -73837,7 +73837,7 @@ Camden suggests that fast betting will continue to mature through consolidation 
 Operators should expect fast betting to represent an increasingly significant portion of their content revenue. Rather than viewing it as a tactical necessity, operators competing effectively in 2026 and beyond are treating fast betting as a strategic pillar of their product offering—deserving of dedicated resources, content investment, and promotional support.
 
 For operators still treating fast betting as supplementary, the market evidence suggests a strategic blind spot. The vertical is no longer just a gap-filler; it's a distinct and growing revenue stream with its own audience and operational requirements.`,
-    featuredImage: "/images/articles/fast-betting-content-essential-sportsbook-vertical-2026.png",
+    featuredImage: "/images/articles/fast-betting-content-essential-sportsbook-vertical-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "marketing-traffic",
@@ -73892,7 +73892,7 @@ For Videoslots specifically, the upheld penalty represents a significant complia
 ## What to Watch
 
 Observers should monitor whether other Swedish-licensed operators face similar AML enforcement actions in coming months. If a pattern emerges, it could indicate a broader regulatory sweep or a shift in Spelinspektionen's enforcement priorities. Additionally, the language used in this judgment may be cited in future cases across other Nordic and European regulators, potentially raising the standard for what constitutes adequate AML governance.`,
-    featuredImage: "/images/articles/videoslots-aml-penalty-upheld-sweden-2026.png",
+    featuredImage: "/images/articles/videoslots-aml-penalty-upheld-sweden-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "regulation",
@@ -73951,7 +73951,7 @@ The deal terms and valuation remain undisclosed, but observers will watch for si
 Timelines for a formal announcement are unclear, but CVC and Entain are reportedly in "active talks," suggesting a deal framework could emerge within the next 1-2 quarters. Industry participants should monitor for regulatory clearance requirements, particularly in jurisdictions where Entain's CEE assets are licensed or operate, as antitrust or gambling-specific approval may be required.
 
 The outcome of these negotiations will offer valuable insight into CVC's appetite for regional gaming consolidation and may influence other operators' decisions about whether to remain committed to CEE or pursue similar exits.`,
-    featuredImage: "/images/articles/entain-cee-stake-sale-cvc-2026.png",
+    featuredImage: "/images/articles/entain-cee-stake-sale-cvc-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "operators",
@@ -74018,7 +74018,7 @@ For international operators with Italian exposure, the betting tax measure requi
 ## Timeline Ahead
 
 Italy's 2027 budget process continues through December 2026, leaving several weeks for further parliamentary debate and amendment cycles. Operators should monitor for updated tax rate proposals or phased implementation timelines that might soften immediate impact. Coalition voting dynamics could also shift, though the current trajectory suggests online gaming will face higher taxation regardless of near-term parliamentary maneuvers.`,
-    featuredImage: "/images/articles/italy-slot-tax-betting-hike-2026.png",
+    featuredImage: "/images/articles/italy-slot-tax-betting-hike-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "regulation",
@@ -74085,7 +74085,7 @@ Betsson will likely appeal or seek alternative branding approaches, but the core
 ## What to Watch
 
 Industry participants should monitor whether other European regulators adopt similar logic in scrutinizing foundation-based or indirect gambling branding schemes. If the Dutch approach spreads, it would significantly constrain operators' ability to sponsor high-visibility sports partnerships, potentially reshaping the competitive economics of sports betting in Europe.`,
-    featuredImage: "/images/articles/inter-brugge-betsson-branding-dutch-regulator-2026.png",
+    featuredImage: "/images/articles/inter-brugge-betsson-branding-dutch-regulator-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "marketing-traffic",
@@ -74163,7 +74163,7 @@ Operators and players should monitor Portuguese tax authority guidance and regul
 ## Broader Takeaway
 
 Portugal's player tax proposal represents a fiscal innovation in European gaming policy and could influence how other jurisdictions approach gaming revenue extraction. For operators and players, the measure requires close monitoring to understand implementation mechanics and competitive implications.`,
-    featuredImage: "/images/articles/portugal-online-gaming-player-tax-2026.png",
+    featuredImage: "/images/articles/portugal-online-gaming-player-tax-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "regulation",
@@ -74240,7 +74240,7 @@ Publicly traded operators like DraftKings, FanDuel (now part of Flutter), and es
 ## What to Watch
 
 Industry observers should monitor Fanatics' next-stage capital needs and potential public market entry. If the company pursues IPO, the valuation and investor framing will reveal market confidence in the vertical integration strategy. Additionally, track how Fanatics handles sports licensing, particularly NFT and collectibles rights, as those mechanics will shape collectibles monetization potential.`,
-    featuredImage: "/images/articles/fanatics-integrated-sports-business-2026.png",
+    featuredImage: "/images/articles/fanatics-integrated-sports-business-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "operators",
@@ -74291,7 +74291,7 @@ The venue opening also signals continued confidence from operators in brick-and-
 For operators with omnichannel strategies, Cedar Crossing creates a new integration point for both online-to-offline customer journeys and loyalty program management. The venue's size and location make it a significant regional draw, potentially capturing gaming traffic from surrounding states with less developed commercial gaming infrastructure.
 
 Payment processors and technology service providers serving the gaming industry will also need to extend support services to the Cedar Rapids location, expanding the operational footprint required for state-level coverage.`,
-    featuredImage: "/images/articles/cedar-crossing-casino-iowa-opens-2026.png",
+    featuredImage: "/images/articles/cedar-crossing-casino-iowa-opens-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "operators",
@@ -74334,7 +74334,7 @@ This regulatory action reflects the broader European trend of tightening sports 
 For operators with European sports sponsorship strategies, the ruling demonstrates that national regulatory approval is not guaranteed even when clubs and governing bodies approve the arrangement. Betsson and other operators must build regulatory compliance verification into their sports marketing contracts to account for regional restrictions.
 
 The incident also highlights the complexity of pan-European sports competitions, where multiple national jurisdictions' rules can intersect. A single sponsorship deal across a continental competition requires navigation of each country's advertising standards, creating operational complexity that extends beyond traditional broadcast restrictions.`,
-    featuredImage: "/images/articles/dutch-regulator-betsson-champions-league-2026.png",
+    featuredImage: "/images/articles/dutch-regulator-betsson-champions-league-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "regulation",
@@ -74377,7 +74377,7 @@ The correlation suggests that religious communities may contain distinct gamblin
 For operators developing customer acquisition strategies, the data indicates that religious demographic categories should not be automatically excluded from targeting frameworks. Marketing messages that frame online gambling as entertainment rather than moral risk may resonate with this segment more effectively than previously assumed.
 
 Responsible gambling programs may also need to account for this demographic pattern. If regular churchgoers represent a significant portion of the online gambling customer base, program design and messaging may require adjustment to address this population's specific needs and contexts.`,
-    featuredImage: "/images/articles/religious-attendance-online-gambling-correlation-2026.png",
+    featuredImage: "/images/articles/religious-attendance-online-gambling-correlation-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-24T08:30:00Z",
     category: "industry-services",
@@ -74426,7 +74426,7 @@ The timing of the reform reflects broader European trends toward competitive reg
 ## What to Watch
 
 Operators now face a critical window to prepare licence applications ahead of the 2027 launch date. The specific criteria for operator suitability, technical standards, and tax arrangements remain to be published in detailed implementing regulations. Industry observers will monitor whether Austria's model attracts significant international operator interest and how quickly the regulator can process initial licence applications to ensure a functional market launch on schedule.`,
-    featuredImage: "/images/articles/austria-opens-online-gambling-multi-licence-2027.png",
+    featuredImage: "/images/articles/austria-opens-online-gambling-multi-licence-2027.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "regulation",
@@ -74469,7 +74469,7 @@ Formalising online casino regulation would align South Africa's digital gambling
 The DTIC's advancement of this policy follows years of stakeholder engagement within South Africa's gambling industry. Operators, consumer advocates, and tax authorities have argued that legalisation would shift market activity toward licensed platforms, improve compliance, and generate material tax revenue for government.
 
 Timeline and implementation details remain to be announced, but the signal from the DTIC suggests formal regulations could emerge within the next regulatory cycle. South Africa's move positions the country as an increasingly sophisticated gambling regulator on the African continent.`,
-    featuredImage: "/images/articles/south-africa-legalises-online-casino-games-2026.png",
+    featuredImage: "/images/articles/south-africa-legalises-online-casino-games-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "regulation",
@@ -74512,7 +74512,7 @@ While the letters of intent are non-binding and standard first steps in M&A proc
 Final transaction terms, purchase prices, and completion timelines remain confidential. Meridian will need to satisfy various regulatory approvals and satisfy customary closing conditions, including satisfactory diligence review and incorporation of targets' governing structures into Meridian's group compliance framework.
 
 The acquisitions, if completed, would position Meridian as a meaningful multi-country operator in Central Africa and add to its existing portfolio of licensed gambling assets across the continent. The strategy reflects broader industry dynamics, where larger operators with capital and compliance infrastructure are consolidating regional markets ahead of anticipated further licensing and regulatory maturation.`,
-    featuredImage: "/images/articles/meridian-holdings-three-african-operator-acquisitions-2026.png",
+    featuredImage: "/images/articles/meridian-holdings-three-african-operator-acquisitions-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "operators",
@@ -74554,7 +74554,7 @@ Although the deadline has been extended, the lack of basic committee governance 
 The betting ban proposal has faced intense scrutiny from operators, consumer advocates, and legislators with competing constituencies. Licensed betting platforms operating under Brazil's regulatory framework have argued that prohibition would eliminate legitimate tax revenue and push players toward unregulated alternatives. Meanwhile, proponents of the ban cite harm-minimisation concerns.
 
 The continuing delay creates persistent uncertainty for Brazil's iGaming sector. Operators cannot reliably plan long-term strategy when legislative outcomes remain unpredictable, and consumers lack clarity on the market's future legal status. As the extended deadline approaches, stakeholders will monitor whether the committee finally achieves basic organisational functionality or faces further institutional breakdown.`,
-    featuredImage: "/images/articles/brazil-betting-ban-stalls-congress-deadline-2026.png",
+    featuredImage: "/images/articles/brazil-betting-ban-stalls-congress-deadline-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "regulation",
@@ -74598,7 +74598,7 @@ This represents a significant intervention in operator business models. Many gam
 The regulatory logic underlying the ban reflects emerging consensus in harm-prevention frameworks: that conflicted financial incentives at the operational level undermine responsible gambling commitments. By decoupling staff rewards from gambling activity, regulators aim to remove structural pressure on employees to compromise safeguards or encourage excessive play.
 
 Operators with international operations will also need to segregate Australian compensation structures from those used in other jurisdictions to ensure local compliance. This added complexity—managing dual incentive frameworks—represents another cost of market participation in Australia's increasingly stringent gambling environment.`,
-    featuredImage: "/images/articles/australia-staff-incentive-ban-takes-effect-2027.png",
+    featuredImage: "/images/articles/australia-staff-incentive-ban-takes-effect-2027.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "regulation",
@@ -74650,7 +74650,7 @@ The charges against the 15 individuals represent a significant enforcement signa
 For licensed operators operating in the Czech market, the enforcement action may paradoxically benefit market consolidation, as unlicensed competition faces criminal liability. However, it also highlights the ongoing challenge regulators face in combating platforms that can migrate hosting and operational infrastructure across borders with minimal friction.
 
 The CZK267 million in estimated illegal revenue speaks to the financial incentive for bad actors to operate outside regulatory frameworks, suggesting that unlicensed competition remains a persistent challenge despite enforcement efforts. Players who participated in BETFIN's operations have no consumer protection guarantees, no access to responsible gambling tools, and no recourse if the platform fails or commits fraud.`,
-    featuredImage: "/images/articles/czech-betfin-unlicensed-crypto-casino-charges-2026.png",
+    featuredImage: "/images/articles/czech-betfin-unlicensed-crypto-casino-charges-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "regulation",
@@ -74703,7 +74703,7 @@ The BETEAST investigation signals that South Korean regulators are willing to pu
 For Asian markets more broadly, the case highlights persistent vulnerabilities. Unlicensed platforms continue finding customers despite strict local regulations, suggesting that legal alternatives in some jurisdictions may not be sufficiently accessible, competitive, or trusted by consumers. The KRW3.1 trillion network size indicates substantial unmet demand within South Korea's regulated market.
 
 Regulators across Asia are increasingly viewing cross-border investigations as essential to combating unlicensed gambling. However, enforcement remains hampered by jurisdictional limitations, difficulty tracing cryptocurrency transactions, and the complex corporate structures operators use to obscure ownership and operational control.`,
-    featuredImage: "/images/articles/beteast-south-korea-illegal-betting-network-2026.png",
+    featuredImage: "/images/articles/beteast-south-korea-illegal-betting-network-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "regulation",
@@ -74754,7 +74754,7 @@ The case demonstrates that illegal gambling operations can persist at surprising
 For Texas gambling regulators, the case highlights the need for consistent enforcement across all business types and community positions. If mayors can operate illegal gambling infrastructure with minimal consequences—retaining office despite conviction—it undermines the credibility of broader enforcement efforts against underground gaming networks.
 
 The Hitchcock case also suggests that small-scale illegal gambling remains economically attractive enough to draw participation from public officials, indicating persistent demand and potential gaps in legal gaming access within Texas communities.`,
-    featuredImage: "/images/articles/texas-mayor-illegal-gambling-laundromat-2026.png",
+    featuredImage: "/images/articles/texas-mayor-illegal-gambling-laundromat-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "operators",
@@ -74791,7 +74791,7 @@ The Hitchcock case also suggests that small-scale illegal gambling remains econo
 MGM Resorts International will receive a $200 million special dividend from its Macau-based subsidiary, MGM China, the company disclosed in a Hong Kong Stock Exchange filing dated November 24, 2026.
 
 The special dividend represents a significant cash distribution to the parent company and signals continued profitability across MGM's Asian gaming portfolio. Macau remains one of the world's largest gaming markets by revenue, and major operators' ability to declare special dividends indicates resilience in demand for casino gaming in the region.`,
-    featuredImage: "/images/articles/mgm-macau-special-dividend-2026.png",
+    featuredImage: "/images/articles/mgm-macau-special-dividend-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "operators",
@@ -74832,7 +74832,7 @@ In his intervenor complaint, Uthmeier indicated alignment with the tribe's alleg
 The intervention escalates pressure on DraftKings within one of the nation's most significant sports betting markets. Florida has emerged as a critical jurisdiction for sportsbook operators following the state's legalization framework, and state-level intervention in litigation signals heightened regulatory scrutiny of major platform operators.
 
 The nature of the Seminole Tribe's underlying claims remains a focal point. The tribe, as the operator of Hard Rock Bet in Florida, has significant economic interest in competitive sportsbook conduct. The state attorney general's decision to join the case suggests the alleged conduct raises broader public interest concerns beyond tribal economic interests.`,
-    featuredImage: "/images/articles/florida-ag-draftkings-seminole-lawsuit-2026.png",
+    featuredImage: "/images/articles/florida-ag-draftkings-seminole-lawsuit-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "regulation",
@@ -74885,7 +74885,7 @@ For operators and payment processors, the case underscores the need for robust g
 ## What to Watch
 
 The outcome of these suits will likely influence enforcement patterns across ASEAN nations, many of which face similar challenges with YouTube-facilitated illegal gambling. If the MCMC succeeds in establishing Google's liability or achieves a substantial settlement, it could trigger coordinated regional actions. Additionally, watch for whether Google's response includes commitments to enhanced regional enforcement staffing or technological controls, which could become table stakes for other platforms operating in Asia.`,
-    featuredImage: "/images/articles/malaysia-sues-google-illegal-gambling-youtube-2026.png",
+    featuredImage: "/images/articles/malaysia-sues-google-illegal-gambling-youtube-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "regulation",
@@ -74945,7 +74945,7 @@ For licensed sportsbooks operating in regulated states, the DOJ's focus on illeg
 ## What to Watch
 
 Monitor Congressional committee hearings on gaming oversight for mentions of specific enforcement outcomes or asset seizures related to youth sports betting. Watch for DOJ press releases announcing charges against offshore operator executives or payment facilitators. Additionally, state gaming commissions may issue guidance strengthening youth sports betting prohibitions in their rules or enforcement priorities, potentially using federal investigation findings to justify tighter regulations.`,
-    featuredImage: "/images/articles/doj-investigates-illegal-youth-sports-betting-2026.png",
+    featuredImage: "/images/articles/doj-investigates-illegal-youth-sports-betting-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "regulation",
@@ -75006,7 +75006,7 @@ For payment processors, the finding reinforces that transaction monitoring and m
 ## Watch for Next Steps
 
 Expect European regulatory bodies to cite this research when proposing stricter payment processor oversight, potentially targeting stablecoin and cryptocurrency gateways more aggressively. Watch also for discussions around harmonizing marketing restrictions across the EU and potentially establishing a centralized enforcement registry of illegal operators targeting European players.`,
-    featuredImage: "/images/articles/illegal-european-gambling-market-70-percent-224-billion-2026.png",
+    featuredImage: "/images/articles/illegal-european-gambling-market-70-percent-224-billion-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "regulation",
@@ -75072,7 +75072,7 @@ Conversely, if the CFTC condition its approval on enhanced governance protection
 ## Watch for
 
 Monitor the CFTC's formal response to this application and any conditions it imposes before approval. Watch for statements from trader advocacy groups or compliance officers regarding governance concerns. Additionally, track whether competing prediction market applicants propose alternative dispute resolution models—some may view executive determination as a competitive disadvantage if traders perceive fairness risks.`,
-    featuredImage: "/images/articles/tick-sister-exchange-executive-disputed-outcomes-2026.png",
+    featuredImage: "/images/articles/tick-sister-exchange-executive-disputed-outcomes-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "industry-services",
@@ -75143,7 +75143,7 @@ The delays have several implications for the gaming industry and New York's regu
 ## What to Watch
 
 Monitor for resolution announcements regarding Resorts World's tax dispute—settlement terms may become template language for future gaming operator tax relationships. Track Metropolitan Park's design approval progress through city planning calendars and community board meetings. Watch Bally's financing announcements; successful capital raises will signal lender confidence in Bronx casino economics, potentially attracting other operators to outer borough development. Finally, observe whether the state gaming commission issues revised guidelines addressing development timelines or introduces conditional licensing structures in future urban casino processes.`,
-    featuredImage: "/images/articles/nyc-casinos-licensing-delays-financing-approval-2026.png",
+    featuredImage: "/images/articles/nyc-casinos-licensing-delays-financing-approval-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "regulation",
@@ -75230,7 +75230,7 @@ The emergence of novelty betting markets reflects broader trends in how predicti
 Whether this trend ultimately strengthens or weakens prediction markets as forecasting instruments remains unclear. What seems certain is that prediction markets are expanding far beyond their original scope, reaching mainstream audiences and exploring entertainment applications that would have seemed frivolous just years ago.
 
 For traders and platforms alike, the challenge will be balancing entertainment appeal with market integrity and credibility. The turkey pardons and mathematical puzzles may draw users through the door, but serious forecasting capabilities will determine whether prediction markets ultimately achieve mainstream financial legitimacy.`,
-    featuredImage: "/images/articles/prediction-markets-novelty-bets-turkeys-entertainment-2026.png",
+    featuredImage: "/images/articles/prediction-markets-novelty-bets-turkeys-entertainment-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-25T08:30:00Z",
     category: "marketing-traffic",
@@ -75281,7 +75281,7 @@ The ruling does not address whether authorities have done enough to combat illeg
 The decision carries weight beyond Namibia's borders. As African regulators continue to mature their gambling frameworks, this precedent suggests that courts across the continent may similarly reject "illegal competition" as grounds for reducing tax burdens on licensed players. It reinforces the principle that regulatory arbitrage—the idea that legal operators should pay less if they face unfair competition—will not be used to undermine revenue collection.
 
 For international operators eyeing expansion into Namibia or other emerging African markets, the ruling underscores that licensed status brings non-negotiable tax liabilities. The path to profitability runs through full compliance with local levies, not through negotiating exemptions based on market conditions.`,
-    featuredImage: "/images/articles/namibia-court-gambling-levy-licensed-operators-2026.png",
+    featuredImage: "/images/articles/namibia-court-gambling-levy-licensed-operators-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "regulation",
@@ -75328,7 +75328,7 @@ Tipsters and betting tipsters operate in a grey area of the gambling world. Many
 Ireland's approach may serve as a template for other European regulators facing the same challenge: illegal operators flourish partly because they can outsource marketing to affiliates and influencers who claim to operate in a separate space. If the High Court rules in favor of the GRA, other jurisdictions may follow suit, creating legal jeopardy for anyone who knowingly directs traffic to unlicensed sites.
 
 The case also highlights the difficulty of enforcing online gambling rules in an era where promotion happens across decentralized social platforms. A tipster in Ireland can easily reach UK, European, or global audiences—raising questions about which regulator has jurisdiction and how enforcement can scale across borders.`,
-    featuredImage: "/images/articles/ireland-regulator-first-legal-action-tipster-unlicensed-betting-2026.png",
+    featuredImage: "/images/articles/ireland-regulator-first-legal-action-tipster-unlicensed-betting-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "regulation",
@@ -75377,7 +75377,7 @@ Yet the economic case for reform is clear. Mexico is home to over 125 million pe
 For international gaming companies, Mexico's regulatory trajectory remains uncertain. Each new presidential signal generates optimism, yet without concrete legislative timelines or draft frameworks made public, concrete market entry planning remains risky. Sheinbaum's latest renewal of the reform pledge may indicate the government is moving the issue up its agenda, but operator communities will be watching for specific regulatory proposals rather than general statements of intent.
 
 The timing of any reform could also prove significant. If Mexico moves toward licensing, infrastructure buildout, compliance frameworks, and payment processing arrangements would all need to be established. Early movers in preparing for a regulated Mexican market may gain competitive advantage, but premature investment carries real risk if reform stalls or takes unexpected policy directions.`,
-    featuredImage: "/images/articles/mexico-president-gambling-reform-regulation-overhaul-2026.png",
+    featuredImage: "/images/articles/mexico-president-gambling-reform-regulation-overhaul-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "regulation",
@@ -75428,7 +75428,7 @@ The discovery suggests Kyrgyzstan's law enforcement has enhanced its capacity to
 Investigators are examining three primary angles: tax evasion (illegal gambling generates untaxed revenue), money laundering (cash from gaming is converted into legitimate channels), and simple unlicensed gambling operations. These parallel investigations suggest the authorities view the operation as not merely a gambling violation but as part of a broader financial crime enterprise.
 
 For licensed operators in Central Asia, the case underscores the competitive disadvantage created by illegal alternatives. Regulated businesses bear licensing fees, tax obligations, and compliance costs, while offshore networks and their local terminal networks operate without such burdens—until enforcement catches up.`,
-    featuredImage: "/images/articles/kyrgyzstan-276-machines-illegal-overseas-casino-2026.png",
+    featuredImage: "/images/articles/kyrgyzstan-276-machines-illegal-overseas-casino-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "regulation",
@@ -75483,7 +75483,7 @@ For Google, the arrangement also serves business interests. Advertisers pay Goog
 For regulated gambling operators, the partnership is broadly positive. It removes a competitive disadvantage: regulated businesses that pay substantial fees to maintain Google compliance are no longer undercut by cheaper, unvetted competitors buying ads on the same platform. However, the arrangement also suggests that Google's future paid search policies may become increasingly stringent for all gambling advertisers, as regulators demand higher barriers to entry.
 
 The UK Gambling Commission, Dutch gambling authority, and Danish gambling regulator are among the first to formalize this cooperation with Google. If successful, the model may expand to other European regulators and potentially to other tech platforms managing gambling-related content and advertising.`,
-    featuredImage: "/images/articles/google-eu-regulators-block-illegal-gambling-paid-search-2026.png",
+    featuredImage: "/images/articles/google-eu-regulators-block-illegal-gambling-paid-search-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "marketing-traffic",
@@ -75534,7 +75534,7 @@ Lottery.com operates in a highly regulated segment where state and federal autho
 The investigation signals that federal authorities are taking a comprehensive look at how management-level fraud and external theft can coexist within a single organization. For the broader iGaming industry, the case serves as a cautionary tale about the importance of segregated financial controls, forensic auditing, and whistleblower protections.
 
 Institutional investors and venture backers in the lottery-tech space will likely increase due diligence requirements. Insurance carriers providing directors' and officers' liability coverage may reassess risk profiles for similar operators. Compliance teams across the sector will face renewed pressure to implement anti-fraud detection systems.`,
-    featuredImage: "/images/articles/lottery-com-15m-fraud-investor-deception-2026.png",
+    featuredImage: "/images/articles/lottery-com-15m-fraud-investor-deception-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "operators",
@@ -75587,7 +75587,7 @@ Operators currently active in Mexico will need to prepare for a significant reor
 The reform also creates opportunity for operators to establish stronger compliance infrastructure before formal regulations take effect, potentially earning first-mover advantage in a more transparent market. Equipment providers, payment processors, and compliance-tech vendors serving the Mexican market should anticipate increased demand for tools supporting advertising control, age verification, and responsible gambling messaging.
 
 International operators considering market entry should monitor legislative timelines closely, as formal rule-making processes typically follow policy announcements by 6-12 months.`,
-    featuredImage: "/images/articles/mexico-online-gambling-reform-advertising-restrictions-2026.png",
+    featuredImage: "/images/articles/mexico-online-gambling-reform-advertising-restrictions-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "regulation",
@@ -75638,7 +75638,7 @@ Romo's credibility as a former NFL decision-maker—someone who understands game
 The hire signals that operator differentiation in 2026 is increasingly tied to talent acquisition and content strategy, not merely odds competitiveness. For B2B partners including payment providers, data vendors, and technology platform providers serving the predictions space, expect operators to place heightened importance on celebrity endorsements and insider-credibility partnerships.
 
 Competing platforms may face pressure to announce similar hires as the market continues consolidating around entertainment-focused narratives. Talent agencies and management firms representing sports personalities should anticipate increased inquiries from gaming platforms seeking spokesperson and strategic officer roles.`,
-    featuredImage: "/images/articles/tony-romo-betr-chief-predictions-officer-2026.png",
+    featuredImage: "/images/articles/tony-romo-betr-chief-predictions-officer-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "industry-services",
@@ -75691,7 +75691,7 @@ The impeachment sends a clear message from Japan's judiciary that gambling-relat
 B2B service providers selling compliance monitoring, identity verification, or geofencing technology to gaming operators should expect increased procurement interest from companies targeting Japanese markets. The case also validates the business case for responsible gambling tools and player-behavior monitoring systems, which can serve both consumer protection and operator risk-mitigation functions.
 
 Japanese authorities will likely face renewed pressure to coordinate with international law enforcement agencies targeting offshore platforms, suggesting increased bilateral regulatory cooperation and technology-sharing initiatives over the coming months.`,
-    featuredImage: "/images/articles/japanese-judge-impeached-illegal-online-gambling-2026.png",
+    featuredImage: "/images/articles/japanese-judge-impeached-illegal-online-gambling-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "regulation",
@@ -75734,7 +75734,7 @@ The penalty ranks among Australia's most significant enforcement actions in the 
 B2B stakeholders observing Star Entertainment's compliance journey—including technology vendors providing AML screening solutions, compliance consulting firms, and financial services partners—should view the settlement as validation of heightened industry expectations for anti-money laundering controls. The ruling establishes a clear precedent that Australian regulators will impose substantial financial penalties on operators demonstrating systemic compliance gaps, regardless of company size or market prominence.
 
 Other large-cap gaming operators, particularly those with significant Australian exposure, face implicit pressure to audit their own AML/CTF frameworks and ensure infrastructure keeps pace with regulatory sophistication. The penalty also reinforces the broader regulatory trend across Asia-Pacific jurisdictions toward stricter anti-financial-crime enforcement and increased government scrutiny of casino operations.`,
-    featuredImage: "/images/articles/star-entertainment-260m-fine-first-payment-2026.png",
+    featuredImage: "/images/articles/star-entertainment-260m-fine-first-payment-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "operators",
@@ -75789,7 +75789,7 @@ The case may prompt additional scrutiny of onboarding procedures at major sports
 ## What to Watch
 
 The outcome of this prosecution could influence how operators approach customer verification and ongoing transaction surveillance. Additional charges or related investigations targeting the platforms themselves are possible if regulators determine that operators failed to implement adequate compliance controls. The case also demonstrates the vulnerability of community-based trust networks to exploitation schemes that use gambling platforms as final recipients of defrauded capital.`,
-    featuredImage: "/images/articles/ny-medic-fraud-26m-gambling-2026.png",
+    featuredImage: "/images/articles/ny-medic-fraud-26m-gambling-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "regulation",
@@ -75848,7 +75848,7 @@ This creates opportunity for specialized software and service providers serving 
 The Oklahoma exodus likely foreshadows similar regulatory action in other states where sweepstakes gaming operates in legal gray zones. Operators building contingency plans around product diversification gain competitive advantage as regulatory scrutiny spreads geographically.
 
 Payment processors and technology infrastructure providers must prepare for rapid shifts in transaction patterns and product categorization. The emerging product mix—card rips, horse racing, predictions—creates distinct compliance and payment settlement requirements compared to traditional sweepstakes mechanics.`,
-    featuredImage: "/images/articles/sweepstakes-casinos-exit-oklahoma-2026.png",
+    featuredImage: "/images/articles/sweepstakes-casinos-exit-oklahoma-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "operators",
@@ -75911,7 +75911,7 @@ The timing and nature of the challenge may prompt Congressional attention or ove
 The outcome of this patent dispute will reverberate across mobile gambling technology licensing. Major operators relying on these technologies or paying royalties under existing licenses have significant financial interests in the outcome. Patent invalidation would eliminate licensing revenue streams and open technology to free competitive use.
 
 The case also highlights the emerging tension between patent-based technology protection and competitive development in the fast-moving mobile gambling sector, where technology innovation cycles often outpace patent prosecution timelines.`,
-    featuredImage: "/images/articles/draftkings-patents-lutnick-challenge-2026.png",
+    featuredImage: "/images/articles/draftkings-patents-lutnick-challenge-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "industry-services",
@@ -75970,7 +75970,7 @@ The Orthodox Jewish community faces reputational challenges associated with inve
 The case exemplifies how online gambling platforms can become unwitting infrastructure for financial crimes. While operators bear no responsibility for criminal activity by their customers, they do bear compliance responsibilities to implement reasonable controls that detect and report suspicious activities.
 
 This prosecution will likely inform regulatory guidance regarding operator responsibilities in detecting fraud-funded gambling accounts. Enhanced transaction monitoring, improved identity verification procedures, and stronger suspicious activity reporting protocols may emerge as regulatory expectations.`,
-    featuredImage: "/images/articles/medic-fraud-26m-casino-community-2026.png",
+    featuredImage: "/images/articles/medic-fraud-26m-casino-community-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "regulation",
@@ -76021,7 +76021,7 @@ Major operators relying on these technologies through licensing agreements would
 The specific allegations in DraftKings' counterclaims likely center on prior art references or technical disclosures that should have been submitted to patent examiners but were not. This form of challenge attacks patent validity through procedural fraud rather than technical merit.
 
 Proving fraud on the patent office requires clear evidence that inventors knowingly withheld material information. Courts apply a stringent standard, requiring proof that the withheld information was material to patent examiner decisions and that omission was deliberate rather than negligent.`,
-    featuredImage: "/images/articles/draftkings-betr-patent-dispute-2026.png",
+    featuredImage: "/images/articles/draftkings-betr-patent-dispute-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-26T08:30:00Z",
     category: "marketing-traffic",
@@ -76070,7 +76070,7 @@ For operators already licensed or operating in Argentina, the restriction forces
 The unanimity of this legislative action is particularly significant. Rather than a narrow partisan victory, the ban reflects broad-based support across the political spectrum, suggesting it will likely withstand legal challenges or future reversal attempts. This stability could encourage other Latin American jurisdictions to adopt similar measures, particularly as consumer advocacy groups increasingly push for stricter gambling marketing controls across the region.
 
 Argentina joins a growing list of markets—including Spain, Italy, and others—implementing tough advertising restrictions. However, Argentina's complete ban represents one of the more aggressive stances, potentially positioning it as a template for future regulatory frameworks in emerging markets.`,
-    featuredImage: "/images/articles/argentina-gambling-ad-ban-2026.png",
+    featuredImage: "/images/articles/argentina-gambling-ad-ban-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "regulation",
@@ -76119,7 +76119,7 @@ The contrasting approaches create distinct competitive environments within a rel
 ## Broader Implications
 
 These parallel moves suggest a maturing Nordic regulatory environment where governments are prioritizing direct fiscal extraction over growth incentives. The decisions may influence broader European tax policy debates, particularly in jurisdictions evaluating whether to compete on tax rates or pursue consolidation-based revenue strategies.`,
-    featuredImage: "/images/articles/estonia-freezes-tax-cuts-finland-onshore-2026.png",
+    featuredImage: "/images/articles/estonia-freezes-tax-cuts-finland-onshore-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "regulation",
@@ -76168,7 +76168,7 @@ For operators active in Latvia, the decision necessitates a shift away from venu
 ## European Precedent
 
 This ruling may influence regulatory thinking across Europe, where several cities and regions have debated venue concentration limits. The court's upholding of restriction frameworks suggests that such geographic limitations face favorable legal presumption, potentially encouraging other European municipalities to implement or reinforce similar policies.`,
-    featuredImage: "/images/articles/latvia-court-upholds-riga-venue-restrictions-2026.png",
+    featuredImage: "/images/articles/latvia-court-upholds-riga-venue-restrictions-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "regulation",
@@ -76227,7 +76227,7 @@ Scaling AI also requires workforce evolution. Operators are discovering that suc
 ## Competitive Window
 
 Operators who successfully navigate this scaling transition will gain durable competitive advantages. AI-powered personalization, predictive player modeling, and automated compliance systems compound advantages over time. Conversely, operators remaining stuck in pilot-phase thinking risk falling behind as competitors achieve measurable improvements in customer acquisition costs, lifetime value, and operational efficiency through production AI systems.`,
-    featuredImage: "/images/articles/ai-pilot-to-practice-operators-2026.png",
+    featuredImage: "/images/articles/ai-pilot-to-practice-operators-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "industry-services",
@@ -76280,7 +76280,7 @@ The settlement also represents implicit regulatory acknowledgment that Entain ha
 ## Market Positioning
 
 Entain's Australian operations remain strategically important as one of the region's developed, regulated markets. The resolution of regulatory uncertainty should enable the company to focus on competitive strategy rather than managing legal exposure. This provides operational breathing room, particularly important given Australia's ongoing regulatory evolution around player protection and responsible gambling.`,
-    featuredImage: "/images/articles/entain-australia-aml-settlement-185m-2026.png",
+    featuredImage: "/images/articles/entain-australia-aml-settlement-185m-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "operators",
@@ -76337,7 +76337,7 @@ Operators and service providers currently positioning themselves for Finland's l
 The intensity of recruiting activity may serve as a leading indicator of market launch timing. Historically, significant upticks in senior hiring precede regulatory approvals by 60-90 days. Industry observers are monitoring whether this current wave of talent acquisition continues to accelerate or plateaus, potentially revealing operator confidence levels regarding approval timelines.
 
 Educational institutions in Finland are beginning to respond to industry demand, with some vocational and business schools incorporating iGaming compliance and operations modules into their curricula—a longer-term supply-side response to current market constraints.`,
-    featuredImage: "/images/articles/finnish-igaming-talent-demand-surges-2026.png",
+    featuredImage: "/images/articles/finnish-igaming-talent-demand-surges-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "industry-services",
@@ -76394,7 +76394,7 @@ The forum structure also creates opportunities for knowledge transfer. Establish
 The membership timing aligns with accelerating African market legalization activity. Nations including Nigeria, Kenya, and Ghana have signaled intent to establish or reform gambling frameworks within the next 24 months. Having operator representation in GRAF discussions during this window allows industry voices to influence early-stage regulatory architecture before frameworks become entrenched.
 
 The AiA's associate status does not grant voting rights on GRAF governance matters—full regulatory member status remains reserved for governmental bodies—but ensures operator perspective is documented and considered in regulatory deliberations.`,
-    featuredImage: "/images/articles/african-igaming-alliance-graf-membership-2026.png",
+    featuredImage: "/images/articles/african-igaming-alliance-graf-membership-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "regulation",
@@ -76460,7 +76460,7 @@ Several factors converge to support October's record handle:
 Industry observers are monitoring whether the $10 billion level represents a new stable baseline or remains seasonally dependent. November and December data will be critical—if winter months sustain $9+ billion monthly handle, the market will have demonstrated consistent scale. Conversely, significant drops following October would suggest seasonal volatility rather than structural market growth.
 
 Federal Canadian gambling policy debates may also accelerate following Ontario's milestone announcement, with provinces viewing the data as validation for rapid regulatory advancement.`,
-    featuredImage: "/images/articles/ontario-igaming-10-billion-milestone-2026.png",
+    featuredImage: "/images/articles/ontario-igaming-10-billion-milestone-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "operators",
@@ -76521,7 +76521,7 @@ BC.Game's transparency in acknowledging the bias and publishing remediation step
 The BC.Game incident reinforces arguments that unregulated cryptocurrency casinos require parallel accountability mechanisms to maintain player confidence. Industry observers note that similar fairness vulnerabilities in regulated jurisdictions would trigger regulatory investigations and potential license revocation—consequences that don't exist in the unregulated space absent market reputation damage.
 
 Future scrutiny of cryptocurrency casino platforms may intensify, particularly as research organizations expand automated testing of RNG implementations across the sector. Players increasingly expect transparency around game mathematics and third-party verification, standards that were rare in the cryptocurrency gambling space 24-36 months ago.`,
-    featuredImage: "/images/articles/bc-game-fairness-settlement-1-92m-2026.png",
+    featuredImage: "/images/articles/bc-game-fairness-settlement-1-92m-2026.jpg",
     author: AUTHORS[5],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "payments-fintech",
@@ -76588,7 +76588,7 @@ The WGBA research may strengthen arguments among operators for regulatory cost r
 The World Gaming and Betting Alliance, led by Maarten Haijer, positions the research as part of ongoing advocacy for regulatory harmonization and enforcement coordination across jurisdictions. The 25% figure provides quantitative backing for WGBA arguments that fragmented regulatory approaches create competitive advantages for offshore operators.
 
 Future enforcement coordination—whether through international treaty arrangements or enhanced regulatory information sharing—may gradually reduce black market penetration, though historical patterns suggest illegal market share rarely drops below 15-20% in mature regulated markets regardless of enforcement intensity.`,
-    featuredImage: "/images/articles/black-market-25-percent-revenue-2026.png",
+    featuredImage: "/images/articles/black-market-25-percent-revenue-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "regulation",
@@ -76641,7 +76641,7 @@ For iGaming companies and fintech platforms offering derivatives, sports betting
 Operators should expect increased shareholder and regulatory scrutiny of their arbitration policies. Jurisdictions like the U.K., Malta, and Curacao may gain competitive advantage as operators seek regulatory clarity unavailable in the U.S. market.
 
 The Ninth Circuit's jurisdiction covers California, Oregon, Washington, Idaho, Montana, Nevada, Arizona, Hawaii, Guam, and the Northern Mariana Islands—regions that account for significant U.S. iGaming and fintech revenue. Operators with consumer bases in these states face the greatest immediate legal risk from class action exposure.`,
-    featuredImage: "/images/articles/robinhood-arbitration-loss-prediction-markets-2026.png",
+    featuredImage: "/images/articles/robinhood-arbitration-loss-prediction-markets-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "regulation",
@@ -76684,7 +76684,7 @@ Business hedging allows companies to offset risks tied to commodity prices, inte
 The expansion aligns with broader industry trends showing operators diversifying away from consumer-focused gaming and toward B2B risk management services. For infrastructure providers, compliance vendors, and payment processors serving the prediction market ecosystem, Kalshi's move signals growing institutional demand for hedging technology platforms.
 
 Regulators have shown greater tolerance for institutional hedging products compared to retail prediction markets, which face questions about whether they constitute illegal gambling. The move positions Kalshi to operate in a less contested regulatory space while maintaining its core prediction market business.`,
-    featuredImage: "/images/articles/kalshi-business-hedging-expansion-2026.png",
+    featuredImage: "/images/articles/kalshi-business-hedging-expansion-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "industry-services",
@@ -76736,7 +76736,7 @@ This shift forces operators to build class action settlement reserves into their
 While the Ninth Circuit ruling is not binding outside its jurisdiction, it provides a template for courts in other regions. Expect litigation in the Second, Third, and Fifth Circuits to cite similar reasoning when evaluating arbitration clauses in prediction market cases.
 
 Operators should immediately review their terms of service and arbitration provisions, consulting with appellate counsel about jurisdiction-specific risks. Geographic arbitrage—concentrating U.S. operations in pro-arbitration jurisdictions—may become an operative strategy.`,
-    featuredImage: "/images/articles/ninth-circuit-arbitration-prediction-markets-2026.png",
+    featuredImage: "/images/articles/ninth-circuit-arbitration-prediction-markets-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "regulation",
@@ -76792,7 +76792,7 @@ Compliance vendors are experiencing surge demand for prediction-market-specific 
 The litigation trend favors larger, well-capitalized platforms capable of absorbing class action settlements and maintaining sophisticated compliance programs. Smaller prediction market operators face the choice between consolidation and exit. Kalshi's strategic pivot toward institutional hedging reflects this consolidation pressure—the platform is repositioning to serve corporate clients with less litigation risk than retail consumers.
 
 Expect continued M&A activity in the prediction market sector as platforms seek either regulatory safe harbor through acquisition by established fintech firms or critical scale in institutional segments where arbitration may remain viable.`,
-    featuredImage: "/images/articles/prediction-markets-consumer-litigation-fintech-2026.png",
+    featuredImage: "/images/articles/prediction-markets-consumer-litigation-fintech-2026.jpg",
     author: AUTHORS[5],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "payments-fintech",
@@ -76852,7 +76852,7 @@ International operators are watching the U.S. market with caution. The predictio
 ## What to Watch
 
 Monitor litigation dockets in Ninth Circuit states for additional arbitration disputes. Watch for M&A activity among prediction market platforms—consolidation will accelerate as operators respond to litigation pressure. Track regulatory agency guidance; any clarification from CFTC, SEC, or FinCEN could dramatically shift the market dynamics.`,
-    featuredImage: "/images/articles/us-prediction-markets-operators-legal-pressure-2026.png",
+    featuredImage: "/images/articles/us-prediction-markets-operators-legal-pressure-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-27T08:30:00Z",
     category: "operators",
@@ -76900,7 +76900,7 @@ Chumba Casino operates as a social casino platform offering sweepstakes-style ga
 ## What to Watch
 
 Industry observers should monitor whether this conviction influences regulatory bodies' scrutiny of operator ownership structures or whether Escalante's role at Chumba Casino changes. Additionally, any subsequent civil litigation or reputational fallout could affect the platform's player acquisition and retention metrics in competitive social gaming markets.`,
-    featuredImage: "/images/articles/chumba-casino-escalante-guilty-plea-2026.png",
+    featuredImage: "/images/articles/chumba-casino-escalante-guilty-plea-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "operators",
@@ -76952,7 +76952,7 @@ Operators face a difficult calculus: specialized third-party suppliers offer cos
 Regulators will likely face pressure to establish frameworks requiring operators to identify critical suppliers, audit their controls independently, and maintain redundancy or contingency plans. The cost of implementing such protections will ultimately flow through the industry, raising operational expenses across the board.
 
 The Optimizely case serves as a proof of concept for threats that have long been theoretical in gaming risk management discussions. With this practical demonstration now in evidence, expect regulatory bodies in key markets to accelerate guidance on third-party risk management requirements in 2027.`,
-    featuredImage: "/images/articles/shared-suppliers-withdrawal-freeze-risk-2026.png",
+    featuredImage: "/images/articles/shared-suppliers-withdrawal-freeze-risk-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "industry-services",
@@ -77013,7 +77013,7 @@ Such regulations would force operators to recalibrate acquisition strategies and
 Strict Ontario advertising rules could create market advantages for operators with established player bases over newcomers relying on heavy promotional spending. This could also intensify pressure on provincial regulators to harmonize policies with other Canadian jurisdictions, particularly British Columbia and Alberta, to avoid regulatory arbitrage.
 
 The Ford government's public positioning suggests this is not merely exploratory—expect formal consultation periods with operators and stakeholder groups to begin in the coming weeks, with draft regulations potentially introduced before the end of Q1 2027.`,
-    featuredImage: "/images/articles/ontario-gambling-ads-out-of-control-2026.png",
+    featuredImage: "/images/articles/ontario-gambling-ads-out-of-control-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "regulation",
@@ -77063,7 +77063,7 @@ The regulatory environment surrounding prediction markets remains unsettled. New
 Prediction markets occupy a gray regulatory zone distinct from traditional sports betting. While sportsbooks operate under explicit gaming licenses, prediction markets argue they function as financial derivatives platforms—more akin to commodities exchanges than gambling venues. This distinction matters for regulatory classification and licensing requirements.
 
 Kalshi's growth during major events demonstrates that retail traders are willing to allocate significant volume to this asset class when high-interest events create natural trading opportunities. The Thanksgiving data point suggests prediction markets are transitioning from niche fintech products to mainstream financial platforms capable of processing substantial trading activity during peak demand windows.`,
-    featuredImage: "/images/articles/kalshi-thanksgiving-nfl-trading-doubles-2026.png",
+    featuredImage: "/images/articles/kalshi-thanksgiving-nfl-trading-doubles-2026.jpg",
     author: AUTHORS[5],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "payments-fintech",
@@ -77115,7 +77115,7 @@ Software providers and payment processors will need to upgrade their reporting i
 ## What to Watch
 
 Industry comments during the December feedback window will likely contest the 22% top tier as uncompetitive versus neighboring New Jersey and New York. The board's final rule is expected in late January, with a 30-day implementation window. Operators must prepare budget forecasts and system upgrades before the January deadline to avoid compliance penalties.`,
-    featuredImage: "/images/articles/pennsylvania-igaming-tax-framework-2027-2026.png",
+    featuredImage: "/images/articles/pennsylvania-igaming-tax-framework-2027-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "regulation",
@@ -77170,7 +77170,7 @@ Stripe's unified interface and regulatory pre-clearance reduce operator onboardi
 Payment incumbents like Paysafe (which operates sports betting-specific processing) and regional acquirers face competitive pressure as Stripe's brand recognition and API documentation attract mid-market operators. However, Stripe's pricing (estimated 2.0-2.5% of GGR for iGaming clients) remains premium versus discount processors, limiting appeal to low-margin operators focused purely on cost.
 
 The announcement signals continued consolidation in European iGaming payment infrastructure around larger global platforms capable of maintaining multi-jurisdictional compliance at scale.`,
-    featuredImage: "/images/articles/stripe-igaming-payments-spain-greece-romania-2026.png",
+    featuredImage: "/images/articles/stripe-igaming-payments-spain-greece-romania-2026.jpg",
     author: AUTHORS[5],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "payments-fintech",
@@ -77223,7 +77223,7 @@ From a commercial perspective, volatility selectors complicate player analytics 
 ## Industry Signal
 
 The release follows Red Tiger Gaming's earlier experimentation with adjustable RTP in certain regional markets, but Pragmatic's integration of player choice directly into the bonus feature represents the first mass-market application. Industry observers expect competing providers—NetEnt, Kambi, and others—to adapt similar mechanics within 12-18 months as operators demand player-facing customization as a differentiator in catalog strength.`,
-    featuredImage: "/images/articles/pragmatic-play-fortune-temple-volatility-selector-2026.png",
+    featuredImage: "/images/articles/pragmatic-play-fortune-temple-volatility-selector-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "slots-game-providers",
@@ -77291,7 +77291,7 @@ Affiliate networks are already marketing "Google-compliant" packages at premium 
 ## Timeline and Expectations
 
 Google has not indicated flexibility on the December 15 deadline, though historical patterns suggest 30-60 day grace periods for account remediation. Operators should audit their affiliate partnerships immediately and allocate compliance budget for Q4 2026.`,
-    featuredImage: "/images/articles/google-igaming-ad-policy-enforcement-affiliates-2026.png",
+    featuredImage: "/images/articles/google-igaming-ad-policy-enforcement-affiliates-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "marketing-traffic",
@@ -77350,7 +77350,7 @@ Anticipated valuation multiples for SaaS companies in the 10-30x ARR range sugge
 ## Consolidation Signals
 
 SafetyLine's IPO preparation may trigger broader consolidation in the compliance-tech space. Competing platforms (Responsible Gambling Foundation-backed initiatives, in-house fraud systems at larger operators) now face pressure to either scale independently or seek acquisition before SafetyLine establishes market dominance as a public company. Industry observers expect 2-3 acquisition announcements in this category by mid-2027.`,
-    featuredImage: "/images/articles/safetyline-fraud-platform-doubles-ipo-2027-2026.png",
+    featuredImage: "/images/articles/safetyline-fraud-platform-doubles-ipo-2027-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "industry-services",
@@ -77407,7 +77407,7 @@ Operators who fail inspection will face licensing suspension, triggering cascadi
 ## What to Watch
 
 Watch for major operators to announce compliance readiness during December. Additionally, monitor whether competing jurisdictions—including Gibraltar and Cyprus—adopt similar standards or risk losing market share to operators maintaining MGA status. Tech vendors offering rapid-deployment identity solutions will likely announce partnership wins throughout December.`,
-    featuredImage: "/images/articles/malta-gaming-authority-player-verification-2026.png",
+    featuredImage: "/images/articles/malta-gaming-authority-player-verification-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "regulation",
@@ -77464,7 +77464,7 @@ Operators managing multi-jurisdictional player bases can now route regional play
 The Bangkok operation sits within Thailand's specific iGaming licensing framework. While Thailand maintains strict domestic gambling prohibitions, its regulatory structure for offshore operator licensing has evolved to allow game-provider infrastructure investments, provided content delivery routes exclude domestic Thai IP addresses. Evolution's licensing arrangement reflects this nuanced jurisdictional posture and signals ongoing confidence in APAC regulatory clarity.
 
 Watch for industry announcements in December regarding operator migration timelines from older facilities to Bangkok routing, and monitor whether Evolution announces additional capacity expansions in response to Q4 2026 demand signals.`,
-    featuredImage: "/images/articles/evolution-gaming-bangkok-studio-launch-2026.png",
+    featuredImage: "/images/articles/evolution-gaming-bangkok-studio-launch-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "slots-game-providers",
@@ -77522,7 +77522,7 @@ PaymentExpress and Skrill have not publicly announced competitive instant-settle
 Wise's iGaming module operates within standard AML/KYC compliance frameworks established across EU and UK regulatory regimes. Each withdrawal transaction is subject to standard fraud-detection screening, and operators maintain full audit documentation for regulatory reporting. This positioning differentiates Wise's offering from certain emerging fintechs in the space that have attempted to circumvent standard compliance checkpoints.
 
 Operators integrating Wise's platform should anticipate standard due diligence review cycles (2-4 weeks) before full activation. Early adopters among Wise's existing operator client base are already live, with broader rollout expected through December 2026.`,
-    featuredImage: "/images/articles/wise-igaming-instant-settlement-2026.png",
+    featuredImage: "/images/articles/wise-igaming-instant-settlement-2026.jpg",
     author: AUTHORS[5],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "payments-fintech",
@@ -77584,7 +77584,7 @@ Content creators seeking to continue iGaming promotion must now implement formal
 The FTC's enforcement activity suggests alignment with state-level gambling regulators and international AML authorities, who have expressed concern about affiliate-channel transparency and player-acquisition opacity. Watch for similar enforcement waves from state AGs in key markets (Florida, California, New York) and international regulators including the UK Gambling Commission.
 
 Operators and networks should prioritize compliance audits in December 2026 and anticipate ongoing enforcement activity throughout 2027.`,
-    featuredImage: "/images/articles/ftc-igaming-affiliate-disclosure-enforcement-2026.png",
+    featuredImage: "/images/articles/ftc-igaming-affiliate-disclosure-enforcement-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "marketing-traffic",
@@ -77638,7 +77638,7 @@ GamCare itself has announced expanded service capacity for 2027, signaling expec
 ## Seasonal and Market Context
 
 The October-November demand surge aligns with predictable seasonal patterns: increased sports betting during football/rugby season, holiday promotional campaigns from operators, and acceleration of player acquisition spending ahead of year-end budget utilization. However, the year-over-year comparison indicates that the absolute pool of players experiencing vulnerability has expanded, not simply that seasonal concentration has intensified.`,
-    featuredImage: "/images/articles/gamcare-record-helpline-volume-uk-2026.png",
+    featuredImage: "/images/articles/gamcare-record-helpline-volume-uk-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-28T08:30:00Z",
     category: "industry-services",
@@ -77695,7 +77695,7 @@ Conversely, a ruling favoring the prediction market operators could establish a 
 The Second Circuit typically takes several months to rule on amicus briefs and appellate cases. Observers should monitor whether other states or industry bodies file similar briefs, as this could signal broader coalition-building around gambling authority. Additionally, any commentary from Connecticut's Attorney General or from Kalshi and Coinbase will indicate how vigorously each side intends to press its case.
 
 The prediction market sector remains volatile from a regulatory standpoint, with this appeal serving as a critical inflection point for how U.S. states will treat prediction contracts in the years ahead.`,
-    featuredImage: "/images/articles/blumenthal-connecticut-kalshi-coinbase-appeal-2026.png",
+    featuredImage: "/images/articles/blumenthal-connecticut-kalshi-coinbase-appeal-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "regulation",
@@ -77742,7 +77742,7 @@ The dispute escalated into federal court, where Connecticut sought preliminary i
 If Connecticut prevails, the state may emerge as a model for other jurisdictions considering similar enforcement. If the courts rule against the state, prediction markets could operate nationwide as a federally-supervised asset class, sidestepping traditional state gaming regulatory infrastructure entirely.
 
 The case underscores a broader tension in U.S. gambling regulation: how to accommodate financial innovation while protecting consumers and preserving state revenue streams derived from licensed gaming operations.`,
-    featuredImage: "/images/articles/connecticut-gambling-enforcement-prediction-markets-2026.png",
+    featuredImage: "/images/articles/connecticut-gambling-enforcement-prediction-markets-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "regulation",
@@ -77789,7 +77789,7 @@ Further, if states successfully enforce gambling classification against Coinbase
 Coinbase declined to comment for this article but has previously argued in court filings that prediction markets serve a legitimate price-discovery function akin to commodities trading and that federal oversight is sufficient to protect consumers.
 
 The Second Circuit's decision on Connecticut's appeal will be closely watched by other state regulators, fintech operators, and industry observers. A favorable ruling for Connecticut could trigger a cascade of similar enforcement actions across the country, fundamentally reshaping how crypto and fintech firms approach betting and prediction products.`,
-    featuredImage: "/images/articles/coinbase-prediction-market-regulatory-scrutiny-2026.png",
+    featuredImage: "/images/articles/coinbase-prediction-market-regulatory-scrutiny-2026.jpg",
     author: AUTHORS[5],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "payments-fintech",
@@ -77844,7 +77844,7 @@ Policy-wise, the debate centers on consumer protection versus innovation. Connec
 The outcome will reverberate across fintech, cryptocurrency, and iGaming sectors. If states prevail, expect a wave of licensing requirements that will increase operational costs and potentially fragment markets by state. If prediction market operators prevail, other digital betting innovations may rush to claim similar exemptions from state regulation, fragmenting the regulatory landscape in a different way.
 
 Meanwhile, state gaming regulators and legislators are closely monitoring the Second Circuit. Several states have already drafted legislation that would explicitly classify prediction markets as gambling or exempt them, depending on the state's regulatory philosophy. The Second Circuit decision will likely trigger a rush of legislative action as states seek to codify their preferred outcome.`,
-    featuredImage: "/images/articles/prediction-market-legal-analysis-state-federal-2026.png",
+    featuredImage: "/images/articles/prediction-market-legal-analysis-state-federal-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "industry-services",
@@ -77893,7 +77893,7 @@ Kalshi has not issued public statements about the litigation recently but has pr
 If Kalshi prevails, the company can continue operating across the country without state gaming licenses, maintaining its current business model. If the company loses, it faces the same choices as Coinbase: seek state licenses, restructure its offering, or exit specific markets. For a relatively young company in a competitive space, such outcomes could prove existential.
 
 The Second Circuit decision is expected within the coming months, though appeals courts typically take several quarters to issue rulings on cases of this complexity.`,
-    featuredImage: "/images/articles/kalshi-legal-battle-connecticut-gambling-2026.png",
+    featuredImage: "/images/articles/kalshi-legal-battle-connecticut-gambling-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "operators",
@@ -77950,7 +77950,7 @@ For DraftKings, Ontario represents approximately 12% of North American revenue�
 ## Regulatory Backdrop
 
 The AGCO has maintained a permissive licensing posture, recently announcing a third cohort of sportsbook authorizations expected by Q1 2027. This regulatory openness has paradoxically tightened margins by increasing competitor count. DraftKings' product investment can thus be read as a defensive move—locking retention against new entrants rather than purely expanding the addressable market.`,
-    featuredImage: "/images/articles/draftkings-ontario-sportsbook-launch-2026.png",
+    featuredImage: "/images/articles/draftkings-ontario-sportsbook-launch-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "operators",
@@ -78013,7 +78013,7 @@ Malta Gaming Authority approval is pending but expected by year-end, which would
 ## What Operators Should Monitor
 
 Operators evaluating migration should track: (1) regulatory approval announcements in their primary jurisdictions; (2) Stripe's public disclosure of minimum volume commitments (currently rumors of $5M+ monthly minimums for enterprise tier); and (3) competitive responses from incumbents—Paysafe signaled a "competitive response coming in Q4" but has not detailed pricing or product changes.`,
-    featuredImage: "/images/articles/stripe-igaming-payments-division-2026.png",
+    featuredImage: "/images/articles/stripe-igaming-payments-division-2026.jpg",
     author: AUTHORS[5],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "payments-fintech",
@@ -78066,7 +78066,7 @@ One beta operator (UK-licensed, not disclosed) reported reduction from 24 to 20 
 Evolution Gaming has dominated live casino since 2012, now representing approximately 55-60% of global live casino GGR. Pragmatic's historical live casino offering ranked third behind Playtech. This new product is explicitly positioned to close the feature gap: Evolution's premium tier includes live casino holds at 2.5-3% above Pragmatic's legacy product, partially justified by feature richness.
 
 Pragmatic's pricing strategy for "Live Intelligence" remains undisclosed, but industry sources indicate 50-100 bps reduction versus Evolution's premium rates. This creates genuine arbitrage for cost-conscious operators, though Evolution's installed base and feature maturity ensure continued market leadership.`,
-    featuredImage: "/images/articles/pragmatic-play-ai-live-casino-2026.png",
+    featuredImage: "/images/articles/pragmatic-play-ai-live-casino-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "slots-game-providers",
@@ -78109,7 +78109,7 @@ Barcelona Convention Bureau has provisioned lodging for approximately 15,000 con
 For operator and supplier planning purposes, exhibitor space remains available across all footprint tiers (10x10m to 20x40m), with application deadlines extending through December 20, 2026. Clarion has indicated space allocation decisions will be communicated by January 10, 2027.
 
 Attendees interested in early-bird registration should note that badge categories include Standard (supplier/affiliate), Premium (operator/licensee management), and Executive (C-level). Premium and Executive tier registrations typically sell out 45 days before event dates.`,
-    featuredImage: "/images/articles/ice-barcelona-2027-early-registration-2026.png",
+    featuredImage: "/images/articles/ice-barcelona-2027-early-registration-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "conferences-events",
@@ -78158,7 +78158,7 @@ The MGA emphasized that the new structure funds enhanced player protection techn
 ## What to Watch
 
 Operators holding multiple European licences will likely benchmark Malta's new fees against UK, Gibraltar, and Cyprus alternatives. If the tiered model proves sustainable and doesn't trigger mass migration, other European regulators may adopt similar frameworks. The MGA's public commitment to reinvestment credibility will be tested during 2027 Q1 implementation, when operators must file under new brackets and provide revenue substantiation.`,
-    featuredImage: "/images/articles/malta-gaming-authority-updates-remote-licence-fees-2026.png",
+    featuredImage: "/images/articles/malta-gaming-authority-updates-remote-licence-fees-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "regulation",
@@ -78208,7 +78208,7 @@ Playtech and Scientific Games already operate omnichannel portfolios in Italy; N
 ## Timeline to Rollout
 
 Operators can begin integrating titles immediately. First deployments are expected within Q1 2027, with full portfolio availability by mid-year. Novomatic will provide white-label integration support for smaller Italian operators lacking internal development capacity.`,
-    featuredImage: "/images/articles/novomatic-cross-platform-slots-italy-launch-2026.png",
+    featuredImage: "/images/articles/novomatic-cross-platform-slots-italy-launch-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "slots-game-providers",
@@ -78265,7 +78265,7 @@ Paysafe is rolling out the platform to customers incrementally. Early adopters i
 ## Longer-Term Implications
 
 If real-time settlement becomes standard, players may begin viewing multi-day payouts as a red flag—a potential signal of operator financial instability or deliberate delays. This could accelerate pressure on smaller operators and create consolidated advantage for major platforms partnered with well-capitalized processors. For Paysafe, the investment signals confidence in iGaming's sustained growth and appetite for backend innovation.`,
-    featuredImage: "/images/articles/paysafe-real-time-settlement-igaming-payouts-2026.png",
+    featuredImage: "/images/articles/paysafe-real-time-settlement-igaming-payouts-2026.jpg",
     author: AUTHORS[5],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "payments-fintech",
@@ -78323,7 +78323,7 @@ This regulatory alignment has enabled partnerships with payment processors and t
 ## What's Next
 
 BetKing plans Q4 expansion into Senegal and Côte d'Ivoire, pending licensing approval. The operator is also exploring acquisition targets among smaller regional operators, aiming for consolidation play similar to what occurred in European markets a decade ago. If BetKing's trajectory continues, it may eventually attract attention from major global operators looking to build African exposure through acquisition rather than organic entry.`,
-    featuredImage: "/images/articles/betking-record-q3-performance-african-markets-2026.png",
+    featuredImage: "/images/articles/betking-record-q3-performance-african-markets-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "operators",
@@ -78382,7 +78382,7 @@ The surge in affiliate activity is concentrating traffic toward larger, more est
 ## Regulatory Considerations
 
 As affiliate volumes increase, so do compliance requirements. Operators are auditing affiliate partners more rigorously to ensure responsible gambling messaging and accurate marketing claims. Some operators have tightened affiliate policies to exclude methods flagged as aggressive or non-compliant with regional advertising standards.`,
-    featuredImage: "/images/articles/affiliate-networks-surge-igaming-recruitment-campaigns-2026.png",
+    featuredImage: "/images/articles/affiliate-networks-surge-igaming-recruitment-campaigns-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-11-29T08:30:00Z",
     category: "marketing-traffic",
@@ -78502,7 +78502,7 @@ The operator has already established footholds in several Canadian provinces and
 Operator leadership changes often precede major market moves. Jackman's appointment indicates PointsBet is preparing for simultaneous operations across multiple regulatory environments—a complex undertaking that requires experienced management familiar with Canadian provincial requirements, marketing restrictions, and consumer protection obligations.
 
 For the broader Canadian iGaming sector, the move reflects ongoing confidence in market growth despite regulatory tightening in some areas. PointsBet's willingness to invest in senior management roles demonstrates that licensed operators still see substantial opportunity in the Canadian market, even as global regulatory scrutiny intensifies.`,
-    featuredImage: "/images/articles/pointsbet-brett-jackman-gm-canada-2026.png",
+    featuredImage: "/images/articles/pointsbet-brett-jackman-gm-canada-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "operators",
@@ -78553,7 +78553,7 @@ For the broader African iGaming sector, South Africa's approach offers a templat
 ## What to Watch
 
 Monitor whether this trade body secures formal partnership status with South Africa's gambling regulator and what enforcement tools it gains access to. Additionally, watch for specific campaigns targeting consumers currently using unlicensed platforms—success will likely depend on demonstrating concrete consumer benefits from licensed operators.`,
-    featuredImage: "/images/articles/south-africa-betting-trade-body-illegal-gambling-2026.png",
+    featuredImage: "/images/articles/south-africa-betting-trade-body-illegal-gambling-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -78611,7 +78611,7 @@ Operators and regulators must address the gap between GAMSTOP and unlicensed gam
 ## What to Watch
 
 Monitor whether the UK Gambling Commission increases resources dedicated to unlicensed operator disruption. Additionally, track whether future GAMSTOP reforms address the GAMSTOP-to-unlicensed migration pattern identified in this research. Industry stakeholders should consider whether licensed operators bear responsibility for this outcome and what modifications to player controls might prevent exclusion-driven migration.`,
-    featuredImage: "/images/articles/betblocker-survey-unlicensed-gambling-uk-2026.png",
+    featuredImage: "/images/articles/betblocker-survey-unlicensed-gambling-uk-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "marketing-traffic",
@@ -78668,7 +78668,7 @@ The role also signals Betr's strategic positioning within the increasingly crowd
 ## What to Watch
 
 Monitor what specific features or content offerings Betr launches featuring Romo's predictive capabilities. Track whether other platforms respond with similar expert personality appointments, potentially driving a talent acquisition arms race in sports betting content. Additionally, assess whether this model proves effective in driving customer acquisition and retention for Betr, potentially validating the broader industry trend of celebrity integration into platform operations.`,
-    featuredImage: "/images/articles/betr-tony-romo-chief-predictions-officer-2026.png",
+    featuredImage: "/images/articles/betr-tony-romo-chief-predictions-officer-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "industry-services",
@@ -78739,7 +78739,7 @@ For Cirsa shareholders, approval of the transaction allows liquidity and exits a
 ## What to Watch
 
 Monitor progress toward satisfaction of outstanding conditions, particularly Spanish regulatory approval and antitrust clearance. Track whether the merged entity initiates technology consolidation or player migration between platforms. Additionally, assess whether this combination triggers additional consolidation activity among other mid-sized European operators seeking similar scale efficiencies.`,
-    featuredImage: "/images/articles/cirsa-lottomatica-merger-approved-shareholders-2026.png",
+    featuredImage: "/images/articles/cirsa-lottomatica-merger-approved-shareholders-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -78785,7 +78785,7 @@ Mah's nearly two-decade association with Ainsworth reflects deep institutional k
 The departure creates an immediate need for Ainsworth to identify and onboard a new chief financial officer during a competitive talent market. The search will likely focus on candidates with experience in gaming operations, regulatory compliance, and capital markets engagement—skills essential for navigating the current competitive landscape.
 
 For investors and stakeholders, the transition period will be a critical test of Ainsworth's governance structures and succession planning capabilities. The strength of the company's finance function and the seamlessness of this handoff could influence confidence in management's ability to execute long-term strategic objectives.`,
-    featuredImage: "/images/articles/ainsworth-cfo-lynn-mah-departure-2026.png",
+    featuredImage: "/images/articles/ainsworth-cfo-lynn-mah-departure-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "operators",
@@ -78832,7 +78832,7 @@ Fuchs's characterization of the conflict as "an even bigger juggernaut" suggests
 ## Implications for the Broader Platform Economy
 
 This approach establishes a template for how licensed operators might challenge dominant platforms across Europe. If successful, it could embolden similar coalitions in other sectors and demonstrate that European regulatory coordination can constrain platform behavior despite the companies' technical and financial advantages. The case will likely influence how EU regulators and member states approach future platform accountability questions.`,
-    featuredImage: "/images/articles/vnlok-meta-legal-escalation-brussels-2026.png",
+    featuredImage: "/images/articles/vnlok-meta-legal-escalation-brussels-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -78880,7 +78880,7 @@ The case highlights a critical gap in consumer protection: even in highly regula
 ## Broader Context
 
 South Korea maintains one of Asia's most sophisticated gaming regulatory frameworks, yet fraud schemes continue to thrive through digital channels and third-party platforms. The sentencing sends a signal of regulatory enforcement, but the volume of victims suggests that deterrence messaging has not yet achieved saturation in the target player population. Similar patterns have emerged in other markets, indicating that lottery fraud represents a persistent, geographically distributed problem requiring coordinated, multi-channel consumer education responses.`,
-    featuredImage: "/images/articles/south-korea-lottery-scam-sentencing-2026.png",
+    featuredImage: "/images/articles/south-korea-lottery-scam-sentencing-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -78927,7 +78927,7 @@ Alberta's performance benchmarks favorably against other Canadian provinces and 
 ## What Operators Should Watch
 
 The sustainability of October's growth rate will be critical for forecasting Q4 2026 and 2027 planning. If the surge represents structural market expansion rather than seasonal volatility, operators may justify further investment in Alberta-based customer acquisition and retention programs. Conversely, if growth moderates in November and December, it would suggest October was an outlier requiring explanation through specific promotional or product factors.`,
-    featuredImage: "/images/articles/alberta-igaming-revenue-record-october-2026.png",
+    featuredImage: "/images/articles/alberta-igaming-revenue-record-october-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "industry-services",
@@ -78974,7 +78974,7 @@ The December 15 launch timing places the product in market ahead of the NBA's mi
 ## Regulatory and Industry Implications
 
 The launch underscores regulatory acceptance of sports-performance derivatives as legitimate financial instruments distinct from consumer gambling products. This distinction may influence broader discussions around prediction markets, sports wagering, and the appropriate regulatory classification of different categories of sports-linked financial activity. For gaming operators, CME's entry demonstrates institutional capital's appetite for sports outcome speculation, potentially validating continued investment in sports betting infrastructure and markets.`,
-    featuredImage: "/images/articles/cme-nba-futures-launch-december-2026.png",
+    featuredImage: "/images/articles/cme-nba-futures-launch-december-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -79021,7 +79021,7 @@ Member states retain autonomy to set their own gaming taxes and regulatory appro
 Individual member states may intensify their own gambling taxation initiatives in the coming months. France, Italy, Spain, and Germany—which collectively represent over 60% of Europe's regulated gaming revenue—are likely to pursue more aggressive tax policies independently.
 
 The failure to establish an EU-wide framework also leaves regulatory arbitrage opportunities open and may inadvertently benefit unlicensed operators who exploit jurisdictional inconsistencies. Industry stakeholders should monitor whether the European Commission revisits this proposal in 2027 budget cycles or shifts focus to advertising and consumer protection harmonization instead.`,
-    featuredImage: "/images/articles/eu-gambling-tax-proposal-dropped-2026.png",
+    featuredImage: "/images/articles/eu-gambling-tax-proposal-dropped-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -79077,7 +79077,7 @@ Experts argue the whitelist alone is insufficient without parallel enforcement a
 - Social media channels where illegal gambling is marketed
 
 The Gambling Commission's ongoing Google negotiations represent an important first step, but industry observers caution that policymakers must simultaneously strengthen enforcement against illegal competitors rather than simply restricting licensed operator advertising. Without this dual approach, the whitelist risks becoming counterproductive regulation that protects neither consumers nor legitimate market participants.`,
-    featuredImage: "/images/articles/google-gambling-whitelist-black-market-risk-2026.png",
+    featuredImage: "/images/articles/google-gambling-whitelist-black-market-risk-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "marketing-traffic",
@@ -79135,7 +79135,7 @@ Lottery operators nationwide should review their protocols for:
 The temporary injunction does not resolve the underlying immigration issues but does signal the court's willingness to scrutinize law enforcement conduct. Lottery administrators should monitor the case's development, as outcomes could influence how state agencies handle sensitive prize claims involving foreign nationals or individuals with uncertain citizenship status.
 
 The case will likely continue through federal court, potentially establishing precedent for how immigration enforcement and gaming operations intersect under U.S. law.`,
-    featuredImage: "/images/articles/massachusetts-lottery-winner-deportation-blocked-2026.png",
+    featuredImage: "/images/articles/massachusetts-lottery-winner-deportation-blocked-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -79188,7 +79188,7 @@ If courts determine that prediction markets constitute illegal gambling or unreg
 The expanded evidence analysis suggests prosecutors are building a comprehensive record of platform operations, user behavior, and profit models. Operators should prepare for potential enforcement actions or regulatory demands regardless of this case's outcome.
 
 The Second Circuit's eventual ruling—expected in coming months—will likely establish binding precedent for how federal courts interpret prediction market regulation, making this case essential monitoring for all stakeholders operating in the information market space.`,
-    featuredImage: "/images/articles/soldier-polymarket-evidence-trial-second-circuit-2026.png",
+    featuredImage: "/images/articles/soldier-polymarket-evidence-trial-second-circuit-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "industry-services",
@@ -79245,7 +79245,7 @@ Binion's genuine contributions to Las Vegas gaming—including pioneering the Wo
 For modern operators and gaming historians, accurately attributing design innovations matters. It establishes how the industry actually evolved and prevents false attributions that distort understanding of gaming floor operations and aesthetic development.
 
 As casinos continue building heritage narratives around their properties and founders, verifying historical claims becomes increasingly important. Binion's Horseshoe's genuine legacy is substantial enough to withstand scrutiny—but the broader lesson is that gaming history, like all industrial history, benefits from rigorous documentation rather than romantic storytelling.`,
-    featuredImage: "/images/articles/benny-binion-first-casino-carpet-myth-2026.png",
+    featuredImage: "/images/articles/benny-binion-first-casino-carpet-myth-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "slots-game-providers",
@@ -79295,7 +79295,7 @@ The sportsbook operator has been active in Ontario and other provinces where reg
 Operator leadership changes in regulated markets often precede major product launches or geographic expansion. The timing of Jackman's appointment—paired with PointsBet's Alberta strategy—suggests the company is positioning for accelerated growth in one of Canada's larger provincial markets.
 
 For competing operators and provincial regulators, the move reinforces that Canada's fragmented provincial betting landscape continues to attract international sportsbook operators willing to invest in localized management and compliance infrastructure.`,
-    featuredImage: "/images/articles/pointsbet-canada-brett-jackman-general-manager-2026.png",
+    featuredImage: "/images/articles/pointsbet-canada-brett-jackman-general-manager-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-11-30T08:30:00Z",
     category: "operators",
@@ -79350,7 +79350,7 @@ The UK Gambling Commission has prioritized enforcement against illegal operators
 Regulators and operators may need to reconsider how self-exclusion integrates with the broader player protection ecosystem. If GAMSTOP users are systematically finding alternative (illegal) gambling channels, the self-exclusion scheme requires structural revision.
 
 The survey also highlights the importance of tools like BetBlocker itself—third-party technology that can intercept access to unregulated sites. As compliance and enforcement efforts continue, operator and regulator collaboration on both legal market access and player safety will likely intensify.`,
-    featuredImage: "/images/articles/betblocker-survey-unlicensed-gambling-users-skip-checks-2026.png",
+    featuredImage: "/images/articles/betblocker-survey-unlicensed-gambling-users-skip-checks-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-30T08:30:00Z",
     category: "regulation",
@@ -79413,7 +79413,7 @@ Smaller operators and newer market entrants face particular pressure, as they of
 The 2026 salary survey provides a real-time snapshot of industry cost pressure and talent reallocation. For HR teams and finance planners, the data will inform compensation strategy heading into 2027. For the broader industry, it signals that sustainable growth increasingly depends on AI capability and regulatory infrastructure—not just customer acquisition volume.
 
 Full details from the iGB-Pentasia Salary Survey 2026 are expected to be published in coming weeks.`,
-    featuredImage: "/images/articles/igb-pentasia-salary-survey-ai-tax-regulatory-2026.png",
+    featuredImage: "/images/articles/igb-pentasia-salary-survey-ai-tax-regulatory-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-30T08:30:00Z",
     category: "industry-services",
@@ -79464,7 +79464,7 @@ Fuchs's comment hints at a coordinated effort possibly involving operators from 
 Meta's commercial relationship with iGaming operators hinges on advertising placement, audience targeting, and user acquisition at scale. If VNLOK prevails at the EU level, remedies could range from mandatory compliance audits to changes in algorithmic placement, affiliate disclosure rules, or account-verification protocols that ripple across all European operators reliant on Meta's ad infrastructure.
 
 The case also signals that European operators, historically fragmented by national licensing, are increasingly comfortable pursuing coordinated regulatory strategies. This coalition-building approach may set a precedent for future disputes with global tech platforms over market access and competitive conditions.`,
-    featuredImage: "/images/articles/vnlok-meta-brussels-escalation-2026.png",
+    featuredImage: "/images/articles/vnlok-meta-brussels-escalation-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-30T08:30:00Z",
     category: "regulation",
@@ -79514,7 +79514,7 @@ The proposal signals that prediction markets are no longer niche betting platfor
 For operators, the legislation introduces regulatory risk but also legitimacy. A federal ban on official participation could paradoxically strengthen the market by clarifying that lawmakers view prediction markets as genuine financial infrastructure worthy of regulatory intervention—not frivolous betting. Platforms may respond by implementing robust know-your-customer protocols, beneficial ownership verification, and insider-status screening to demonstrate compliance readiness.
 
 The timing also matters: as prediction markets gain traction ahead of the 2028 election cycle, this legislative effort reflects preemptive concern about election-betting and information asymmetries. Expect this issue to accelerate as more prediction market platforms launch and trading volumes scale.`,
-    featuredImage: "/images/articles/us-prediction-market-federal-ban-2026.png",
+    featuredImage: "/images/articles/us-prediction-market-federal-ban-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-30T08:30:00Z",
     category: "industry-services",
@@ -79563,7 +79563,7 @@ However, the absence of an EU framework may also mean continued regulatory fragm
 While the unified tax proposal has been shelved from the current budget cycle, stakeholders should monitor whether Costa's administration revisits the idea in future fiscal planning rounds. National regulators in key markets such as Germany, Spain, and Italy may accelerate their own tax reform discussions, knowing they will not face a competing EU mandate.
 
 Meanwhile, operators already licensed in multiple jurisdictions will need to continue managing distinct tax obligations country by country, with no near-term relief from administrative complexity.`,
-    featuredImage: "/images/articles/eu-gambling-tax-proposal-dropped-budget-2026.png",
+    featuredImage: "/images/articles/eu-gambling-tax-proposal-dropped-budget-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-30T08:30:00Z",
     category: "regulation",
@@ -79612,7 +79612,7 @@ Massachusetts Lottery officials have not publicly commented on whether Velasquez
 For state lottery and regulated gaming operators, the case serves as a cautionary example of unforeseen liability when player personal data intersects with federal enforcement activities. Operators already manage robust KYC (Know Your Customer) protocols for compliance purposes; this case suggests those same data points can create unexpected legal exposures.
 
 The temporary injunction remains in place pending further court review. The outcome could influence how state lotteries approach sensitive player information and their obligations—or lack thereof—when immigration questions arise during prize claims.`,
-    featuredImage: "/images/articles/massachusetts-lottery-winner-deportation-halted-ice-2026.png",
+    featuredImage: "/images/articles/massachusetts-lottery-winner-deportation-halted-ice-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-30T08:30:00Z",
     category: "regulation",
@@ -79664,7 +79664,7 @@ For modern casino operators, particularly heritage properties seeking to leverag
 Brand narratives built on inaccurate historical foundations risk reputational damage if corrected by external researchers or media. As gaming history becomes increasingly documented and scrutinised, properties should prioritise accuracy in heritage communications.
 
 The Horseshoe remains a significant landmark in Las Vegas history, but its significance rests on its genuine innovations rather than potentially mythologised 'firsts.'`,
-    featuredImage: "/images/articles/binnions-horseshoe-carpet-myth-debunked-2026.png",
+    featuredImage: "/images/articles/binnions-horseshoe-carpet-myth-debunked-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-11-30T08:30:00Z",
     category: "industry-services",
@@ -79715,7 +79715,7 @@ The evidentiary dispute carries significance beyond this individual case. If the
 The Second Circuit's eventual ruling could influence how platforms like Polymarket navigate compliance with federal financial and gaming regulations, particularly regarding transaction reporting and market surveillance obligations.
 
 The trial timeline has not been publicly disclosed, though the motion hearing is expected to proceed in the coming weeks.`,
-    featuredImage: "/images/articles/soldier-blocks-polymarket-evidence-trial-2026.png",
+    featuredImage: "/images/articles/soldier-blocks-polymarket-evidence-trial-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-11-30T08:30:00Z",
     category: "regulation",
