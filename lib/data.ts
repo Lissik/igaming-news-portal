@@ -80541,6 +80541,705 @@ Wynn's visible leadership on this issue may prompt peer venues to implement simi
     metaDescription: "Las Vegas poker venues ban cellphones at tables to prevent 'Russian Scheme' electronic cheating exploits in organized gaming fraud operations.",
     likes: 10,
     comments: [],
+  },
+
+  {
+    id: "1663",
+    slug: "las-vegas-gaming-revenue-october-2026",
+    language: "en",
+    translationGroupId: "tg-1663",
+    title: "Las Vegas Gaming Revenue Surges in October 2026 Despite Tourism Dip",
+    excerpt: "Las Vegas gaming revenue surges in October 2026 as baccarat drives exceptional performance despite flat tourism and air traffic numbers.",
+    content: `## October Gaming Performance Defies Visitor Trends
+
+Las Vegas gaming operators closed out October 2026 with strong revenue results, bucking seasonal expectations as baccarat play reached exceptional levels. The performance comes despite tourism and air traffic figures remaining below historical norms for the period, underscoring a shift in how gaming revenue correlates with visitor volumes.
+
+## Baccarat Drives the Surge
+
+The standout performer was table game play, particularly baccarat, which accounted for the revenue uplift. This concentration in a single game category suggests that core gaming audiences—particularly those with higher average wagers—maintained strong visitation even as general tourist traffic lagged.
+
+## Market Implications
+
+The divergence between visitor counts and gaming revenue has significant implications for casino management strategies. Rather than relying on volume-based marketing to drive growth, operators may increasingly focus on customer quality metrics and high-value player retention. The strong baccarat performance also highlights the continued importance of Asian and international premium gaming segments to Las Vegas properties.
+
+For industry analysts, October's results challenge the assumption that depressed tourism automatically signals gaming revenue headwinds. Instead, the data suggests Las Vegas gaming is becoming more segmented, with premium players driving disproportionate revenue contribution.`,
+    featuredImage: "/images/articles/las-vegas-gaming-revenue-october-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t12633", label: "Las Vegas", slug: "las-vegas" },
+      { id: "t12634", label: "gaming revenue", slug: "gaming-revenue" },
+      { id: "t12635", label: "baccarat", slug: "baccarat" },
+      { id: "t12636", label: "October 2026", slug: "october-2026" },
+      { id: "t12637", label: "table games", slug: "table-games" },
+      { id: "t12638", label: "casino operations", slug: "casino-operations" },
+      { id: "t12639", label: "Nevada", slug: "nevada" },
+      { id: "t12640", label: "market performance", slug: "market-performance" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Las Vegas Gaming Revenue Surges in October 2026 Despite Tourism Dip | iGaming Pulse",
+    metaDescription: "Las Vegas gaming revenue surges in October 2026 as baccarat drives exceptional performance despite flat tourism and air traffic numbers.",
+    likes: 18,
+    comments: [],
+  },
+
+  {
+    id: "1664",
+    slug: "norway-unlicensed-gambling-blocking-review-2026",
+    language: "en",
+    translationGroupId: "tg-1664",
+    title: "Norway to Review Unlicensed Gambling Website Blocking Impact",
+    excerpt: "Norway's gambling regulator launches review of website blocking effectiveness against unlicensed operators, with potential regulatory changes ahead.",
+    content: `## Regulatory Review Underway
+
+Norway's gambling authority has initiated a formal assessment of its blocking strategy for unlicensed gambling websites, according to guidance from a department director at the Norwegian Lottery Authority. The review will examine both the effectiveness of current blocking measures and their broader impact on the regulated market.
+
+## Dual Focus: Enforcement and Regulation
+
+The assessment has two primary components. First, regulators will evaluate how successfully blocking mechanisms have reduced player access to illegal gambling platforms. Second, and importantly, the review will determine whether existing regulations require amendments to address enforcement gaps or market distortions created by the blocking regime.
+
+## Implications for Compliance
+
+This systematic approach suggests Norway may be preparing regulatory updates based on real-world enforcement data. Licensed operators should monitor developments closely, as changes could affect competitive dynamics, compliance requirements, or the effectiveness of player protection measures. The review may also provide insights for other Nordic regulators considering similar enforcement tools.
+
+For unlicensed operators and affiliate networks, the assessment could lead to more sophisticated blocking technology or expanded regulatory scope. The outcome will likely influence how European regulators approach the technical and legal challenges of combating illegal gambling in an increasingly digital market.`,
+    featuredImage: "/images/articles/norway-unlicensed-gambling-blocking-review-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t12641", label: "Norway", slug: "norway" },
+      { id: "t12642", label: "regulation", slug: "regulation" },
+      { id: "t12643", label: "unlicensed gambling", slug: "unlicensed-gambling" },
+      { id: "t12644", label: "website blocking", slug: "website-blocking" },
+      { id: "t12645", label: "enforcement", slug: "enforcement" },
+      { id: "t12646", label: "Norwegian Lottery Authority", slug: "norwegian-lottery-authority" },
+      { id: "t12647", label: "2026", slug: "2026" },
+      { id: "t12648", label: "compliance", slug: "compliance" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Norway to Review Unlicensed Gambling Website Blocking Impact | iGaming Pulse",
+    metaDescription: "Norway's gambling regulator launches review of website blocking effectiveness against unlicensed operators, with potential regulatory changes ahead.",
+    likes: 22,
+    comments: [],
+  },
+
+  {
+    id: "1665",
+    slug: "bulgarian-sports-federations-gambling-ad-ban-2026",
+    language: "en",
+    translationGroupId: "tg-1665",
+    title: "Bulgarian Sports Federations Warn Gambling Ad Ban Could Harm Funding",
+    excerpt: "Bulgarian sports federations argue that a proposed gambling advertising ban would devastate athlete funding and sports development programs.",
+    content: `## Sports Industry Faces Funding Crisis Risk
+
+Bulgarian sports federations have formally challenged a proposed gambling advertising restriction, filing an open letter that makes an economic case against the ban. The federations argue that gambling sponsorships and advertising represent critical revenue streams for sports programs, athlete development, and event organization across the country.
+
+## The Funding Dependency Question
+
+The letter frames gambling advertising restrictions not as a harm reduction measure, but as an inadvertent policy that penalizes sports sectors for regulatory issues originating elsewhere. Bulgarian sports federations contend that linking gambling advertising curbs to sports funding creates a false equivalency—that sports should not be treated as a vehicle for gambling promotion simply because current sponsorship models rely on gambling sector investment.
+
+## Regulatory Positioning
+
+The federation response highlights a critical tension in European gambling regulation. While many jurisdictions pursue advertising restrictions to address problem gambling and consumer protection concerns, sports organizations increasingly argue that these measures lack nuanced targeting and produce disproportionate collateral effects.
+
+## Precedent in European Markets
+
+Bulgaria's situation mirrors debates in other European countries where sports funding models have become intertwined with gambling sector relationships. The outcome in Bulgaria—whether regulators proceed with advertising restrictions despite sports industry opposition, or modify the approach—could influence how other European regulators balance public health objectives against sectoral economic impacts.
+
+For gambling operators with sports partnerships, the Bulgarian case underscores the importance of engaging with sports stakeholders and demonstrating alternative funding models before regulatory restrictions are finalized.`,
+    featuredImage: "/images/articles/bulgarian-sports-federations-gambling-ad-ban-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t12649", label: "Bulgaria", slug: "bulgaria" },
+      { id: "t12650", label: "gambling advertising", slug: "gambling-advertising" },
+      { id: "t12651", label: "sponsorship", slug: "sponsorship" },
+      { id: "t12652", label: "sports funding", slug: "sports-funding" },
+      { id: "t12653", label: "regulation", slug: "regulation" },
+      { id: "t12654", label: "advocacy", slug: "advocacy" },
+      { id: "t12655", label: "public health", slug: "public-health" },
+      { id: "t12656", label: "2026", slug: "2026" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Bulgarian Sports Federations Warn Gambling Ad Ban Could Harm Funding | iGaming Pulse",
+    metaDescription: "Bulgarian sports federations argue that a proposed gambling advertising ban would devastate athlete funding and sports development programs.",
+    likes: 12,
+    comments: [],
+  },
+
+  {
+    id: "1666",
+    slug: "igb-pentasia-salary-survey-2026",
+    language: "en",
+    translationGroupId: "tg-1666",
+    title: "iGaming Salary Survey 2026: Caution, Consolidation and Specialist Demand",
+    excerpt: "New salary survey reveals iGaming sector prioritizing specialist hiring while consolidation and caution constrain general employment growth.",
+    content: `## Three Defining Trends Emerge
+
+The iGB-Pentasia Salary Survey 2026 has identified three interconnected trends reshaping compensation and employment patterns across the gaming industry. According to analysis from the Conexus Group's Brooke Petersen, cautious hiring practices, ongoing consolidation, and concentrated demand for specialized roles are redefining labor market dynamics.
+
+## Specialist Roles Command Premium
+
+The survey data shows pronounced salary growth for specialist positions—particularly in compliance, regulatory affairs, data analytics, and product development—while generalist roles experience compressed wage growth. This bifurcation reflects industry maturation; as operators face more complex regulatory environments and competitive pressure, demand for deep technical expertise has outpaced demand for broad-based management capabilities.
+
+## Consolidation Pressures
+
+Sector consolidation continues to influence employment strategies. Mergers and acquisitions reduce overall headcount needs as overlapping functions consolidate, dampening net job creation even as revenue grows. This dynamic particularly affects mid-level management and support functions, where redundancy is highest post-merger.
+
+## Hiring Caution Persists
+
+The survey captures an industry still exercising restraint in headcount expansion despite profitability. This caution reflects uncertainty around regulatory developments, competitive saturation in mature markets, and economic concerns. Operators are opting to increase specialist capacity through targeted hiring rather than broad team expansion.
+
+## Strategic Implications
+
+For professionals in the iGaming sector, the data suggests career advancement increasingly depends on building deep expertise in high-demand specializations. For operators, the trend validates investment in training and retention programs for specialists while maintaining lean general management structures. The salary survey will be released in full in coming weeks.`,
+    featuredImage: "/images/articles/igb-pentasia-salary-survey-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t12657", label: "salary survey", slug: "salary-survey" },
+      { id: "t12658", label: "iGB-Pentasia", slug: "igb-pentasia" },
+      { id: "t12659", label: "hiring trends", slug: "hiring-trends" },
+      { id: "t12660", label: "compensation", slug: "compensation" },
+      { id: "t12661", label: "2026", slug: "2026" },
+      { id: "t12662", label: "consolidation", slug: "consolidation" },
+      { id: "t12663", label: "specialist roles", slug: "specialist-roles" },
+      { id: "t12664", label: "HR strategy", slug: "hr-strategy" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "iGaming Salary Survey 2026: Caution, Consolidation and Specialist Demand | iGaming Pulse",
+    metaDescription: "New salary survey reveals iGaming sector prioritizing specialist hiring while consolidation and caution constrain general employment growth.",
+    likes: 12,
+    comments: [],
+  },
+
+  {
+    id: "1667",
+    slug: "kaizen-gaming-leadership-transition-dimarakis-ceo-2026",
+    language: "en",
+    translationGroupId: "tg-1667",
+    title: "Kaizen Gaming Leadership Transition: Dimarakis Named CEO in 2026",
+    excerpt: "Kaizen Gaming names 21-year veteran Aris Dimarakis as new CEO, with founder Daskalakis transitioning to board chairman.",
+    content: `## Kaizen Gaming Appoints Aris Dimarakis as New Chief Executive
+
+Kaizen Gaming has announced a leadership transition that will see Aris Dimarakis assume the position of chief executive officer on 1 February 2027. The appointment marks a significant moment for the Athens-based operator, as co-founder George Daskalakis steps back from day-to-day operations after leading the company through years of rapid expansion across regulated markets.
+
+Dimarakis brings two decades of institutional knowledge to the role. The executive has spent 21 years at Kaizen Gaming, providing deep familiarity with the company's operations, strategic priorities, and market positioning across Europe and beyond. His promotion from within reflects the company's confidence in developing leadership talent from its existing management ranks.
+
+## Transition Architecture Ensures Continuity
+
+The transition has been structured to minimize operational disruption. Daskalakis will remain in an advisory capacity until 1 April 2027, overlapping with Dimarakis's initial weeks as CEO to support knowledge transfer and ensure continuity of strategic initiatives. Following this transition period, Daskalakis will assume the position of board chairman, maintaining governance-level involvement in the company's direction.
+
+This staggered handover approach reflects best practices in leadership succession planning, particularly in the competitive iGaming sector where market execution and stakeholder confidence are critical. Retaining Daskalakis at board level preserves the company's founding vision and provides continuity to investors and business partners.
+
+## Industry Implications
+
+The announcement comes at a time when major iGaming operators are increasingly emphasizing management depth and succession planning. Kaizen Gaming's decision to promote internally rather than recruit externally signals confidence in its organizational development capabilities—a differentiator in an industry where talent competition remains intense.
+
+For the iGaming B2B community, the transition underscores the maturation of operator governance structures as the sector continues consolidation and regulatory pressures reshape the competitive landscape.`,
+    featuredImage: "/images/articles/kaizen-gaming-leadership-transition-dimarakis-ceo-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t12665", label: "leadership", slug: "leadership" },
+      { id: "t12666", label: "CEO transition", slug: "ceo-transition" },
+      { id: "t12667", label: "Kaizen Gaming", slug: "kaizen-gaming" },
+      { id: "t12668", label: "George Daskalakis", slug: "george-daskalakis" },
+      { id: "t12669", label: "Aris Dimarakis", slug: "aris-dimarakis" },
+      { id: "t12670", label: "board chairman", slug: "board-chairman" },
+      { id: "t12671", label: "operator news", slug: "operator-news" },
+      { id: "t12672", label: "2026", slug: "2026" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Kaizen Gaming Leadership Transition: Dimarakis Named CEO in 2026 | iGaming Pulse",
+    metaDescription: "Kaizen Gaming names 21-year veteran Aris Dimarakis as new CEO, with founder Daskalakis transitioning to board chairman.",
+    likes: 16,
+    comments: [],
+  },
+
+  {
+    id: "1668",
+    slug: "cftc-nominations-senate-confirmation-2026",
+    language: "en",
+    translationGroupId: "tg-1668",
+    title: "CFTC Nominations Advance in Senate Ahead of Congress Transition",
+    excerpt: "CFTC nominations advance to full Senate vote with limited time before new Congress convenes in January.",
+    content: `## CFTC Nominations Cleared for Full Senate as Clock Ticks
+
+Two nominations for the Commodity Futures Trading Commission have cleared committee review and now face consideration by the full U.S. Senate. The movement represents a step forward in the confirmation process, but timing remains critical as a new Congress is set to convene in January 2027.
+
+The nominations carry particular significance for the derivatives and prediction markets sector, areas under CFTC jurisdiction that have seen growing activity from iGaming and wagering-adjacent platforms. Regulatory clarity from CFTC leadership is essential as these markets continue to develop and attract institutional participants.
+
+## Race Against the Congressional Calendar
+
+The Senate confirmation process operates under strict procedural timelines, and the transition to a new Congress presents a hard deadline. Any nominations not confirmed before 3 January 2027 would typically be returned to the White House and require resubmission in the new Congress, potentially delaying regulatory leadership continuity.
+
+Commentators in the derivatives and prediction markets space are closely watching whether the Senate can accommodate the confirmations before the year ends. The CFTC's current leadership composition and regulatory priorities could shift depending on confirmation outcomes.
+
+## Implications for iGaming and Prediction Markets
+
+The CFTC has emerged as a key regulator in the prediction markets space, particularly following regulatory developments around event contracts and derivatives trading. New leadership at the commission could signal shifts in enforcement priorities, guidance on novel product structures, or oversight intensity as the agency balances market development with investor protection mandates.`,
+    featuredImage: "/images/articles/cftc-nominations-senate-confirmation-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t12673", label: "CFTC", slug: "cftc" },
+      { id: "t12674", label: "regulation", slug: "regulation" },
+      { id: "t12675", label: "nominations", slug: "nominations" },
+      { id: "t12676", label: "Senate", slug: "senate" },
+      { id: "t12677", label: "prediction markets", slug: "prediction-markets" },
+      { id: "t12678", label: "U.S. derivatives", slug: "u-s-derivatives" },
+      { id: "t12679", label: "regulatory oversight", slug: "regulatory-oversight" },
+      { id: "t12680", label: "2026", slug: "2026" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "CFTC Nominations Advance in Senate Ahead of Congress Transition | iGaming Pulse",
+    metaDescription: "CFTC nominations advance to full Senate vote with limited time before new Congress convenes in January.",
+    likes: 22,
+    comments: [],
+  },
+
+  {
+    id: "1669",
+    slug: "interactive-brokers-cboe-event-contracts-prediction-markets-2026",
+    language: "en",
+    translationGroupId: "tg-1669",
+    title: "Interactive Brokers Adds Cboe Event Contracts to Prediction Markets",
+    excerpt: "Interactive Brokers clients gain access to Cboe's new KPI event contracts, expanding prediction market derivatives availability.",
+    content: `## Interactive Brokers Launches Cboe Event Contracts for Prediction Markets
+
+Interactive Brokers has integrated new key performance indicator (KPI) event contracts from Cboe Global Markets into its client trading platform, marking the latest expansion of prediction market infrastructure at a major institutional brokerage.
+
+The move follows SEC approval granted in October, which cleared the way for Cboe to list and trade KPI-based event contracts. These instruments allow traders to position on specific business performance metrics, economic indicators, or other measurable events—functionality that parallels event-based wagering structures but operates within traditional securities market regulation and oversight.
+
+## Institutional Adoption Accelerating
+
+The availability of prediction market products through mainstream brokerages represents a significant maturation phase for the sector. Interactive Brokers' client base—primarily institutional and sophisticated retail traders—brings institutional capital and risk management practices to prediction markets that have historically been dominated by retail-focused platforms.
+
+This expansion demonstrates that financial regulators and exchanges are becoming comfortable with event-based derivative products, particularly when structured around transparent, verifiable metrics. The SEC's approval pathway for such contracts suggests a framework for future product development in this category.
+
+## Implications for Wagering and iGaming
+
+While prediction markets and iGaming operate under different regulatory regimes, the parallel development of event-contract infrastructure at institutional brokerages creates interesting market dynamics. Both sectors are increasingly focused on event-based outcomes with measurable resolution criteria, and institutional adoption of prediction market products may legitimize the concept of outcome-based financial instruments across regulatory jurisdictions.
+
+For iGaming operators, the expansion of institutional prediction markets demonstrates that event-based betting infrastructure is gaining mainstream financial acceptance, which could support future regulatory discussions around wagering product structures and market maturity.`,
+    featuredImage: "/images/articles/interactive-brokers-cboe-event-contracts-prediction-markets-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t12681", label: "prediction markets", slug: "prediction-markets" },
+      { id: "t12682", label: "Interactive Brokers", slug: "interactive-brokers" },
+      { id: "t12683", label: "Cboe Global Markets", slug: "cboe-global-markets" },
+      { id: "t12684", label: "event contracts", slug: "event-contracts" },
+      { id: "t12685", label: "derivatives", slug: "derivatives" },
+      { id: "t12686", label: "KPI contracts", slug: "kpi-contracts" },
+      { id: "t12687", label: "fintech", slug: "fintech" },
+      { id: "t12688", label: "2026", slug: "2026" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Interactive Brokers Adds Cboe Event Contracts to Prediction Markets | iGaming Pulse",
+    metaDescription: "Interactive Brokers clients gain access to Cboe's new KPI event contracts, expanding prediction market derivatives availability.",
+    likes: 18,
+    comments: [],
+  },
+
+  {
+    id: "1670",
+    slug: "ontario-agco-player-protection-cooling-off-periods-2026",
+    language: "en",
+    translationGroupId: "tg-1670",
+    title: "Ontario AGCO Tightens Player Protection Rules After Operator Lawsuits",
+    excerpt: "Ontario regulator AGCO mandates continued player protection intervention even after voluntary cooling-off periods expire.",
+    content: `## Ontario Regulator Clarifies Enhanced Player Protection Duties for iGaming Operators
+
+The Alcohol and Gaming Commission of Ontario has issued a clarification to regulated iGaming operators regarding their ongoing obligations to identify and intervene with players showing signs of gambling-related harm. The guidance specifically addresses scenarios where players have voluntarily elected cooling-off periods, establishing that operator monitoring responsibilities continue even after such periods conclude.
+
+The directive followed litigation involving two major operators active in Ontario's market—Betano and Bally Bet—over their player protection protocols and intervention practices. AGCO's clarification appears designed to establish a consistent regulatory baseline while court proceedings continue.
+
+## Defining Continuous Monitoring Obligations
+
+The regulator's guidance reframes cooling-off periods not as a suspension of operator monitoring, but as a specific intervention tool within a broader harm-identification framework. Operators must maintain active surveillance of player behavior and account activity patterns, distinguishing between voluntary breaks and indicators of harmful gambling participation.
+
+This interpretation creates potential compliance challenges for operators, particularly in jurisdictions where cooling-off periods are contractually considered as hands-off periods. Technology systems must be configured to track player activity without enabling transactions, maintaining data sufficient to identify concerning behavioral patterns while respecting the player's chosen break from active gaming.
+
+## Regulatory Precedent and Market Implications
+
+Ontario's clarification is likely to influence regulatory discussions in other Canadian provinces and jurisdictions developing their own player protection frameworks. As the largest iGaming market in Canada, Ontario's regulatory directions often become reference points for provincial counterparts in British Columbia, Alberta, and Quebec.
+
+For operators, the guidance suggests that cooling-off periods alone no longer constitute sufficient player protection compliance. Platforms must implement sophisticated player monitoring systems that can identify concerning patterns independently of player-initiated account restrictions. This increases technology investment requirements and operational complexity for operators seeking to maintain regulatory standing in Ontario.`,
+    featuredImage: "/images/articles/ontario-agco-player-protection-cooling-off-periods-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t12689", label: "player protection", slug: "player-protection" },
+      { id: "t12690", label: "AGCO", slug: "agco" },
+      { id: "t12691", label: "Ontario", slug: "ontario" },
+      { id: "t12692", label: "regulation", slug: "regulation" },
+      { id: "t12693", label: "cooling-off periods", slug: "cooling-off-periods" },
+      { id: "t12694", label: "operator compliance", slug: "operator-compliance" },
+      { id: "t12695", label: "Betano", slug: "betano" },
+      { id: "t12696", label: "Bally Bet", slug: "bally-bet" },
+      { id: "t12697", label: "2026", slug: "2026" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Ontario AGCO Tightens Player Protection Rules After Operator Lawsuits | iGaming Pulse",
+    metaDescription: "Ontario regulator AGCO mandates continued player protection intervention even after voluntary cooling-off periods expire.",
+    likes: 19,
+    comments: [],
+  },
+
+  {
+    id: "1671",
+    slug: "fanatics-sportsbook-arkansas-launch-saracen-casino-2026",
+    language: "en",
+    translationGroupId: "tg-1671",
+    title: "Fanatics Sportsbook Gets Arkansas Approval, Launches Via Saracen Casino",
+    excerpt: "Fanatics Sportsbook wins Arkansas Racing Commission approval to launch sports wagering via Saracen Casino partnership.",
+    content: `## Fanatics Sportsbook Secures Arkansas Regulatory Approval
+
+Fanatics Sportsbook has cleared a significant regulatory hurdle in its expansion across the United States, receiving approval from the Arkansas Racing Commission to launch sports wagering operations in the state. The approval, granted on 30 November, enables Fanatics to operationalize its partnership with Saracen Casino Resort, one of Arkansas's established gaming properties.
+
+The commission granted a sports wagering license to FBG Enterprises Opco, the legal entity through which Fanatics operates its sportsbook brand. This marks Fanatics' entry into yet another state sports wagering market as the operator continues its systematic expansion across the U.S. regulated landscape.
+
+## Casino Partnership Model Drives Market Access
+
+Fanatics' approach to state market entry frequently relies on partnerships with existing retail casino operators. These relationships provide several strategic advantages: established regulatory standing with state gaming commissions, existing physical infrastructure and customer relationships, and demonstrated compliance track records that facilitate approvals for sports wagering extensions.
+
+Saracen Casino Resort's role in facilitating Fanatics' Arkansas launch reflects this partnership model. As an established gaming operator with demonstrated compliance capabilities, the casino property becomes a trusted vehicle for introducing additional gaming verticals like sports wagering to state regulators.
+
+## Competitive Implications in Arkansas Sports Wagering
+
+Arkansas remains an emerging sports wagering market with limited operator presence compared to mature markets like New Jersey or New York. Fanatics' entry will compete with other established sportsbooks already operating in the state, but the exclusivity of the Saracen partnership may provide first-mover advantages in certain customer segments.
+
+For iGaming industry observers, Fanatics' continued geographic expansion demonstrates the persistent viability of state-by-state market penetration strategies, even as the company develops its broader sports wagering, iGaming, and sports merchandise ecosystem. Each state approval adds to operator scale and cross-selling opportunities while consuming significant legal, compliance, and operational resources.`,
+    featuredImage: "/images/articles/fanatics-sportsbook-arkansas-launch-saracen-casino-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t12698", label: "Fanatics", slug: "fanatics" },
+      { id: "t12699", label: "sportsbook", slug: "sportsbook" },
+      { id: "t12700", label: "Arkansas", slug: "arkansas" },
+      { id: "t12701", label: "sports wagering", slug: "sports-wagering" },
+      { id: "t12702", label: "Saracen Casino", slug: "saracen-casino" },
+      { id: "t12703", label: "market expansion", slug: "market-expansion" },
+      { id: "t12704", label: "operator news", slug: "operator-news" },
+      { id: "t12705", label: "2026", slug: "2026" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Fanatics Sportsbook Gets Arkansas Approval, Launches Via Saracen Casino | iGaming Pulse",
+    metaDescription: "Fanatics Sportsbook wins Arkansas Racing Commission approval to launch sports wagering via Saracen Casino partnership.",
+    likes: 12,
+    comments: [],
+  },
+
+  {
+    id: "1672",
+    slug: "pointsbet-canada-jackman-gm-2026",
+    language: "en",
+    translationGroupId: "tg-1672",
+    title: "PointsBet Canada Appoints Brett Jackman as GM in 2026",
+    excerpt: "PointsBet Canada names Brett Jackman as general manager, replacing Scott Vanderwel after five-year tenure.",
+    content: `## PointsBet Canada Transitions Leadership with Jackman Appointment
+
+PointsBet Canada has announced a significant leadership change, promoting Brett Jackman to the role of general manager effective immediately. Jackman, who previously served as senior vice president of finance and operations, takes over from Scott Vanderwel, who departs after leading the Canadian operation for five years.
+
+## Operational Focus Ahead
+
+Jackman's promotion reflects PointsBet's confidence in his ability to navigate the Canadian sportsbook market during a period of continued regulatory refinement and competitive intensity. His tenure in finance and operations positions him to address the operational and cost management priorities that have become increasingly central to sportsbook profitability in mature markets.
+
+The move comes as PointsBet Canada operates within a regulated framework that has evolved significantly since the operator's Canadian entry. Provincial gaming regulators have tightened player protection standards and compliance requirements, making operational discipline a critical success factor.
+
+## Why This Matters
+
+Leadership transitions at mid-tier sportsbook operators provide insight into strategic priorities. Jackman's background suggests PointsBet Canada may be shifting emphasis toward operational efficiency and sustainable profitability rather than pure growth-at-all-costs strategies that characterized earlier phases of the regulated Canadian market.
+
+Vanderwel's departure after five years represents a natural transition point, potentially signaling completion of an establishment phase. His successor's finance background indicates the operator is likely focusing on margin optimization and cash flow management as the Canadian market consolidates around stronger competitors and differentiated offerings.`,
+    featuredImage: "/images/articles/pointsbet-canada-jackman-gm-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t12706", label: "PointsBet", slug: "pointsbet" },
+      { id: "t12707", label: "Canada", slug: "canada" },
+      { id: "t12708", label: "Leadership", slug: "leadership" },
+      { id: "t12709", label: "General Manager", slug: "general-manager" },
+      { id: "t12710", label: "Sportsbooks", slug: "sportsbooks" },
+      { id: "t12711", label: "iGaming", slug: "igaming" },
+      { id: "t12712", label: "Executive Changes", slug: "executive-changes" },
+      { id: "t12713", label: "Operations", slug: "operations" },
+      { id: "t12714", label: "2026", slug: "2026" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "PointsBet Canada Appoints Brett Jackman as GM in 2026 | iGaming Pulse",
+    metaDescription: "PointsBet Canada names Brett Jackman as general manager, replacing Scott Vanderwel after five-year tenure.",
+    likes: 15,
+    comments: [],
+  },
+
+  {
+    id: "1673",
+    slug: "las-vegas-poker-phone-ban-russian-scheme-2026",
+    language: "en",
+    translationGroupId: "tg-1673",
+    title: "Las Vegas Poker Rooms Ban Phones to Combat Cheating 2026",
+    excerpt: "Las Vegas poker rooms ban cellphones at tables to prevent sophisticated 'Russian Scheme' cheating tactics affecting game integrity.",
+    content: `## Las Vegas Poker Venues Tighten Security with Cellphone Restrictions
+
+Major poker rooms across Las Vegas have begun implementing strict cellphone bans at gaming tables as casinos move to counter a sophisticated electronic cheating method known as the 'Russian Scheme.' Wynn Las Vegas has become among the first major venues to enforce the measure, prohibiting players from placing personal electronic devices on or near active gaming tables.
+
+## The Cheating Threat
+
+The 'Russian Scheme' represents an escalation in organized poker fraud, utilizing electronic communication to coordinate plays among multiple conspirators at a single table. The coordinated approach leverages modern technology to gain informational advantages impossible to detect through traditional surveillance methods.
+
+The sophistication of the scheme has forced poker room operators to rethink security protocols that have remained largely unchanged for decades. Traditional surveillance systems focus on dealer behavior and card handling; this threat vector requires monitoring player communications and coordination patterns—a substantially more complex challenge.
+
+## Operational Implications
+
+Implementing cellphone restrictions represents a significant departure from modern casino culture, where players increasingly expect connectivity. Venues face a delicate balance between security enforcement and customer experience preservation. Some players may resist restrictions, potentially impacting traffic and revenue in competitive poker markets.
+
+The restrictions extend beyond personal phones, potentially affecting players' ability to contact associates, check time, or manage their online presence—a friction point in an industry increasingly focused on integrated digital experiences.
+
+## Why This Matters
+
+The emergence of coordinated, technology-enabled cheating schemes signals that poker room security must evolve continuously. For operators, this represents hidden costs in surveillance infrastructure, training, and enforcement protocols that cut into profitability margins. For regulators like the Nevada Gaming Control Board, the development creates pressure to maintain game integrity while balancing player amenity expectations.
+
+The situation also highlights vulnerabilities in older gaming venues where surveillance technology may not have anticipated modern cheating vectors, potentially driving investment in updated security systems across the Las Vegas poker ecosystem.`,
+    featuredImage: "/images/articles/las-vegas-poker-phone-ban-russian-scheme-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t12715", label: "Las Vegas", slug: "las-vegas" },
+      { id: "t12716", label: "Poker", slug: "poker" },
+      { id: "t12717", label: "Cheating", slug: "cheating" },
+      { id: "t12718", label: "Security", slug: "security" },
+      { id: "t12719", label: "Player Protection", slug: "player-protection" },
+      { id: "t12720", label: "Game Integrity", slug: "game-integrity" },
+      { id: "t12721", label: "Wynn", slug: "wynn" },
+      { id: "t12722", label: "Surveillance", slug: "surveillance" },
+      { id: "t12723", label: "Fraud Detection", slug: "fraud-detection" },
+      { id: "t12724", label: "2026", slug: "2026" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Las Vegas Poker Rooms Ban Phones to Combat Cheating 2026 | iGaming Pulse",
+    metaDescription: "Las Vegas poker rooms ban cellphones at tables to prevent sophisticated 'Russian Scheme' cheating tactics affecting game integrity.",
+    likes: 7,
+    comments: [],
+  },
+
+  {
+    id: "1674",
+    slug: "red-rock-resorts-stock-stabilizing-2026",
+    language: "en",
+    translationGroupId: "tg-1674",
+    title: "Red Rock Resorts Stock Recovery Likely as Upgrades Progress 2026",
+    excerpt: "Red Rock Resorts stock expected to stabilize as Las Vegas property enhancements progress beyond construction disruption phase.",
+    content: `## Red Rock Resorts Poised for Recovery as Property Upgrades Near Completion
+
+Red Rock Resorts (Nasdaq: RRR) is positioned for stock price stabilization in 2027 following a challenging 2026 marked by significant construction-related headwinds, according to new analyst guidance from Citigroup. The operator's shares have declined approximately 28% year-to-date, primarily reflecting temporary revenue disruptions caused by ongoing enhancement projects at key Las Vegas locals properties.
+
+## Construction Cycle Impact
+
+The year-to-date decline reflects a temporary but measurable headwind common to major capital investment cycles in the gaming industry. Construction at Red Rock's marquee Las Vegas locations has disrupted customer traffic patterns and reduced available gaming floor capacity during a period when locals casinos rely heavily on consistent, repeat visitation for profitability.
+
+Local players—residents who visit casinos multiple times weekly or monthly—represent the most reliable revenue base for Las Vegas venues. Disruptions to their normal gaming experience, particularly in-property navigation and machine availability, can redirect traffic to competing properties, creating a temporary but quantifiable revenue impact.
+
+## Catalyst for Stabilization
+
+Analysts point to completion timelines for major renovation projects as the primary catalyst for stock recovery. As construction concludes and properties return to full operational capacity, revenues should recover to pre-disruption levels while benefiting from the upgraded amenities and facilities that justify the capital expenditure.
+
+The recovery thesis assumes no major operational issues during completion phases and stable local market conditions. It also depends on Red Rock's ability to effectively market renovations and recapture players temporarily shifted to competing venues.
+
+## Why This Matters
+
+For investors in gaming operators, construction cycle impacts represent temporary but meaningful valuation compression. Red Rock's situation illustrates how capital allocation decisions—necessary for long-term competitiveness—create near-term financial drag that equity markets penalize until project benefits materialize.
+
+For the broader industry, Red Rock's experience demonstrates the sustained importance of locals casinos despite growth in regional markets and Las Vegas visitor destinations. The operator's willingness to invest significantly in locals properties signals management confidence in this revenue segment's resilience and growth potential even as overall Las Vegas tourism experiences cyclical pressures.`,
+    featuredImage: "/images/articles/red-rock-resorts-stock-stabilizing-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t12725", label: "Red Rock Resorts", slug: "red-rock-resorts" },
+      { id: "t12726", label: "Las Vegas", slug: "las-vegas" },
+      { id: "t12727", label: "Stock Price", slug: "stock-price" },
+      { id: "t12728", label: "Capital Investment", slug: "capital-investment" },
+      { id: "t12729", label: "Construction", slug: "construction" },
+      { id: "t12730", label: "Locals Casinos", slug: "locals-casinos" },
+      { id: "t12731", label: "Financial Analysis", slug: "financial-analysis" },
+      { id: "t12732", label: "2026", slug: "2026" },
+      { id: "t12733", label: "Recovery", slug: "recovery" },
+      { id: "t12734", label: "Citigroup", slug: "citigroup" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Red Rock Resorts Stock Recovery Likely as Upgrades Progress 2026 | iGaming Pulse",
+    metaDescription: "Red Rock Resorts stock expected to stabilize as Las Vegas property enhancements progress beyond construction disruption phase.",
+    likes: 22,
+    comments: [],
+  },
+
+  {
+    id: "1675",
+    slug: "macau-gaming-revenue-decline-november-2026",
+    language: "en",
+    translationGroupId: "tg-1675",
+    title: "Macau Gaming Revenue Declines 11% YoY in November 2026",
+    excerpt: "Macau casinos record 11% revenue decline in November, extending six-month streak of negative year-over-year comparisons.",
+    content: `## Macau Gaming Market Extends Losing Streak with November Revenue Decline
+
+Macau's casino operators experienced their sixth consecutive month of year-over-year revenue decline in November, with gross gaming revenue totaling 18.77 billion patacas (approximately $2.31 billion USD), down 11% from November 2025. The extended downturn signals persistent challenges in the world's largest gaming jurisdiction by revenue volume.
+
+## Market Context
+
+Macau's consistent performance as a revenue-generating market depends on sustained visitation from mainland China, high-roller activity, and mass-market player engagement. Six months of sequential declines suggest issues beyond normal seasonal or cyclical variation, potentially reflecting broader economic conditions, regulatory constraints, or shifts in consumer behavior.
+
+The magnitude of the decline—11% year-over-year—represents a material impact on the financial results of major operators including MGM China, Wynn Macau, Sands China, and other concessionaires dependent on Macau revenue contribution. For publicly traded companies, six consecutive months of declining comparisons typically trigger significant analyst scrutiny and guidance adjustments.
+
+## Potential Contributing Factors
+
+Macau's regulatory environment has tightened substantially in recent years, with Chinese government oversight of gaming and cross-border capital flows increasing. VIP player volumes, historically a Macau revenue driver, have been subject to regulatory pressures limiting high-roller activity and credit extension practices.
+
+Macroeconomic conditions in mainland China, including consumer spending patterns and wealth flows, also directly influence Macau visitation and betting levels. Currency considerations and capital control mechanisms can affect player participation, particularly in VIP segments.
+
+## Why This Matters
+
+Macau's extended revenue decline carries significant implications for the gaming industry's largest revenue market. Operators with substantial Macau exposure face pressure to adjust earnings guidance and capital allocation strategies. The consistent negative trend suggests the decline is not a temporary phenomenon but potentially reflective of structural market shifts.
+
+For international gaming operators evaluating geographic diversification and market exposure, Macau's current performance underscores the importance of reducing regulatory and concentration risk. The jurisdiction's revenue contribution, while substantial, now appears subject to volatility that wasn't present in prior years, potentially driving strategic reassessment of investment priorities and resource allocation among competing markets worldwide.`,
+    featuredImage: "/images/articles/macau-gaming-revenue-decline-november-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t12735", label: "Macau", slug: "macau" },
+      { id: "t12736", label: "Gaming Revenue", slug: "gaming-revenue" },
+      { id: "t12737", label: "November 2026", slug: "november-2026" },
+      { id: "t12738", label: "Year-over-year decline", slug: "year-over-year-decline" },
+      { id: "t12739", label: "Gross Gaming Revenue", slug: "gross-gaming-revenue" },
+      { id: "t12740", label: "Regulation", slug: "regulation" },
+      { id: "t12741", label: "Asia-Pacific", slug: "asia-pacific" },
+      { id: "t12742", label: "Market Performance", slug: "market-performance" },
+      { id: "t12743", label: "Economic Indicators", slug: "economic-indicators" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Macau Gaming Revenue Declines 11% YoY in November 2026 | iGaming Pulse",
+    metaDescription: "Macau casinos record 11% revenue decline in November, extending six-month streak of negative year-over-year comparisons.",
+    likes: 6,
+    comments: [],
+  },
+
+  {
+    id: "1676",
+    slug: "corvex-mgm-stock-purchase-meister-2026",
+    language: "en",
+    translationGroupId: "tg-1676",
+    title: "Corvex Increases MGM Resorts Stake, Signals Confidence 2026",
+    excerpt: "Corvex Management, led by MGM board member Keith Meister, purchases additional $52M in MGM Resorts shares, reinforcing insider confidence.",
+    content: `## Board Member Meister Increases MGM Stake Through Corvex Investment
+
+Keith Meister's hedge fund Corvex Management has significantly increased its shareholding in MGM Resorts International through the purchase of approximately 1.75 million shares valued at roughly $52 million. The investment by MGM's board member represents a meaningful commitment to the gaming operator's stock and potentially signals confidence in the company's strategic direction and operational momentum.
+
+## Significance of Insider Accumulation
+
+Insider purchases by board members carry heightened significance for equity investors, as they represent personal capital deployment decisions by individuals with direct access to management guidance and strategic planning. Meister's decision to increase exposure through his hedge fund Corvex suggests conviction about MGM's valuation relative to intrinsic value and near-term operational performance.
+
+The magnitude of the purchase—$52 million—represents a substantial commitment for a single insider accumulation event, indicating material confidence rather than incidental portfolio adjustment. For a hedge fund operator like Meister, the investment decision reflects capital allocation discipline; additional MGM exposure must compete with alternative investment opportunities across all asset classes.
+
+## Board-Level Perspective
+
+Meister's position as an MGM board member provides him with strategic insights unavailable to external investors. Board members participate in strategic planning discussions, capital allocation decisions, and operational review processes that inform their investment decisions. His continued stake increase suggests satisfaction with management execution and confidence in the company's competitive positioning within the gaming industry landscape.
+
+The timing of the purchase also carries potential significance, suggesting board-level conviction about valuation levels and near-term catalysts that may not yet be fully reflected in market pricing.
+
+## Why This Matters
+
+For MGM shareholders and equity analysts, insider purchases represent meaningful signals warranting research attention. Meister's investment suggests board-level confidence in operational trajectories and strategic initiatives that may not yet be fully recognized by markets. The purchase also indicates Meister believes current stock prices offer attractive risk-reward characteristics despite broader market uncertainties.
+
+The transaction reinforces the importance of monitoring insider purchase and sale patterns as early indicators of management confidence and potential changes in company narrative. For the gaming sector broadly, board member capital deployment decisions provide context for evaluating operator fundamentals and leadership conviction about industry dynamics.`,
+    featuredImage: "/images/articles/corvex-mgm-stock-purchase-meister-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-01T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t12744", label: "MGM Resorts", slug: "mgm-resorts" },
+      { id: "t12745", label: "Corvex Management", slug: "corvex-management" },
+      { id: "t12746", label: "Keith Meister", slug: "keith-meister" },
+      { id: "t12747", label: "Stock Purchase", slug: "stock-purchase" },
+      { id: "t12748", label: "Board Member", slug: "board-member" },
+      { id: "t12749", label: "Insider Investment", slug: "insider-investment" },
+      { id: "t12750", label: "Shareholder Confidence", slug: "shareholder-confidence" },
+      { id: "t12751", label: "2026", slug: "2026" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Corvex Increases MGM Resorts Stake, Signals Confidence 2026 | iGaming Pulse",
+    metaDescription: "Corvex Management, led by MGM board member Keith Meister, purchases additional $52M in MGM Resorts shares, reinforcing insider confidence.",
+    likes: 22,
+    comments: [],
   }
 ];
 
