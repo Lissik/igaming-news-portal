@@ -79740,6 +79740,81 @@ The trial timeline has not been publicly disclosed, though the motion hearing is
     metaDescription: "Federal court hears motion to exclude expanded Polymarket trading evidence in ongoing prediction market regulation case.",
     likes: 10,
     comments: [],
+  },
+
+  {
+    id: "1647",
+    slug: "gbo-gilad-oren-igaming-licensing-profile-2026",
+    language: "en",
+    translationGroupId: "tg-1647",
+    title: "The Long Game: Gilad Oren and the Team Behind GBO's iGaming Business",
+    excerpt: "GBO International Financial Services has spent 15 years helping gaming entrepreneurs navigate corporate structure, licensing and banking. We look at the people behind the process.",
+    content: `At iGaming Pulse, we follow the people who help turn new gaming ventures into operating businesses. Attention in the industry often focuses on platforms, games and player acquisition. Behind those launches is another layer of decisions: corporate structure, licensing, banking, payments and the partners needed to bring them together.
+
+That is the part of the industry in which Gilad Oren and GBO International Financial Services have built their business.
+
+"The long game matters: Stay focused, adapt to change, and keep your vision in sight."
+
+Oren shared that reflection publicly about his career in financial services. It offers a useful starting point for understanding the company he co-founded — a business built around helping entrepreneurs navigate complex decisions and develop lasting professional relationships.
+
+## From Financial Services to iGaming Entrepreneurship
+
+Oren, GBO's Co-Founder and CEO, describes a professional background spanning more than 25 years in finance, entrepreneurship and online marketing. His earlier experience includes investment-product marketing, financial and pension advisory work, and banking.
+
+He later co-founded GBO and the payments venture Valyuz. Those experiences connect two perspectives that matter to entrepreneurs: understanding how financial services work and understanding what it takes to build a business that can use them effectively.
+
+In his own writing, Oren emphasises trust, collaboration, adaptability and sharing knowledge — a long-term perspective that shapes GBO's approach: decisions made during incorporation and licensing shape the relationships a business will need later.
+
+## Connecting the Pieces of a Launch
+
+GBO has operated since 2009, supporting gaming entrepreneurs, operators, platforms, affiliates and B2B providers with company formation, corporate structuring and gaming-licensing applications. Its wider services include banking and payment consultancy and introductions to relevant technology and service partners.
+
+According to GBO's published company materials, it has served more than 1,000 clients and supported more than 650 licences. Its public communications highlight work involving Nevis and Anjouan, alongside other corporate and licensing services. The company also works with affiliates considering their own gaming brands and businesses reviewing their existing structures.
+
+For an entrepreneur, the practical value lies in having a connected view of the process. Corporate setup, licensing, technology and payments need to fit the proposed business and its intended markets. GBO's model brings those conversations together, with specialist partners involved where appropriate.
+
+## The People Behind the Process
+
+Lena Dikman, Managing Partner at GBO, brings extensive experience in international corporate services, licensing and regulatory compliance. Before joining GBO, she worked in international relations at the Federation of Israeli Chambers of Commerce, developing cooperation with overseas organisations and businesses.
+
+Her published perspective is grounded in operational readiness. Dikman has explained how corporate and licensing support can be complemented by introductions to platform and technology providers selected around a client's particular requirements.
+
+Alongside Oren and Dikman, Co-Founder Ran David contributes experience in fintech, corporate structuring and business development. Melaine Mercieca works across licensing business development and marketing, drawing on a background in banking, payments and corporate services.
+
+GBO also credits its back-office colleagues for maintaining project progress, reviewing documentation and supporting clients while the conference-facing team meets the industry. Their contribution is an important part of a service where detail and continuity matter.
+
+## A Conversation with the Wider Industry
+
+At SiGMA Rome, Oren used GBO's booth as a setting for a series of industry interviews, speaking with fintech author Brett King, lawyer Ron Segev, technology providers and others active across gaming and payments.
+
+The subjects ranged from business development and changing player expectations to technology, payments and emerging business models. The series adds another dimension to his role: listening to people across the industry and making room for different perspectives.
+
+GBO's story ultimately comes back to the team behind it. Oren, Dikman and their colleagues work at the point where entrepreneurial plans meet the practical requirements of launching and developing a gaming business. Their focus on relationships, specialist knowledge and coordinated execution gives substance to Oren's belief in the long game.`,
+    featuredImage: "/images/articles/gbo-gilad-oren-igaming-licensing-profile-2026.jpg",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-02T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t12496", label: "GBO International", slug: "gbo-international" },
+      { id: "t12497", label: "Gilad Oren", slug: "gilad-oren" },
+      { id: "t12498", label: "gaming licensing", slug: "gaming-licensing" },
+      { id: "t12499", label: "corporate structure", slug: "corporate-structure" },
+      { id: "t12500", label: "iGaming entrepreneurs", slug: "igaming-entrepreneurs" },
+      { id: "t12501", label: "Lena Dikman", slug: "lena-dikman" },
+      { id: "t12502", label: "banking payments", slug: "banking-payments" },
+      { id: "t12503", label: "company formation", slug: "company-formation" },
+      { id: "t12504", label: "Nevis Anjouan", slug: "nevis-anjouan" },
+      { id: "t12505", label: "industry profile", slug: "industry-profile" },
+    ],
+    sourceName: "GBO International Financial Services",
+    sourceUrl: "https://gbo-intl.com",
+    featured: false,
+    trending: false,
+    sponsored: true,
+    seoTitle: "GBO International: Gilad Oren and the Team Behind iGaming Licensing & Corporate Services | iGaming Pulse",
+    metaDescription: "GBO International Financial Services has helped more than 1,000 gaming clients with licensing, corporate structure and banking since 2009. A profile of the team behind the business.",
+    likes: 3,
+    comments: [],
   }
 ];
 
