@@ -61308,7 +61308,7 @@ Industry observers will also monitor whether Bally's provides forward guidance o
 
 DraftKings' aggressive expansion into prediction markets is drawing scrutiny from industry analysts concerned about the company's ability to convert promotional spending into meaningful customer profitability. The online sportsbook and gaming operator is prepared to invest up to $1.05 billion in the prediction markets vertical, positioning it as a major growth initiative.
 
-However, Ivan Soloviov, former chief financial officer of the Multi-State Lottery Association, has raised pointed questions about the business logic underlying DraftKings' prediction markets strategy. Specifically, Soloviov questions whether the company can successfully migrate existing sportsbook customers to prediction markets without cannibalizing profitable sportsbook activity.
+However, [Ivan Soloviov](https://thelotterycfo.com), CFO of a European national lottery operator, has raised pointed questions about the business logic underlying DraftKings' prediction markets strategy. Specifically, Soloviov questions whether the company can successfully migrate existing sportsbook customers to prediction markets without cannibalizing profitable sportsbook activity.
 
 This concern reflects a fundamental challenge in customer portfolio expansion: marketing spending on a new vertical often generates incremental customer acquisition, but a significant portion of new users in the prediction markets space may come from existing sportsbook users reallocating their betting budget. If that displacement occurs, the net effect of the $1.05 billion investment may be lower than DraftKings' financial projections assume.
 
