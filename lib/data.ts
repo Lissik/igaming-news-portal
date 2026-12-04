@@ -79841,7 +79841,7 @@ The divergence also highlights operational resilience during a period of economi
 ## What to Watch
 
 Industry observers should monitor whether this baccarat strength persists through the holiday season, when traditionally distinct player segments (domestic leisure travelers versus international high-rollers) often overlap. If November and December replicate October's performance profile, operators may need to permanently recalibrate their capital allocation models away from tourism-dependent revenue.`,
-    featuredImage: "/images/articles/las-vegas-gaming-revenue-surges-october-2026.png",
+    featuredImage: "/images/articles/las-vegas-gaming-revenue-surges-october-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "operators",
@@ -79886,7 +79886,7 @@ Any operator holding or pursuing a Norwegian license should prepare for potentia
 The timing is significant: Norway's review comes as other European jurisdictions (UK, Sweden, Germany) have all recently strengthened or clarified their own unlicensed operator enforcement strategies. A coordinated tightening across the region could force greater compliance overhead for multi-market operators.
 
 Affiliate networks and marketing service providers should also monitor the outcome closely. If the review determines that current blocking is insufficient, regulators may impose stricter liability standards on affiliates promoting unlicensed sites—potentially affecting commission structures and partner vetting protocols across the market.`,
-    featuredImage: "/images/articles/norway-review-unlicensed-gambling-blocking-2026.png",
+    featuredImage: "/images/articles/norway-review-unlicensed-gambling-blocking-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "regulation",
@@ -79931,7 +79931,7 @@ The timing of Gambling Intel's launch reflects genuine market need. Most existin
 For multi-market operators, particularly those with exposure to Latin America, Southeast Asia, or Africa, having a single intelligence resource that tracks both regulated frameworks *and* competitive unregulated activity could reduce research costs and accelerate market-entry decisions.
 
 The platform's willingness to engage with gambling-like activities (sports card trading, fantasy sports, in-game wagering) also signals recognition that regulatory boundaries are increasingly blurred. As legislators worldwide grapple with whether certain gaming categories warrant licensing, operators need analytical partners who can track this flux.`,
-    featuredImage: "/images/articles/gambling-intel-launch-vali-2026.png",
+    featuredImage: "/images/articles/gambling-intel-launch-vali-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "industry-services",
@@ -79982,7 +79982,7 @@ This pivot has immediate consequences for marketing budgets. Operators that spen
 The concentration of player interest in football compounds the retention challenge. Unlike diversified betting markets (where players might alternate between sports), Latin American sportsbooks face a heavily skewed user base focused on a narrow set of football events. This concentration makes customer switching cheaper and faster—a player can easily move their action to a competitor's platform for a single match.
 
 Operators that can build proprietary content, exclusive odds markets, or community engagement features around football will have better retention profiles. Those relying purely on commodity odds and standard sports offerings will face relentless churn.`,
-    featuredImage: "/images/articles/latam-betting-retention-strategy-2026.png",
+    featuredImage: "/images/articles/latam-betting-retention-strategy-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "marketing-traffic",
@@ -80039,7 +80039,7 @@ For operators and suppliers, the 2026 survey signals several strategic implicati
 - **Retention becomes critical**: With hiring frozen or selective, retaining top specialist talent is now more cost-effective than recruiting replacements.
 - **Upskilling investments**: Companies investing in employee development (compliance training, analytics certifications, regulatory expertise) will have competitive advantages in a specialist-heavy market.
 - **Geographic arbitrage limits**: Remote work has normalized, but specialist talent increasingly commands competitive global rates rather than regional discounts.`,
-    featuredImage: "/images/articles/igb-pentasia-salary-survey-2026-trends.png",
+    featuredImage: "/images/articles/igb-pentasia-salary-survey-2026-trends.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "industry-services",
@@ -80086,7 +80086,7 @@ For an organization of Kaizen's scale and complexity—operating across numerous
 ## What to Watch
 
 Industry observers should monitor whether this leadership change signals any shifts in Kaizen's expansion strategy, particularly regarding emerging markets and regulated jurisdictions. Additionally, any announcements regarding board composition changes or strategic refocusing under new executive leadership will merit close attention in coming months.`,
-    featuredImage: "/images/articles/kaizen-gaming-leadership-transition-daskalakis-dimarakis-2026.png",
+    featuredImage: "/images/articles/kaizen-gaming-leadership-transition-daskalakis-dimarakis-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "operators",
@@ -80137,7 +80137,7 @@ For operators, this persistence presents a medium-to-long-term regulatory uncert
 Operators should anticipate that advertising compliance frameworks will likely continue evolving, potentially requiring periodic adjustments to campaign execution and channel allocation. The rejected blanket ban, while favorable, does not preclude incremental regulatory tightening that could affect profitability of specific marketing channels or campaign types.
 
 Industry bodies and individual operators would be prudent to monitor advocacy campaigns closely and maintain proactive engagement with regulatory stakeholders, as parliamentary momentum can shift relatively quickly when advocacy pressure reaches critical mass.`,
-    featuredImage: "/images/articles/uk-gambling-ad-ban-rejected-advocacy-pressure-continues-2026.png",
+    featuredImage: "/images/articles/uk-gambling-ad-ban-rejected-advocacy-pressure-continues-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "regulation",
@@ -80188,7 +80188,7 @@ New CFTC leadership will establish policy direction for how aggressively this pr
 For operators and platforms seeking to diversify into exchange-traded event contracts or prediction market products, CFTC leadership composition represents a material factor in product approval timelines and operational requirements. Different regulatory philosophies could either accelerate market development or introduce substantial compliance friction.
 
 The accelerated confirmation timeline suggests the Senate views CFTC leadership as a priority, potentially indicating broader Congressional interest in prediction markets and related products as a policy area requiring active regulatory oversight during the new Congress.`,
-    featuredImage: "/images/articles/cftc-nominations-advance-senate-prediction-markets-2026.png",
+    featuredImage: "/images/articles/cftc-nominations-advance-senate-prediction-markets-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "industry-services",
@@ -80239,7 +80239,7 @@ This regulatory reinforcement indicates that AGCO has identified gaps between op
 Operators holding Ontario licenses must now expand monitoring and intervention systems to encompass broader player populations than may have been captured in previously deployed compliance infrastructure. This expansion typically requires investment in data analytics capabilities, customer service training protocols, and decision-support systems capable of flagging at-risk players who have not explicitly enrolled in protective programs.
 
 The timing of this directive—occurring concurrent with active litigation—suggests AGCO may intensify compliance audits and investigations as other operators undergo scrutiny. Operators should conduct comprehensive compliance gap assessments to identify divergence between current protection implementations and AGCO's clarified standards, particularly regarding early identification and intervention mechanisms.`,
-    featuredImage: "/images/articles/ontario-regulator-player-protection-standards-betano-bally-bet-2026.png",
+    featuredImage: "/images/articles/ontario-regulator-player-protection-standards-betano-bally-bet-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "regulation",
@@ -80290,7 +80290,7 @@ Aristo crat operates extensively in Las Vegas through venue partnerships and mac
 The timing and scale of this commitment suggest Aristocrat is positioning itself as a responsible corporate citizen within the gaming ecosystem, a positioning that becomes increasingly important as regulatory scrutiny of gaming operators intensifies globally. The Las Vegas donation may also presage similar commitments in other key markets where Aristocrat maintains significant operational presence.
 
 For competing operators and suppliers, such visible community investments represent competitive positioning signals, as regulators and local authorities increasingly evaluate corporate citizenship and community contribution records when making licensing and regulatory decisions. The $7 million commitment may therefore establish a baseline against which community engagement expectations are measured across the broader operator community.`,
-    featuredImage: "/images/articles/aristocrat-7-million-las-vegas-childrens-hospital-2026.png",
+    featuredImage: "/images/articles/aristocrat-7-million-las-vegas-childrens-hospital-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "operators",
@@ -80337,7 +80337,7 @@ The move comes at a time when Canada's iGaming market continues to mature, with 
 Jackman's appointment, emphasizing his finance and operations background, suggests PointsBet is prioritizing operational efficiency and sustainable profitability in Canada. The operator has been active in the country's sports betting and iGaming verticals, competing alongside major players like DraftKings, FanDuel, and local operators.
 
 The transition represents routine executive movement within the global iGaming sector, where senior leadership changes frequently reflect market conditions and corporate strategy shifts.`,
-    featuredImage: "/images/articles/pointsbet-canada-names-brett-jackman-general-manager-2026.png",
+    featuredImage: "/images/articles/pointsbet-canada-names-brett-jackman-general-manager-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "operators",
@@ -80382,7 +80382,7 @@ The revenue decline carries significant implications for major casino operators 
 ## What to Watch
 
 Industry observers are monitoring whether December data shows seasonal improvement or signals that structural headwinds will persist into 2027. Any further deterioration could prompt operators to reassess capital spending in the region and shift emphasis toward other Asian markets. Conversely, stabilization or recovery could indicate that the market's cyclical downturn is nearing its bottom.`,
-    featuredImage: "/images/articles/macau-casino-revenue-falls-11-percent-november-2026.png",
+    featuredImage: "/images/articles/macau-casino-revenue-falls-11-percent-november-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "regulation",
@@ -80428,7 +80428,7 @@ As renovation work nears completion, analysts expect Red Rock's operational metr
 Red Rock's situation underscores the ongoing competitive dynamics in the Las Vegas locals market, where operators must continuously invest in property maintenance and enhancement to retain customers against established competitors. The company's willingness to undertake substantial capital projects demonstrates confidence in the locals market's fundamentals, despite near-term disruption costs.
 
 Management guidance and upcoming quarterly earnings reports will offer investors concrete evidence of whether the company's operational improvements are translating into revenue growth and margin expansion.`,
-    featuredImage: "/images/articles/red-rock-resorts-stock-recovery-casino-enhancements-2026.png",
+    featuredImage: "/images/articles/red-rock-resorts-stock-recovery-casino-enhancements-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "operators",
@@ -80472,7 +80472,7 @@ Insider purchases by board members carry particular weight in investor analysis,
 Meister has historically been an engaged shareholder activist, advocating for operational efficiency, strategic capital deployment, and shareholder-friendly policies at gaming companies. His continued accumulation of MGM shares reinforces his commitment to the company's transformation and suggests confidence that current strategic direction will drive shareholder value.
 
 The timing and size of Corvex's purchase may also reflect Meister's assessment of MGM's valuation relative to intrinsic value, particularly in light of the company's portfolio of iconic Las Vegas Strip properties and international gaming assets. Market observers will likely scrutinize MGM's near-term performance to validate the conviction implied by this insider purchase.`,
-    featuredImage: "/images/articles/corvex-management-increases-mgm-stake-52-million-2026.png",
+    featuredImage: "/images/articles/corvex-management-increases-mgm-stake-52-million-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "operators",
@@ -80518,7 +80518,7 @@ Implementing and enforcing phone bans at poker tables presents operational compl
 ## Industry-Wide Implications
 
 Wynn's visible leadership on this issue may prompt peer venues to implement similar policies. If the 'Russian Scheme' and related electronic cheating methods spread across the industry, broader adoption of phone restrictions could become a standard compliance requirement. Gaming regulators in Nevada may also evaluate whether formal guidance or regulatory mandates around such policies are warranted to protect market integrity.`,
-    featuredImage: "/images/articles/las-vegas-poker-rooms-ban-phones-russian-scheme-cheating-2026.png",
+    featuredImage: "/images/articles/las-vegas-poker-rooms-ban-phones-russian-scheme-cheating-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "regulation",
@@ -80563,7 +80563,7 @@ The standout performer was table game play, particularly baccarat, which account
 The divergence between visitor counts and gaming revenue has significant implications for casino management strategies. Rather than relying on volume-based marketing to drive growth, operators may increasingly focus on customer quality metrics and high-value player retention. The strong baccarat performance also highlights the continued importance of Asian and international premium gaming segments to Las Vegas properties.
 
 For industry analysts, October's results challenge the assumption that depressed tourism automatically signals gaming revenue headwinds. Instead, the data suggests Las Vegas gaming is becoming more segmented, with premium players driving disproportionate revenue contribution.`,
-    featuredImage: "/images/articles/las-vegas-gaming-revenue-october-2026.png",
+    featuredImage: "/images/articles/las-vegas-gaming-revenue-october-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "operators",
@@ -80608,7 +80608,7 @@ The assessment has two primary components. First, regulators will evaluate how s
 This systematic approach suggests Norway may be preparing regulatory updates based on real-world enforcement data. Licensed operators should monitor developments closely, as changes could affect competitive dynamics, compliance requirements, or the effectiveness of player protection measures. The review may also provide insights for other Nordic regulators considering similar enforcement tools.
 
 For unlicensed operators and affiliate networks, the assessment could lead to more sophisticated blocking technology or expanded regulatory scope. The outcome will likely influence how European regulators approach the technical and legal challenges of combating illegal gambling in an increasingly digital market.`,
-    featuredImage: "/images/articles/norway-unlicensed-gambling-blocking-review-2026.png",
+    featuredImage: "/images/articles/norway-unlicensed-gambling-blocking-review-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -80657,7 +80657,7 @@ The federation response highlights a critical tension in European gambling regul
 Bulgaria's situation mirrors debates in other European countries where sports funding models have become intertwined with gambling sector relationships. The outcome in Bulgaria—whether regulators proceed with advertising restrictions despite sports industry opposition, or modify the approach—could influence how other European regulators balance public health objectives against sectoral economic impacts.
 
 For gambling operators with sports partnerships, the Bulgarian case underscores the importance of engaging with sports stakeholders and demonstrating alternative funding models before regulatory restrictions are finalized.`,
-    featuredImage: "/images/articles/bulgarian-sports-federations-gambling-ad-ban-2026.png",
+    featuredImage: "/images/articles/bulgarian-sports-federations-gambling-ad-ban-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -80708,7 +80708,7 @@ The survey captures an industry still exercising restraint in headcount expansio
 ## Strategic Implications
 
 For professionals in the iGaming sector, the data suggests career advancement increasingly depends on building deep expertise in high-demand specializations. For operators, the trend validates investment in training and retention programs for specialists while maintaining lean general management structures. The salary survey will be released in full in coming weeks.`,
-    featuredImage: "/images/articles/igb-pentasia-salary-survey-2026.png",
+    featuredImage: "/images/articles/igb-pentasia-salary-survey-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "industry-services",
@@ -80757,7 +80757,7 @@ This staggered handover approach reflects best practices in leadership successio
 The announcement comes at a time when major iGaming operators are increasingly emphasizing management depth and succession planning. Kaizen Gaming's decision to promote internally rather than recruit externally signals confidence in its organizational development capabilities—a differentiator in an industry where talent competition remains intense.
 
 For the iGaming B2B community, the transition underscores the maturation of operator governance structures as the sector continues consolidation and regulatory pressures reshape the competitive landscape.`,
-    featuredImage: "/images/articles/kaizen-gaming-leadership-transition-dimarakis-ceo-2026.png",
+    featuredImage: "/images/articles/kaizen-gaming-leadership-transition-dimarakis-ceo-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "operators",
@@ -80804,7 +80804,7 @@ Commentators in the derivatives and prediction markets space are closely watchin
 ## Implications for iGaming and Prediction Markets
 
 The CFTC has emerged as a key regulator in the prediction markets space, particularly following regulatory developments around event contracts and derivatives trading. New leadership at the commission could signal shifts in enforcement priorities, guidance on novel product structures, or oversight intensity as the agency balances market development with investor protection mandates.`,
-    featuredImage: "/images/articles/cftc-nominations-senate-confirmation-2026.png",
+    featuredImage: "/images/articles/cftc-nominations-senate-confirmation-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -80853,7 +80853,7 @@ This expansion demonstrates that financial regulators and exchanges are becoming
 While prediction markets and iGaming operate under different regulatory regimes, the parallel development of event-contract infrastructure at institutional brokerages creates interesting market dynamics. Both sectors are increasingly focused on event-based outcomes with measurable resolution criteria, and institutional adoption of prediction market products may legitimize the concept of outcome-based financial instruments across regulatory jurisdictions.
 
 For iGaming operators, the expansion of institutional prediction markets demonstrates that event-based betting infrastructure is gaining mainstream financial acceptance, which could support future regulatory discussions around wagering product structures and market maturity.`,
-    featuredImage: "/images/articles/interactive-brokers-cboe-event-contracts-prediction-markets-2026.png",
+    featuredImage: "/images/articles/interactive-brokers-cboe-event-contracts-prediction-markets-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "industry-services",
@@ -80902,7 +80902,7 @@ This interpretation creates potential compliance challenges for operators, parti
 Ontario's clarification is likely to influence regulatory discussions in other Canadian provinces and jurisdictions developing their own player protection frameworks. As the largest iGaming market in Canada, Ontario's regulatory directions often become reference points for provincial counterparts in British Columbia, Alberta, and Quebec.
 
 For operators, the guidance suggests that cooling-off periods alone no longer constitute sufficient player protection compliance. Platforms must implement sophisticated player monitoring systems that can identify concerning patterns independently of player-initiated account restrictions. This increases technology investment requirements and operational complexity for operators seeking to maintain regulatory standing in Ontario.`,
-    featuredImage: "/images/articles/ontario-agco-player-protection-cooling-off-periods-2026.png",
+    featuredImage: "/images/articles/ontario-agco-player-protection-cooling-off-periods-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -80952,7 +80952,7 @@ Saracen Casino Resort's role in facilitating Fanatics' Arkansas launch reflects 
 Arkansas remains an emerging sports wagering market with limited operator presence compared to mature markets like New Jersey or New York. Fanatics' entry will compete with other established sportsbooks already operating in the state, but the exclusivity of the Saracen partnership may provide first-mover advantages in certain customer segments.
 
 For iGaming industry observers, Fanatics' continued geographic expansion demonstrates the persistent viability of state-by-state market penetration strategies, even as the company develops its broader sports wagering, iGaming, and sports merchandise ecosystem. Each state approval adds to operator scale and cross-selling opportunities while consuming significant legal, compliance, and operational resources.`,
-    featuredImage: "/images/articles/fanatics-sportsbook-arkansas-launch-saracen-casino-2026.png",
+    featuredImage: "/images/articles/fanatics-sportsbook-arkansas-launch-saracen-casino-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "operators",
@@ -80999,7 +80999,7 @@ The move comes as PointsBet Canada operates within a regulated framework that ha
 Leadership transitions at mid-tier sportsbook operators provide insight into strategic priorities. Jackman's background suggests PointsBet Canada may be shifting emphasis toward operational efficiency and sustainable profitability rather than pure growth-at-all-costs strategies that characterized earlier phases of the regulated Canadian market.
 
 Vanderwel's departure after five years represents a natural transition point, potentially signaling completion of an establishment phase. His successor's finance background indicates the operator is likely focusing on margin optimization and cash flow management as the Canadian market consolidates around stronger competitors and differentiated offerings.`,
-    featuredImage: "/images/articles/pointsbet-canada-jackman-gm-2026.png",
+    featuredImage: "/images/articles/pointsbet-canada-jackman-gm-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "operators",
@@ -81053,7 +81053,7 @@ The restrictions extend beyond personal phones, potentially affecting players' a
 The emergence of coordinated, technology-enabled cheating schemes signals that poker room security must evolve continuously. For operators, this represents hidden costs in surveillance infrastructure, training, and enforcement protocols that cut into profitability margins. For regulators like the Nevada Gaming Control Board, the development creates pressure to maintain game integrity while balancing player amenity expectations.
 
 The situation also highlights vulnerabilities in older gaming venues where surveillance technology may not have anticipated modern cheating vectors, potentially driving investment in updated security systems across the Las Vegas poker ecosystem.`,
-    featuredImage: "/images/articles/las-vegas-poker-phone-ban-russian-scheme-2026.png",
+    featuredImage: "/images/articles/las-vegas-poker-phone-ban-russian-scheme-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -81108,7 +81108,7 @@ The recovery thesis assumes no major operational issues during completion phases
 For investors in gaming operators, construction cycle impacts represent temporary but meaningful valuation compression. Red Rock's situation illustrates how capital allocation decisions—necessary for long-term competitiveness—create near-term financial drag that equity markets penalize until project benefits materialize.
 
 For the broader industry, Red Rock's experience demonstrates the sustained importance of locals casinos despite growth in regional markets and Las Vegas visitor destinations. The operator's willingness to invest significantly in locals properties signals management confidence in this revenue segment's resilience and growth potential even as overall Las Vegas tourism experiences cyclical pressures.`,
-    featuredImage: "/images/articles/red-rock-resorts-stock-stabilizing-2026.png",
+    featuredImage: "/images/articles/red-rock-resorts-stock-stabilizing-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "operators",
@@ -81163,7 +81163,7 @@ Macroeconomic conditions in mainland China, including consumer spending patterns
 Macau's extended revenue decline carries significant implications for the gaming industry's largest revenue market. Operators with substantial Macau exposure face pressure to adjust earnings guidance and capital allocation strategies. The consistent negative trend suggests the decline is not a temporary phenomenon but potentially reflective of structural market shifts.
 
 For international gaming operators evaluating geographic diversification and market exposure, Macau's current performance underscores the importance of reducing regulatory and concentration risk. The jurisdiction's revenue contribution, while substantial, now appears subject to volatility that wasn't present in prior years, potentially driving strategic reassessment of investment priorities and resource allocation among competing markets worldwide.`,
-    featuredImage: "/images/articles/macau-gaming-revenue-decline-november-2026.png",
+    featuredImage: "/images/articles/macau-gaming-revenue-decline-november-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "regulation",
@@ -81217,7 +81217,7 @@ The timing of the purchase also carries potential significance, suggesting board
 For MGM shareholders and equity analysts, insider purchases represent meaningful signals warranting research attention. Meister's investment suggests board-level confidence in operational trajectories and strategic initiatives that may not yet be fully recognized by markets. The purchase also indicates Meister believes current stock prices offer attractive risk-reward characteristics despite broader market uncertainties.
 
 The transaction reinforces the importance of monitoring insider purchase and sale patterns as early indicators of management confidence and potential changes in company narrative. For the gaming sector broadly, board member capital deployment decisions provide context for evaluating operator fundamentals and leadership conviction about industry dynamics.`,
-    featuredImage: "/images/articles/corvex-mgm-stock-purchase-meister-2026.png",
+    featuredImage: "/images/articles/corvex-mgm-stock-purchase-meister-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-01T08:30:00Z",
     category: "operators",
@@ -81264,7 +81264,7 @@ Coddington's experience managing financial complexity and operational efficiency
 Leadership hires at Fanatics' level typically indicate organizational priorities. The recruitment of a CFO with significant fintech and consumer technology experience suggests the operator is prioritizing financial discipline, operational infrastructure, and potentially capital efficiency as it prepares for deeper market saturation and competitive pressure.
 
 Fanatics' parent company has demonstrated aggressive acquisition and investment capacity in sports betting since the vertical was legalized across the United States. Coddington's appointment suggests management confidence in the company's ability to operate profitably while maintaining growth velocity—a balance that has proven difficult for many operators navigating the evolving regulatory and consumer landscape.`,
-    featuredImage: "/images/articles/fanatics-betting-hires-peloton-cfo-coddington-2026.png",
+    featuredImage: "/images/articles/fanatics-betting-hires-peloton-cfo-coddington-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "operators",
@@ -81318,7 +81318,7 @@ Gibraltar-licensed operators who serve European and international markets face t
 Operators with robust compliance infrastructure may gain competitive advantage, as they can demonstrate superior harm prevention credentials to regulators and market entrants. However, smaller operators with limited technical resources face steeper compliance costs relative to revenue, potentially accelerating consolidation in the licensed operator market.
 
 The Gibraltar move signals that passive safer gambling tools—long standard industry practice—no longer satisfy regulatory expectations. Jurisdictions globally are likely to follow suit, making active monitoring and intervention a table-stakes requirement for licensed operators.`,
-    featuredImage: "/images/articles/gibraltar-safer-gambling-code-operator-responsibility-2026.png",
+    featuredImage: "/images/articles/gibraltar-safer-gambling-code-operator-responsibility-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "regulation",
@@ -81363,7 +81363,7 @@ The controversy surrounding Vives Pinedo's qualifications raises questions about
 Coljuegos plays a central role in Colombia's regulatory framework for online gaming and sports betting, which has grown substantially in recent years. The regulator is responsible for licensing decisions, compliance monitoring, and market oversight in a jurisdiction increasingly important to Latin American iGaming operators.
 
 Caballero's interim tenure will likely focus on stabilizing operations and maintaining regulatory continuity. However, the duration of the interim period and the process for selecting a permanent president remain unclear, potentially creating extended uncertainty for market participants dependent on regulatory clarity and decision-making.`,
-    featuredImage: "/images/articles/coljuegos-vives-resigns-caballero-interim-president-2026.png",
+    featuredImage: "/images/articles/coljuegos-vives-resigns-caballero-interim-president-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "regulation",
@@ -81415,7 +81415,7 @@ Adare Manor, a five-star luxury resort in County Limerick, underwent substantial
 ## Industry Pattern
 
 Operator partnerships with major sporting events have expanded globally as betting markets mature. The Ryder Cup, Open Championship, Masters, PGA Championship, and other marquee tournaments increasingly feature official betting operators as part of their sponsorship portfolios, reflecting mainstream acceptance of sports betting within professional golf.`,
-    featuredImage: "/images/articles/boyle-sports-official-ryder-cup-2027-betting-operator-uk-ireland.png",
+    featuredImage: "/images/articles/boyle-sports-official-ryder-cup-2027-betting-operator-uk-ireland.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "conferences-events",
@@ -81470,7 +81470,7 @@ For the gambling industry, the data provides regulatory validation—operators c
 ## Industry Context
 
 Safer Gambling Week has evolved into the industry's primary vehicle for demonstrating responsible gambling commitment across the UK market. As regulatory scrutiny on gambling harm increases globally, coordinated awareness initiatives help operators demonstrate regulatory alignment and consumer-focused governance.`,
-    featuredImage: "/images/articles/safer-gambling-week-2026-472-million-impressions-491-percent-growth.png",
+    featuredImage: "/images/articles/safer-gambling-week-2026-472-million-impressions-491-percent-growth.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "industry-services",
@@ -81527,7 +81527,7 @@ For stakeholders—from suppliers and payment processors to affiliates and techn
 ## What to Watch
 
 Investors and industry observers should monitor whether these new leaders signal any material shifts in geographic focus, product mix, or technology partnerships. Communications from the incoming executives will be critical indicators of how each operator plans to navigate the current environment. Additionally, watch for any announcements regarding market exits, portfolio adjustments, or M&A activity that might follow these leadership changes.`,
-    featuredImage: "/images/articles/kaizen-banijay-leadership-changes-2026.png",
+    featuredImage: "/images/articles/kaizen-banijay-leadership-changes-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "operators",
@@ -81580,7 +81580,7 @@ The scandal also raises regulatory questions: if state-run lotteries cannot main
 ## What to Watch
 
 The viability of Senate Bill 188 will depend on broader legislative sentiment and whether the scandal generates sustained public pressure for change. Watch for competing bills that might address lottery reform through regulatory tightening rather than abolition. Additionally, the Texas Lottery Commission's response and any corrective actions taken before the legislative session begins could influence the debate's trajectory. Gaming industry stakeholders should monitor whether other states cite the Texas situation as justification for their own lottery reform initiatives.`,
-    featuredImage: "/images/articles/texas-lottery-abolition-bill-2026.png",
+    featuredImage: "/images/articles/texas-lottery-abolition-bill-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "regulation",
@@ -81639,7 +81639,7 @@ For operators already licensed in Ontario and other provinces, Quebec legalizati
 ## What to Watch
 
 Monitor the PQ government's timeline for introducing enabling legislation. Watch for announcements regarding the regulatory framework—licensing requirements, tax rates, and operational standards will determine whether the market reaches its projected CA$3 billion potential. Additionally, track any competitive responses from operators already active in Canada, as first-mover advantages in Quebec licensing could be significant. Finally, observe whether Quebec's legalization catalyzes similar policy movements in other Canadian provinces.`,
-    featuredImage: "/images/articles/quebec-igaming-revenue-potential-2026.png",
+    featuredImage: "/images/articles/quebec-igaming-revenue-potential-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "regulation",
@@ -81696,7 +81696,7 @@ Operators relying on NCPG guidance for responsible gambling program design, regu
 For gaming operators, the NCPG's internal challenges may create a brief window in which the organization's engagement capacity is reduced. This could affect response times on policy questions and guidance requests. Longer-term, sustained staff losses could influence the NCPG's ability to maintain its position as a credible, authoritative voice on problem gambling issues.
 
 Industry stakeholders should monitor whether the NCPG's board takes action to address organizational stability and retain remaining staff members. Watch for any public statements from the organization regarding its strategic direction and stability.`,
-    featuredImage: "/images/articles/ncpg-staff-departures-december-2026.png",
+    featuredImage: "/images/articles/ncpg-staff-departures-december-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "industry-services",
@@ -81757,7 +81757,7 @@ This forced reallocation creates inefficiency in marketing spend and potentially
 ## Timeline Considerations
 
 The financial impact depends on lockout duration. A brief labor action resolved within weeks would cause minimal disruption. However, if negotiations extend into 2027, potentially threatening spring training or regular season start dates, the revenue impact for baseball-exposed operators like DraftKings could become significant quarter-over-quarter.`,
-    featuredImage: "/images/articles/draftkings-mlb-lockout-exposure-2026.png",
+    featuredImage: "/images/articles/draftkings-mlb-lockout-exposure-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "operators",
@@ -81814,7 +81814,7 @@ The Harris Poll data suggests that sportsbooks have successfully positioned them
 However, the sustainability of this trend remains questionable. If Gen Z experiences significant losses or develops problem gambling behaviors, public backlash could trigger regulatory crackdowns and reputational damage to the entire sector. Operators must balance growth ambitions with genuine harm prevention efforts, or risk regulatory intervention that could restrict their addressable market.
 
 The next 12 months will likely determine whether this shift represents a permanent reordering of consumer finance or a cyclical bubble destined to burst.`,
-    featuredImage: "/images/articles/gen-z-sports-betting-wealth-2026.png",
+    featuredImage: "/images/articles/gen-z-sports-betting-wealth-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "marketing-traffic",
@@ -81869,7 +81869,7 @@ If the latter, other operators with significant CEE exposure may face similar va
 Entain's ability to refinance or extend existing debt facilities may now depend on completing strategic asset sales. A lower valuation for its CEE arm could limit sale proceeds, forcing the company to pursue alternative deleveraging strategies—potentially including dividend reductions or operational cost-cutting.
 
 Investors and creditors will be watching closely to see whether Entain can stabilize valuations or whether further deterioration signals deeper structural issues within the group.`,
-    featuredImage: "/images/articles/cvc-entain-eastern-europe-valuation-2026.png",
+    featuredImage: "/images/articles/cvc-entain-eastern-europe-valuation-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "operators",
@@ -81928,7 +81928,7 @@ Operators focused on player props and long-term markets have particular incentiv
 ## What to Watch
 
 By the All-Star break in February, the MVP field will likely narrow as injury reports clarify and team trajectory becomes evident. Early frontrunners can fade (see: last season's surprises), and sleepers emerge. For sportsbooks, the next two months represent the highest-variance period for MVP odds—precisely when engagement and handle spike.`,
-    featuredImage: "/images/articles/nba-mvp-odds-2026-27-season.png",
+    featuredImage: "/images/articles/nba-mvp-odds-2026-27-season.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "marketing-traffic",
@@ -81989,7 +81989,7 @@ Smaller operators may face an existential challenge: compliance costs scale poor
 ## What to Watch
 
 Entain's ability to refinance debt without additional concessions will signal market confidence in its recovery trajectory. If credit markets tighten—reflected in higher borrowing costs or reduced covenant flexibility—other operators may face similar pressures. The Australian market itself will likely see increased regulatory clarity and enforcement guidance in coming months as regulators follow up on major enforcement actions.`,
-    featuredImage: "/images/articles/entain-australia-penalty-2026.png",
+    featuredImage: "/images/articles/entain-australia-penalty-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "regulation",
@@ -82030,7 +82030,7 @@ Player props tied to Victor Wembanyama, 76ers stars, and Lakers roster players a
 Sportsbooks are leveraging this period to test advanced analytics, improve same-game parlay offerings, and refine prop market pricing. Early-season profitability will largely depend on operators' ability to manage exposure across numerous concurrent markets without being overwhelmed by correlated outcomes.
 
 The next 60 days will establish whether the competitive balance holds through the All-Star break or whether the field begins to consolidate around 1-2 clear championship contenders. For sportsbooks, sustained competition extends the revenue opportunity window.`,
-    featuredImage: "/images/articles/nba-sportsbook-engagement-2026-27.png",
+    featuredImage: "/images/articles/nba-sportsbook-engagement-2026-27.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-02T08:30:00Z",
     category: "industry-services",
@@ -82077,7 +82077,7 @@ New York's move to exclude underage users represents another constraint on what 
 This is not Kalshi's first encounter with state-level barriers. The operator has faced access challenges across multiple jurisdictions, forcing it to develop increasingly sophisticated geo-blocking and age-verification systems just to operate in permitted markets.
 
 The cumulative effect of these restrictions—each one state-specific, often unexpected—adds operational friction and raises customer acquisition costs for prediction market platforms seeking to scale nationally.`,
-    featuredImage: "/images/articles/kalshi-new-york-under-21-ban-2026.png",
+    featuredImage: "/images/articles/kalshi-new-york-under-21-ban-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "regulation",
@@ -82124,7 +82124,7 @@ This represents a departure from traditional operator-led responsible gambling c
 Porter's decision to speak openly about his gambling struggles has forced an uncomfortable reckoning across the sports betting ecosystem. Media outlets, leagues, and operators now face pressure to demonstrate meaningful commitment to player and customer protection—not just regulatory compliance.
 
 The ESPN-DraftKings campaign, whether by design or circumstance, positions both entities as proactive industry voices willing to surface difficult conversations around gambling addiction during a period when that conversation is unavoidable.`,
-    featuredImage: "/images/articles/espn-draftkings-responsible-gaming-campaign-2026.png",
+    featuredImage: "/images/articles/espn-draftkings-responsible-gaming-campaign-2026.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "marketing-traffic",
@@ -82171,7 +82171,7 @@ For Rank Interactive, maintaining a comprehensive content agreement with Playtec
 The breadth of the partnership—encompassing four distinct gaming verticals—reflects current market dynamics where operators seek consolidated supplier relationships rather than point solutions. This multi-vertical approach allows Rank Interactive to deliver a cohesive player experience while reducing the operational overhead of managing multiple vendor relationships.
 
 The UK and Spain markets, both heavily regulated and taxed, demand suppliers capable of delivering compliant, high-performance products. Playtech's ability to maintain this relationship suggests its platform meets those demands at a competitive price point.`,
-    featuredImage: "/images/articles/playtech-rank-interactive-partnership-renewal-2026.png",
+    featuredImage: "/images/articles/playtech-rank-interactive-partnership-renewal-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "operators",
@@ -82220,7 +82220,7 @@ Betfred's decision to cut 150 jobs is not an isolated cost-reduction exercise; i
 The layoffs will affect support functions, customer service, and potentially back-office operations—areas where automation and outsourcing offer cost savings. The cuts also suggest that revenue growth in the UK market is insufficient to offset rising tax burdens, forcing operators to prioritise profitability over headcount.
 
 For the UK labour market, particularly in gambling hubs like Manchester and London, operator restructurings represent a meaningful contraction in white-collar employment. Collectively, repeated rounds of layoffs across the sector could reshape the competitive landscape, as surviving operators consolidate market share.`,
-    featuredImage: "/images/articles/betfred-job-cuts-uk-tax-pressure-2026.png",
+    featuredImage: "/images/articles/betfred-job-cuts-uk-tax-pressure-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "operators",
@@ -82267,7 +82267,7 @@ Terrible's properties—which operate multiple small-to-mid-sized casinos across
 Building scale in retail sports betting requires both high-volume locations (Las Vegas Strip casinos) and secondary-market density. William Hill's expansion into Carlin, Indian Springs, and Searchlight suggests a disciplined strategy to establish presence across geographically dispersed gaming venues where customer acquisition costs may be lower than in highly competitive urban markets.
 
 For Terrible's Gaming, the partnership provides commission revenue from sports betting without requiring direct operational investment—a clean revenue share model that works well for regional casino chains.`,
-    featuredImage: "/images/articles/william-hill-nevada-casino-sports-betting-2026.png",
+    featuredImage: "/images/articles/william-hill-nevada-casino-sports-betting-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "operators",
@@ -82320,7 +82320,7 @@ Conversely, a successful challenge would validate operator input as a material f
 ## What to Watch
 
 Monitor whether the full Senate votes to overturn the regulations or whether a compromise emerges. Track operator statements indicating whether industry bodies support the rollback or defend specific provisions. Keep an eye on alternative regulatory proposals that might emerge if the current framework is dismantled.`,
-    featuredImage: "/images/articles/kenya-senate-gambling-regulations-rollback-2026.png",
+    featuredImage: "/images/articles/kenya-senate-gambling-regulations-rollback-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "regulation",
@@ -82362,7 +82362,7 @@ Rhode Island's online sportsbook market has matured significantly since its laun
 The Rhode Island market represents a logical extension of Bally's Northeast strategy, complementing its existing operations in adjacent states. For the company, northeastern markets offer high player density, significant sports engagement, and established regulatory frameworks that reward operators meeting compliance standards.
 
 Bally continues to position itself as a detail-oriented operator in a sector where regulatory adherence and customer service differentiation drive competitive advantage. The company's approach suggests that in maturing markets with multiple competitors, operational precision and customer-centric execution serve as key differentiators beyond basic product offerings.`,
-    featuredImage: "/images/articles/bally-bet-rhode-island-sportsbook-launch-2026.png",
+    featuredImage: "/images/articles/bally-bet-rhode-island-sportsbook-launch-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "operators",
@@ -82412,7 +82412,7 @@ The pattern of multi-jurisdictional litigation suggests that prediction market r
 ## What to Watch
 
 Monitor the pace at which additional states file similar actions. Track Kalshi's legal strategy and whether the company seeks to settle or aggressively defend its business model. Watch for any federal legislative developments that might clarify prediction market status at the national level, potentially preempting state-by-state litigation.`,
-    featuredImage: "/images/articles/california-kalshi-prediction-market-lawsuit-2026.png",
+    featuredImage: "/images/articles/california-kalshi-prediction-market-lawsuit-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "regulation",
@@ -82464,7 +82464,7 @@ The data also reveals which roles command the highest compensation, indicating w
 The survey likely reflects ongoing competitive pressure across iGaming's core functions—compliance, software development, customer service, and senior management roles. As the industry matures and market consolidation accelerates, competition for specialized talent intensifies, particularly in regions with limited local expertise.
 
 Companies planning aggressive hiring should use the survey findings to establish compensation competitiveness early, reducing the risk of extended recruitment timelines or talent acquisition costs that exceed budget projections.`,
-    featuredImage: "/images/articles/pentasia-salary-survey-global-hiring-trends-2026.png",
+    featuredImage: "/images/articles/pentasia-salary-survey-global-hiring-trends-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "industry-services",
@@ -82506,7 +82506,7 @@ For bet365, New York offers access to a dense player base and established regula
 The Gaming Commission's approval validates the permit acquisition model as a viable entry mechanism for international operators. Rather than navigating de novo application processes, acquiring existing permits enables faster market entry and reduces regulatory uncertainty.
 
 bet365's New York launch will test the operator's ability to execute in a mature, competitive U.S. market where regulatory compliance, marketing restrictions, and player acquisition costs differ significantly from European markets where bet365 built its global business.`,
-    featuredImage: "/images/articles/bet365-new-york-gaming-commission-approval-2026.png",
+    featuredImage: "/images/articles/bet365-new-york-gaming-commission-approval-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "operators",
@@ -82564,7 +82564,7 @@ Beyond the immediate embarrassment for the Belgian National Lottery, the inciden
 Regulators in Belgium and other European jurisdictions will likely impose corrective action requirements, including enhanced quality assurance procedures, improved employee training, and potentially financial penalties if due diligence failures are determined to have contributed to the error.
 
 The incident serves as a stark reminder that operational excellence remains as critical as product innovation and marketing in the competitive gaming landscape.`,
-    featuredImage: "/images/articles/belgian-lottery-false-50m-win-email-356000-2026.png",
+    featuredImage: "/images/articles/belgian-lottery-false-50m-win-email-356000-2026.jpg",
     author: AUTHORS[4],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "regulation",
@@ -82619,7 +82619,7 @@ For the gaming industry, the Netflix House exemplifies how traditional casino pr
 Netflix's Vegas play will force casino operators to reassess their own entertainment positioning. Properties with aging entertainment offerings may need significant investment to compete with modern, IP-driven experiences. Conversely, properties already positioned as entertainment destinations may benefit from increased foot traffic on the Strip.
 
 The venue also demonstrates how streaming platforms are leveraging content libraries into physical experiences—a trend that could expand if Netflix's Vegas experiment succeeds. Other streaming services and content platforms may follow, further transforming Las Vegas from a pure gaming destination into a broader entertainment capital.`,
-    featuredImage: "/images/articles/netflix-wonka-chocolate-factory-vegas-strip-2027.png",
+    featuredImage: "/images/articles/netflix-wonka-chocolate-factory-vegas-strip-2027.jpg",
     author: AUTHORS[3],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "marketing-traffic",
@@ -82678,7 +82678,7 @@ The expansion also diversifies Lakeside's revenue profile. Additional gaming cap
 While Lakeside has not disclosed specific construction timelines, land-based casino expansions in Iowa typically require 18-24 months from regulatory approval to opening. The project will need to navigate local planning approvals, construction management, and operational transition planning to minimize disruption during buildout.
 
 Successful execution will position Lakeside as one of Iowa's more competitive regional properties and may encourage similar conversions by other riverboat operators seeking growth.`,
-    featuredImage: "/images/articles/lakeside-casino-iowa-riverboat-land-based-expansion-2026.png",
+    featuredImage: "/images/articles/lakeside-casino-iowa-riverboat-land-based-expansion-2026.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "operators",
@@ -82741,7 +82741,7 @@ If digital card ripping gains regulatory approval across major markets without r
 Fanatics and FanDuel's aggressive expansion signals that larger platforms view digital cards as strategically critical. Smaller competitors may struggle to match investment and risk capital required to build competitive products and player bases, creating further consolidation pressure in the space.
 
 The category also attracts potential regulatory arbitrage: players in restricted states may migrate to platforms offering digital card products if sports betting options become limited. This dynamic creates incentives for platforms to build card ripping scale even in regulated markets.`,
-    featuredImage: "/images/articles/digital-card-ripping-fanatics-fanduel-26b-market-2026.png",
+    featuredImage: "/images/articles/digital-card-ripping-fanatics-fanduel-26b-market-2026.jpg",
     author: AUTHORS[6],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "industry-services",
@@ -82800,7 +82800,7 @@ The combined entity will likely pursue rationalization opportunities around tech
 The Evoke integration adds significant scale and capability to Bally's-Intralot, positioning the company as one of the largest independent gaming technology and services providers globally. The consolidation reduces competitive alternatives for gaming operators and jurisdictions seeking gaming services and technology partners.
 
 For competitors and gaming operators, the acquisition underscores the ongoing trend toward consolidation within gaming services, with larger platforms acquiring complementary capabilities to build more comprehensive solutions. Smaller independent gaming service providers may face pressure to consolidate or specialize in niche verticals.`,
-    featuredImage: "/images/articles/ballys-intralot-evoke-acquisition-328m-new-year-2027.png",
+    featuredImage: "/images/articles/ballys-intralot-evoke-acquisition-328m-new-year-2027.jpg",
     author: AUTHORS[0],
     publishedAt: "2026-12-03T08:30:00Z",
     category: "operators",
