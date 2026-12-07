@@ -33,21 +33,24 @@ jobs:
           echo "New commits on v0 branch: $NEW"
 
       - name: Set up Python
-        if: steps.check.outputs.new_commits != '0'
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Install Pillow
-        if: steps.check.outputs.new_commits != '0'
-        run: pip install Pillow
+      - name: Install dependencies
+        run: pip install Pillow requests
 
       - name: Merge v0 images into main
         if: steps.check.outputs.new_commits != '0'
         run: |
           git reset --hard origin/main
-          # Use -X theirs so v0 image files always win on conflict (e.g. add/add or modify/delete)
-          git merge origin/v0/article-featured-images --no-edit -X theirs -m "merge: v0 featured images"
+          # Try merge; on modify/delete conflicts resolve by taking theirs
+          git merge origin/v0/article-featured-images --no-edit -X theirs -m "merge: v0 featured images" || {
+            echo "Merge had conflicts — resolving modify/delete by taking v0 version"
+            git diff --name-only --diff-filter=U | xargs -r git checkout --theirs --
+            git add public/images/articles/
+            git commit -m "merge: v0 featured images (conflict resolved)"
+          }
 
       - name: Compress new PNG images to JPEG
         if: steps.check.outputs.new_commits != '0'
@@ -91,6 +94,84 @@ jobs:
               print(f"Compressed {len(renamed)} images, updated data.ts")
           else:
               print("No new PNGs to compress")
+          EOF
+
+      - name: Request v0 images for articles missing them
+        env:
+          V0_API_KEY: ${{ secrets.V0_API_KEY }}
+        run: |
+          python3 - <<'EOF'
+          import re, os, json, requests
+          from pathlib import Path
+
+          DATA_TS = Path("lib/data.ts")
+          IMG_DIR = Path("public/images/articles")
+          content = DATA_TS.read_text(encoding="utf-8")
+
+          # Find all articles with missing image files
+          slugs_missing = set()
+          for p in re.findall(r'featuredImage: "(/images/articles/[^"]+)"', content):
+              local = Path("public") / p.lstrip("/")
+              if not local.exists():
+                  slug = re.sub(r'\.(png|jpg)$', '', Path(p).name)
+                  slugs_missing.add(slug)
+
+          if not slugs_missing:
+              print("No missing images — nothing to request")
+              exit(0)
+
+          print(f"Found {len(slugs_missing)} articles with missing images")
+
+          # Extract titles and categories
+          articles = []
+          blocks = re.split(r'\n  \{', content)
+          for block in blocks:
+              sm = re.search(r'slug: "([^"]+)"', block)
+              tm = re.search(r'title: "([^"]+)"', block)
+              cm = re.search(r'category: "([^"]+)"', block)
+              if sm and tm and cm and sm.group(1) in slugs_missing:
+                  articles.append({
+                      "slug": sm.group(1),
+                      "rewritten_headline": tm.group(1),
+                      "category": cm.group(1)
+                  })
+
+          if not articles:
+              print("Could not match article metadata")
+              exit(0)
+
+          api_key = os.environ.get("V0_API_KEY", "").strip()
+          if not api_key:
+              print("V0_API_KEY not set — skipping v0 request")
+              exit(0)
+
+          CHAT_ID = "hlWyMfm4M2a"
+          lines = "\n".join(
+              f"- {a['slug']} — {a['rewritten_headline']} ({a['category']})"
+              for a in articles
+          )
+          prompt = f"""Generate featured images for {len(articles)} iGaming news articles. Each image:
+- 1424x752px, saved to public/images/articles/{{slug}}.png
+- Photo-realistic or editorial illustration style
+- No readable text, no real logos, no identifiable real people
+- Professionally relevant to the article headline
+
+Articles:
+{lines}
+
+After generating all images, resize each to 1200x630 (cover crop) and push to the article-featured-images branch."""
+
+          resp = requests.post(
+              f"https://api.v0.dev/v2/chats/{CHAT_ID}/messages/async",
+              headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"},
+              json={"message": prompt, "modelConfiguration": {"imageGenerations": True}},
+              timeout=30,
+          )
+          if resp.status_code in (200, 202):
+              msg_id = resp.json().get("messageId", "unknown")
+              print(f"v0 request sent for {len(articles)} images (messageId={msg_id})")
+          else:
+              print(f"v0 error: {resp.status_code} {resp.text[:200]}")
           EOF
 
       - name: Commit and push
