@@ -79751,11 +79751,11 @@ The trial timeline has not been publicly disclosed, though the motion hearing is
     excerpt: "GBO International Financial Services has spent 15 years helping gaming entrepreneurs navigate corporate structure, licensing and banking. We look at the people behind the process.",
     content: `At iGaming Pulse, we follow the people who help turn new gaming ventures into operating businesses. Attention in the industry often focuses on platforms, games and player acquisition. Behind those launches is another layer of decisions: corporate structure, licensing, banking, payments and the partners needed to bring them together.
 
-That is the part of the industry in which Gilad Oren and GBO International Financial Services have built their business.
+That is the part of the industry in which [Gilad Oren](https://www.linkedin.com/in/gilad-oren-326231220/) and GBO International Financial Services have built their business.
 
 "The long game matters: Stay focused, adapt to change, and keep your vision in sight."
 
-Oren shared that reflection publicly about his career in financial services. It offers a useful starting point for understanding the company he co-founded — a business built around helping entrepreneurs navigate complex decisions and develop lasting professional relationships.
+Oren [shared that reflection publicly](https://www.linkedin.com/posts/gilad-oren-326231220_from-spreadsheets-to-streamlining-transactions-activity-7168574350286045185-4rwF) about his career in financial services. It offers a useful starting point for understanding the company he co-founded — a business built around helping entrepreneurs navigate complex decisions and develop lasting professional relationships.
 
 ## From Financial Services to iGaming Entrepreneurship
 
@@ -79767,9 +79767,9 @@ In his own writing, Oren emphasises trust, collaboration, adaptability and shari
 
 ## Connecting the Pieces of a Launch
 
-GBO has operated since 2009, supporting gaming entrepreneurs, operators, platforms, affiliates and B2B providers with company formation, corporate structuring and gaming-licensing applications. Its wider services include banking and payment consultancy and introductions to relevant technology and service partners.
+[GBO has operated since 2009](https://www.gbo-intl.com/about/), supporting gaming entrepreneurs, operators, platforms, affiliates and B2B providers with company formation, corporate structuring and gaming-licensing applications. Its wider services include banking and payment consultancy and introductions to relevant technology and service partners.
 
-According to GBO's published company materials, it has served more than 1,000 clients and supported more than 650 licences. Its public communications highlight work involving Nevis and Anjouan, alongside other corporate and licensing services. The company also works with affiliates considering their own gaming brands and businesses reviewing their existing structures.
+According to [GBO's published company materials](https://www.linkedin.com/company/gbo-international-financial-services/), it has served more than 1,000 clients and supported more than 650 licences. Its public communications highlight work involving Nevis and Anjouan, alongside other corporate and licensing services. The company also works with affiliates considering their own gaming brands and businesses reviewing their existing structures.
 
 For an entrepreneur, the practical value lies in having a connected view of the process. Corporate setup, licensing, technology and payments need to fit the proposed business and its intended markets. GBO's model brings those conversations together, with specialist partners involved where appropriate.
 
