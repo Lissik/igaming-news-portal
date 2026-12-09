@@ -87323,6 +87323,731 @@ Operators should anticipate that this case will accelerate regulatory momentum t
     metaDescription: "Italian prosecutors have linked Casino di Venezia to alleged money laundering tied to a €600 million fraud scheme involving a former national ski team member.",
     likes: 23,
     comments: [],
+  },
+
+  {
+    id: "1792",
+    slug: "mlb-star-convicted-pitch-rigging-sports-betting-2026",
+    language: "en",
+    translationGroupId: "tg-1792",
+    title: "MLB Star Convicted in Sports Betting Pitch-Rigging Case 2026",
+    excerpt: "Two-time AL Reliever of the Year P Clase convicted on all counts in sports betting pitch-rigging case; faces lengthy prison sentence.",
+    content: `## Jury Returns Guilty Verdict on All Counts
+
+A federal jury on Monday convicted MLB All-Star P Clase on all four criminal counts stemming from his alleged involvement in a scheme to rig pitches for sports betting purposes. The two-time American League Reliever of the Year now faces a lengthy prison sentence following the conviction.
+
+## Impact on Professional Sports Integrity
+
+The case represents one of the most significant criminal convictions involving a major league player in connection with sports betting corruption in recent years. Clase's status as an elite relief pitcher—a role with direct influence over game outcomes—adds particular gravity to the conviction.
+
+Prosecutors demonstrated that Clase allegedly used insider knowledge of his own performance capabilities and pitching decisions to coordinate with bettors, potentially manipulating betting outcomes across multiple sportsbooks. The conviction on all counts suggests the jury found the evidence compelling across each charged offense.
+
+## What This Means for the Industry
+
+The Clase conviction will likely accelerate discussions around player monitoring, authentication protocols in sportsbooks, and coordination between Major League Baseball, state gaming regulators, and federal law enforcement. Leagues have increasingly recognized that the explosive growth of legal sports betting creates new integrity vulnerabilities, particularly around player conduct.
+
+Sportsbooks and operators may face renewed pressure to implement enhanced due diligence protocols for player-related accounts and transactions. Gaming operators with exposure to baseball betting will likely review their safeguards for detecting suspicious wagering patterns linked to individual athletes.
+
+The severity of the sentence Clase faces will also set a precedent for how federal courts weigh sports betting fraud cases, potentially influencing both prosecutorial strategy and athlete compliance awareness across professional sports.`,
+    featuredImage: "/images/articles/mlb-star-convicted-pitch-rigging-sports-betting-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13789", label: "sports betting", slug: "sports-betting" },
+      { id: "t13790", label: "criminal prosecution", slug: "criminal-prosecution" },
+      { id: "t13791", label: "pitch rigging", slug: "pitch-rigging" },
+      { id: "t13792", label: "MLB", slug: "mlb" },
+      { id: "t13793", label: "integrity", slug: "integrity" },
+      { id: "t13794", label: "compliance", slug: "compliance" },
+      { id: "t13795", label: "enforcement", slug: "enforcement" },
+      { id: "t13796", label: "athlete conviction", slug: "athlete-conviction" },
+      { id: "t13797", label: "betting fraud", slug: "betting-fraud" },
+      { id: "t13798", label: "regulatory action", slug: "regulatory-action" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "MLB Star Convicted in Sports Betting Pitch-Rigging Case 2026 | iGaming Pulse",
+    metaDescription: "Two-time AL Reliever of the Year P Clase convicted on all counts in sports betting pitch-rigging case; faces lengthy prison sentence.",
+    likes: 5,
+    comments: [],
+  },
+
+  {
+    id: "1793",
+    slug: "alabama-policy-institute-sports-betting-ban-2026",
+    language: "en",
+    translationGroupId: "tg-1793",
+    title: "Alabama Policy Institute Urges Sports Betting Ban Extension 2026",
+    excerpt: "Alabama Policy Institute urges state to maintain sports betting ban while blocking prediction market sports contracts to residents.",
+    content: `The Alabama Policy Institute has taken a formal position calling on the state to preserve its longstanding sports betting prohibition while simultaneously closing what it views as a loophole: prediction market platforms offering sports-related contracts to Alabama residents.
+
+The dual-track approach reflects growing concerns among state-level advocacy groups that prediction markets—platforms that allow users to wager on outcomes of events, including sports—operate in regulatory limbo across much of the United States. While traditional sportsbooks face strict licensing and compliance requirements in regulated states, prediction market operators often claim exemptions under federal or state frameworks originally designed for commodity derivatives or political prediction contracts.
+
+## The Prediction Market Arbitrage
+
+Prediction markets such as Polymarket and similar platforms have grown substantially, particularly following regulatory clarity in certain jurisdictions and increased mainstream adoption. Unlike traditional sportsbooks, which explicitly market themselves as gambling platforms, prediction markets often position themselves as financial derivatives markets or information aggregation platforms.
+
+This semantic distinction has created a regulatory gray area. In states like Alabama with comprehensive sports betting bans, prediction market users can effectively place wagers on the same sports outcomes—Super Bowl winners, individual player performance metrics, playoff results—that conventional sportsbooks are prohibited from offering.
+
+## State-Level Response and Implications
+
+The API's position signals that state policymakers and advocacy organizations are beginning to recognize prediction markets as a potential circumvention mechanism for established gaming restrictions. Alabama's response—whether the state tightens its definition of prohibited wagering to encompass prediction market sports contracts—could establish a template for other prohibition states seeking regulatory consistency.
+
+For operators of prediction market platforms, the call could foreshadow geographic restrictions or enhanced compliance requirements in Alabama and potentially other states that choose to follow suit. Gaming industry compliance teams will likely monitor Alabama legislative activity and similar advocacy efforts in other states throughout 2027.`,
+    featuredImage: "/images/articles/alabama-policy-institute-sports-betting-ban-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13799", label: "Alabama", slug: "alabama" },
+      { id: "t13800", label: "sports betting ban", slug: "sports-betting-ban" },
+      { id: "t13801", label: "prediction markets", slug: "prediction-markets" },
+      { id: "t13802", label: "regulation", slug: "regulation" },
+      { id: "t13803", label: "policy", slug: "policy" },
+      { id: "t13804", label: "state gaming", slug: "state-gaming" },
+      { id: "t13805", label: "sports contracts", slug: "sports-contracts" },
+      { id: "t13806", label: "regulatory gaps", slug: "regulatory-gaps" },
+      { id: "t13807", label: "advocacy", slug: "advocacy" },
+      { id: "t13808", label: "compliance", slug: "compliance" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Alabama Policy Institute Urges Sports Betting Ban Extension 2026 | iGaming Pulse",
+    metaDescription: "Alabama Policy Institute urges state to maintain sports betting ban while blocking prediction market sports contracts to residents.",
+    likes: 21,
+    comments: [],
+  },
+
+  {
+    id: "1794",
+    slug: "brazil-women-world-cup-betting-ads-2026",
+    language: "en",
+    translationGroupId: "tg-1794",
+    title: "Brazil Permits Betting Ads at Women's World Cup, No Local Wagering 2026",
+    excerpt: "Brazil green-lights betting company advertising during Women's World Cup broadcasts while prohibiting actual wagering by Brazilian residents.",
+    content: `Brazil's government has cleared betting companies to display advertising during the Women's World Cup tournament in June and July 2026, provided those companies are official FIFA sponsors. The approval marks a partial opening in Brazil's gaming advertising landscape, though with significant limitations.
+
+FIA-sanctioned betting company sponsors will be permitted to run advertisements during tournament broadcasts, gaining visibility to millions of viewers across South America and globally. The arrangement allows betting brands to maintain their association with one of sports' most prominent global events.
+
+However, the approval comes with a critical restriction: betting operators will not be authorized to offer betting services or accept wagers from Brazilian residents during the tournament window or beyond. This creates an unusual marketing scenario in which operators can build brand awareness and consumer engagement within Brazil while remaining prohibited from monetizing that audience through wagering services.
+
+## Strategic Implications for Operators
+
+For international betting operators with FIFA sponsorship commitments, the Brazil decision requires careful campaign planning. Marketing teams must balance brand presence and audience reach against the inability to convert Brazilian viewers into active customers. The strategy may focus on regional audiences outside Brazil, long-term brand building for a potential future legalization scenario, or positioning Brazil as a transit market within broader Latin American campaigns.
+
+The decision also reflects Brazil's ongoing regulatory evolution around gaming and sports betting. While the country has not legalized widespread sports betting, the government's willingness to permit advertising suggests openness to controlled expansion of gaming commerce in specific contexts.
+
+## Regional Market Dynamics
+
+Brazil's approach differs from other major South American markets. Argentina, for example, has gradually expanded legal sports betting offerings, while Chile maintains more restrictive frameworks. Brazil's World Cup advertising permission may signal government testing of consumer appetite and industry capability before broader legalization decisions.
+
+Operators and media buyers will monitor the June-July tournament period closely to assess advertising effectiveness under Brazil's current regulatory framework and to inform longer-term market entry strategies.`,
+    featuredImage: "/images/articles/brazil-women-world-cup-betting-ads-2026.png",
+    author: AUTHORS[3],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "marketing-traffic",
+    tags: [
+      { id: "t13809", label: "Brazil", slug: "brazil" },
+      { id: "t13810", label: "Women's World Cup", slug: "women-s-world-cup" },
+      { id: "t13811", label: "betting advertising", slug: "betting-advertising" },
+      { id: "t13812", label: "FIFA sponsors", slug: "fifa-sponsors" },
+      { id: "t13813", label: "marketing", slug: "marketing" },
+      { id: "t13814", label: "sports betting", slug: "sports-betting" },
+      { id: "t13815", label: "broadcast rights", slug: "broadcast-rights" },
+      { id: "t13816", label: "regulatory restrictions", slug: "regulatory-restrictions" },
+      { id: "t13817", label: "event sponsorship", slug: "event-sponsorship" },
+      { id: "t13818", label: "regional markets", slug: "regional-markets" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Brazil Permits Betting Ads at Women's World Cup, No Local Wagering 2026 | iGaming Pulse",
+    metaDescription: "Brazil green-lights betting company advertising during Women's World Cup broadcasts while prohibiting actual wagering by Brazilian residents.",
+    likes: 21,
+    comments: [],
+  },
+
+  {
+    id: "1795",
+    slug: "skycity-adelaide-au21m-compliance-fine-2026",
+    language: "en",
+    translationGroupId: "tg-1795",
+    title: "SkyCity Adelaide Pays AU$21M Fine for Compliance Failures 2026",
+    excerpt: "SkyCity Adelaide accepts AU$21M settlement for regulatory compliance violations identified in independent review.",
+    content: `SkyCity Adelaide has agreed to settle regulatory compliance matters by paying a AU$21 million fine to South Australian gaming authorities, resolving violations documented in an independent review conducted by retired Judge Brian Martin.
+
+The fine amount was initially set out in June 2026 following the publication of Martin's report, which detailed systemic compliance failures across multiple operational and control frameworks at the Adelaide casino property. The settlement now formalizes the financial consequence of those findings.
+
+## Scope of Compliance Failures
+
+While the specific compliance gaps outlined in Martin's report were not fully enumerated in regulatory filings, the magnitude of the penalty suggests substantial control deficiencies across critical areas. Casino operators typically face enforcement action for failures in anti-money laundering procedures, responsible gambling controls, player verification protocols, or financial reporting frameworks.
+
+SkyCity's acceptance of the AU$21 million fine indicates either negotiated settlement terms or the operator's decision to avoid protracted regulatory proceedings and additional reputational exposure.
+
+## Implications for Operators and Regulators
+
+The SkyCity Adelaide enforcement action signals that South Australian gaming regulators are prepared to impose material financial penalties for documented compliance shortfalls, regardless of operator scale or market position. SkyCity Entertainment operates multiple properties across Australasia, and the Adelaide fine may prompt enhanced internal audit and control reviews across its broader portfolio.
+
+For other casino operators in Australia and the region, the case reinforces the business criticality of robust compliance infrastructure, internal controls testing, and regulatory responsiveness. Regulators increasingly expect operators to self-identify compliance gaps and implement corrective measures proactively, rather than waiting for external enforcement.
+
+## Broader Regulatory Trends
+
+Australia's gaming regulatory environment has become notably more stringent over recent years, with both state and federal authorities tightening oversight standards following high-profile compliance failures and investigations across the sector. The SkyCity Adelaide fine contributes to that trend and may influence enforcement postures in other Australian jurisdictions.
+
+Operators are likely to increase compliance spending, audit frequency, and third-party control assessments in response to enforcement actions like this one.`,
+    featuredImage: "/images/articles/skycity-adelaide-au21m-compliance-fine-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t13819", label: "SkyCity Adelaide", slug: "skycity-adelaide" },
+      { id: "t13820", label: "compliance failure", slug: "compliance-failure" },
+      { id: "t13821", label: "regulatory fine", slug: "regulatory-fine" },
+      { id: "t13822", label: "South Australia", slug: "south-australia" },
+      { id: "t13823", label: "casino", slug: "casino" },
+      { id: "t13824", label: "enforcement", slug: "enforcement" },
+      { id: "t13825", label: "Brian Martin report", slug: "brian-martin-report" },
+      { id: "t13826", label: "gaming regulation", slug: "gaming-regulation" },
+      { id: "t13827", label: "operator accountability", slug: "operator-accountability" },
+      { id: "t13828", label: "settlement", slug: "settlement" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "SkyCity Adelaide Pays AU$21M Fine for Compliance Failures 2026 | iGaming Pulse",
+    metaDescription: "SkyCity Adelaide accepts AU$21M settlement for regulatory compliance violations identified in independent review.",
+    likes: 23,
+    comments: [],
+  },
+
+  {
+    id: "1796",
+    slug: "gibraltar-ai-accountability-gaming-rules-2026",
+    language: "en",
+    translationGroupId: "tg-1796",
+    title: "Gibraltar Draft Rules Hold Operators Accountable for AI Decisions 2026",
+    excerpt: "Gibraltar proposes rules requiring operators to appoint AI oversight officers and maintain human review of algorithmic decisions affecting customers.",
+    content: `Gibraltar's gaming regulator has introduced draft technical standards that establish comprehensive accountability frameworks for artificial intelligence deployment within licensed gaming operations, including explicit requirements for human oversight and third-party vendor responsibility.
+
+## Key Requirements of the Draft Framework
+
+The proposed rules mandate that operators:
+
+- Designate a named accountable person responsible for all AI-driven decisions affecting customers
+- Maintain human override capabilities for algorithmic determinations related to customer accounts, compliance, or responsible gambling interventions
+- Disclose any AI-generated content or automated decision-making to affected players
+- Apply these requirements uniformly, regardless of whether the AI tools are developed in-house or sourced from third-party vendors
+
+The inclusion of third-party vendor accountability closes a potential compliance loophole where operators might otherwise delegate responsibility for algorithmic decisions to external technology providers.
+
+## Industry Context and Challenges
+
+AI-driven systems have become increasingly central to modern gaming operations. Machine learning models power fraud detection, customer segmentation, responsible gambling risk assessment, and anti-money laundering monitoring. While these applications offer efficiency and accuracy improvements, they also introduce opacity risks—decisions affecting customer accounts or compliance status may be difficult to explain or audit.
+
+Regulators globally have grown concerned about algorithmic bias, discriminatory outcomes, and insufficient human judgment in customer-facing decisions. Gibraltar's draft standards directly address these concerns by mandating transparency and human review.
+
+## Compliance Implications
+
+For operators licensed in Gibraltar—including many major international sportsbooks and casino operators—the new requirements will necessitate process changes in several areas:
+
+**Governance and Accountability:** Operators must formally designate individuals responsible for AI-driven decisions and establish clear escalation paths to senior management.
+
+**Technical Architecture:** Systems must be designed with human override capabilities, even where automated decisions are normally applied. This may require interface redesigns and workflow modifications.
+
+**Vendor Management:** Third-party AI providers must demonstrate compliance with the same accountability standards, potentially requiring new contractual provisions and audit protocols.
+
+**Customer Communication:** Players must be informed when AI systems influence decisions about their accounts or gambling activity, adding transparency obligations to customer-facing systems.
+
+## Broader Regulatory Trajectory
+
+Gibraltar's approach aligns with emerging international standards around AI governance in regulated industries. The European Union's AI Act, while not specifically targeted at gaming, establishes similar high-risk use case classifications for systems affecting fundamental rights.
+
+Other gaming jurisdictions—including the UK, Malta, and various U.S. states—are likely monitoring Gibraltar's framework closely. If the draft rules proceed to final implementation without substantial revision, they may establish a de facto standard that influences regulatory expectations across multiple markets, particularly for operators with multi-jurisdictional licenses.`,
+    featuredImage: "/images/articles/gibraltar-ai-accountability-gaming-rules-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13829", label: "Gibraltar", slug: "gibraltar" },
+      { id: "t13830", label: "AI accountability", slug: "ai-accountability" },
+      { id: "t13831", label: "algorithmic governance", slug: "algorithmic-governance" },
+      { id: "t13832", label: "technical standards", slug: "technical-standards" },
+      { id: "t13833", label: "third-party vendors", slug: "third-party-vendors" },
+      { id: "t13834", label: "human oversight", slug: "human-oversight" },
+      { id: "t13835", label: "regulatory framework", slug: "regulatory-framework" },
+      { id: "t13836", label: "compliance", slug: "compliance" },
+      { id: "t13837", label: "operator responsibility", slug: "operator-responsibility" },
+      { id: "t13838", label: "disclosure requirements", slug: "disclosure-requirements" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Gibraltar Draft Rules Hold Operators Accountable for AI Decisions 2026 | iGaming Pulse",
+    metaDescription: "Gibraltar proposes rules requiring operators to appoint AI oversight officers and maintain human review of algorithmic decisions affecting customers.",
+    likes: 11,
+    comments: [],
+  },
+
+  {
+    id: "1797",
+    slug: "venice-casino-fraud-investigation-2026",
+    language: "en",
+    translationGroupId: "tg-1797",
+    title: "Historic Venice Casino Caught in €600M Fraud Probe: 2026",
+    excerpt: "Italy's 388-year-old Casino di Venezia faces investigation into €600 million fraud scheme allegedly involving former skier Alex Mair.",
+    content: `## Italy's Oldest Casino Ensnared in Major Fraud Probe
+
+Casino di Venezia, Europe's longest-continuously-operating gaming venue with roots tracing back to 1638, has become embroiled in a significant fraud investigation centered on suspected money laundering activities.
+
+Former Italian alpine skier Alex Mair is under investigation for allegedly laundering approximately €480,000 through the historic Venetian casino as part of a broader €600 million fraud scheme. The case represents a fresh compliance challenge for one of Europe's most storied gaming institutions.
+
+## Compliance Vulnerabilities Exposed
+
+The investigation places renewed focus on how legacy casinos—despite their prestige and long operational histories—must maintain vigilant anti-money laundering procedures. Casino di Venezia's involvement suggests that traditional cash-based gaming operations remain attractive conduits for financial crime, regardless of institutional longevity or reputation.
+
+Italian authorities have intensified AML enforcement across the gaming sector in recent years, and this probe indicates that even marquee properties face systematic examination of customer transaction patterns and source-of-funds verification.
+
+## What This Means for the Industry
+
+The case serves as a critical reminder that compliance infrastructure cannot rely on operational history or brand prestige. Operators across Europe should expect regulators to maintain aggressive oversight of cash flows, particularly at venues handling high-volume transactions. For Casino di Venezia specifically, the investigation may prompt enhanced monitoring protocols and potential regulatory sanctions depending on investigation outcomes.
+
+The timing is significant as European regulators continue tightening AML requirements across gaming verticals, with particular attention to customer identification and beneficial ownership verification at brick-and-mortar properties.`,
+    featuredImage: "/images/articles/venice-casino-fraud-investigation-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13839", label: "compliance", slug: "compliance" },
+      { id: "t13840", label: "fraud", slug: "fraud" },
+      { id: "t13841", label: "aml", slug: "aml" },
+      { id: "t13842", label: "italy", slug: "italy" },
+      { id: "t13843", label: "casino-di-venezia", slug: "casino-di-venezia" },
+      { id: "t13844", label: "money-laundering", slug: "money-laundering" },
+      { id: "t13845", label: "regulation", slug: "regulation" },
+      { id: "t13846", label: "europe", slug: "europe" },
+      { id: "t13847", label: "investigation", slug: "investigation" },
+      { id: "t13848", label: "gaming-operator", slug: "gaming-operator" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Historic Venice Casino Caught in €600M Fraud Probe: 2026 | iGaming Pulse",
+    metaDescription: "Italy's 388-year-old Casino di Venezia faces investigation into €600 million fraud scheme allegedly involving former skier Alex Mair.",
+    likes: 25,
+    comments: [],
+  },
+
+  {
+    id: "1798",
+    slug: "david-mcdowell-igaming-roundtable-chair-2026",
+    language: "en",
+    translationGroupId: "tg-1798",
+    title: "FSB Co-Founder McDowell Leads iGaming Roundtable: 2026",
+    excerpt: "GAN co-founder David McDowell takes helm of exclusive iGaming Roundtable executive network, bringing decades of B2B experience.",
+    content: `David McDowell has been named chairman of the iGaming Roundtable, an exclusive invitation-only network of gaming industry executives, marking another leadership milestone for the veteran operator and technology entrepreneur.
+
+McDowell's appointment reflects his extensive track record co-founding GAN—a provider of enterprise iGaming solutions—and serving in senior roles at the Football Betting Index (FSB), where he previously held the chief executive position.
+
+## Strategic Leadership for Industry Coordination
+
+The iGaming Roundtable functions as a closed-door forum for high-level strategic discussion among operators, suppliers, and ecosystem players. McDowell's election to the chairmanship places him at the center of conversations surrounding regulatory harmonization, technology standards, and competitive strategy across the European and international gaming markets.
+
+His appointment comes amid a period of significant regulatory fragmentation, particularly as markets like Austria prepare expanded licensing frameworks and operators navigate varying compliance requirements across jurisdictions.
+
+## Industry Consolidation and Influence
+
+McDowell's dual perspective—combining deep technology infrastructure knowledge with association-level industry advocacy—equips the Roundtable to address both operational and policy-level challenges facing members. The organization has historically influenced industry dialogue on responsible gaming, player protection standards, and regulatory engagement strategies.
+
+The leadership transition underscores how B2B networks continue attracting senior figures as a vehicle for shaping competitive dynamics and industry standards in an increasingly complex regulatory environment.`,
+    featuredImage: "/images/articles/david-mcdowell-igaming-roundtable-chair-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t13849", label: "leadership", slug: "leadership" },
+      { id: "t13850", label: "industry-services", slug: "industry-services" },
+      { id: "t13851", label: "igaming-roundtable", slug: "igaming-roundtable" },
+      { id: "t13852", label: "gan", slug: "gan" },
+      { id: "t13853", label: "fsb", slug: "fsb" },
+      { id: "t13854", label: "executive-network", slug: "executive-network" },
+      { id: "t13855", label: "b2b", slug: "b2b" },
+      { id: "t13856", label: "board-appointment", slug: "board-appointment" },
+      { id: "t13857", label: "gaming-executives", slug: "gaming-executives" },
+      { id: "t13858", label: "strategy", slug: "strategy" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "FSB Co-Founder McDowell Leads iGaming Roundtable: 2026 | iGaming Pulse",
+    metaDescription: "GAN co-founder David McDowell takes helm of exclusive iGaming Roundtable executive network, bringing decades of B2B experience.",
+    likes: 8,
+    comments: [],
+  },
+
+  {
+    id: "1799",
+    slug: "austria-licensing-operators-double-burden-2026",
+    language: "en",
+    translationGroupId: "tg-1799",
+    title: "Austrian Operators Push Back on Licensing 'Double Burden': 2026",
+    excerpt: "Operators targeting Austria's expanding iGaming market cite regulatory 'double burden' as National Council prepares critical vote on licensing framework.",
+    content: `## Austrian Market Expansion Faces Operator Resistance
+
+As Austria prepares to significantly expand its iGaming market in 2027, potential licensees are actively lobbying against specific provisions of the regulatory reform, citing what industry sources characterize as duplicative and unnecessarily costly compliance requirements.
+
+With a critical vote in the Austrian National Council scheduled for this week, operators have made clear their concerns regarding the final structure of the licensing regime. The industry push-back suggests that even as regulators move to open markets, operator-regulator alignment on practical implementation remains fractured.
+
+## The 'Double Burden' Complaint
+
+Operators have framed their objections around regulatory redundancy—suggesting that proposed licensing conditions impose overlapping compliance obligations that increase operational expense without commensurate player protection benefit. This framing reflects a broader industry concern about regulatory creep and the cumulative cost of maintaining licenses across multiple European jurisdictions with varying requirement sets.
+
+The timing of operator complaints—directly preceding a parliamentary vote—indicates that industry associations have coordinated advocacy to influence final legislative language before the reform is locked in.
+
+## Market Launch Implications
+
+Austria's expanded iGaming market is expected to launch in 2027, following finalization of the licensing framework. The vote this week will likely determine whether the current regulatory structure proceeds unchanged or whether the National Council incorporates operator feedback into revisions.
+
+For operators assessing market entry strategies in Austria, the resolution of these compliance concerns will be critical to investment planning and resource allocation. How regulators respond to industry objections will also signal Austria's broader regulatory approach—whether the jurisdiction prioritizes operator efficiency alongside consumer protection, or maintains a strict entry standard regardless of cost implications.`,
+    featuredImage: "/images/articles/austria-licensing-operators-double-burden-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13859", label: "austria", slug: "austria" },
+      { id: "t13860", label: "licensing", slug: "licensing" },
+      { id: "t13861", label: "regulation", slug: "regulation" },
+      { id: "t13862", label: "igaming-market", slug: "igaming-market" },
+      { id: "t13863", label: "compliance", slug: "compliance" },
+      { id: "t13864", label: "regulatory-burden", slug: "regulatory-burden" },
+      { id: "t13865", label: "national-council", slug: "national-council" },
+      { id: "t13866", label: "market-expansion", slug: "market-expansion" },
+      { id: "t13867", label: "europe", slug: "europe" },
+      { id: "t13868", label: "2027", slug: "2027" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Austrian Operators Push Back on Licensing 'Double Burden': 2026 | iGaming Pulse",
+    metaDescription: "Operators targeting Austria's expanding iGaming market cite regulatory 'double burden' as National Council prepares critical vote on licensing framework.",
+    likes: 12,
+    comments: [],
+  },
+
+  {
+    id: "1800",
+    slug: "entain-betmgm-stake-strategic-review-2026",
+    language: "en",
+    translationGroupId: "tg-1800",
+    title: "Entain Weighs Options on BetMGM: Seven-Year JV Review 2026",
+    excerpt: "Entain maintains strategic flexibility on BetMGM stake seven years after MGM joint venture launch, signaling potential structural review.",
+    content: `Entain is reportedly maintaining strategic optionality regarding its ownership position in BetMGM, the 50-50 joint venture partnership with MGM Resorts International established in 2019. The statement indicates that Entain is not ruling out adjustments to the partnership structure, stake ownership, or operational configuration.
+
+## Seven-Year Partnership Review
+
+BetMGM launched in 2019 as a complementary pairing of capabilities: MGM brought established brand recognition, existing customer relationships, and significant marketing resources to the venture, while Entain supplied back-end technology infrastructure, sports betting expertise, and product development capabilities accumulated across its European and other international operations.
+
+After seven years of combined operation, Entain's decision to signal openness to strategic review likely reflects evolving assessments of market performance, return on capital, and competitive positioning. The timing also coincides with broader consolidation trends in U.S. online sports betting, where profitability pressures have intensified and market share concentration has accelerated.
+
+## Strategic Considerations
+
+Entain's "options-open" positioning could encompass several scenarios: increased stake acquisition that would give Entain majority control; reduced stake positions that allow Entain to redeploy capital to higher-return markets or verticals; structural modifications to governance or operational control; or maintenance of the current 50-50 arrangement with refined commercial terms.
+
+For MGM Resorts, any shift in BetMGM ownership structure would represent a significant event given the brand's prominence in the U.S. online sports betting market. MGM has traditionally valued the partnership for enabling rapid online market entry without requiring in-house development of full technology stacks.
+
+## Market Implications
+
+Entain's strategic review signals that European operators are actively reassessing their North American market commitments as the U.S. sports betting and iGaming landscape matures. The willingness to explore options—rather than reaffirming long-term partnership commitment—suggests potential headwinds in BetMGM's profitability or market growth trajectory that might be motivating portfolio evaluation at the parent company level.`,
+    featuredImage: "/images/articles/entain-betmgm-stake-strategic-review-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t13869", label: "entain", slug: "entain" },
+      { id: "t13870", label: "betmgm", slug: "betmgm" },
+      { id: "t13871", label: "mgm-resorts", slug: "mgm-resorts" },
+      { id: "t13872", label: "joint-venture", slug: "joint-venture" },
+      { id: "t13873", label: "strategic-review", slug: "strategic-review" },
+      { id: "t13874", label: "north-america", slug: "north-america" },
+      { id: "t13875", label: "partnership", slug: "partnership" },
+      { id: "t13876", label: "operator-consolidation", slug: "operator-consolidation" },
+      { id: "t13877", label: "stake", slug: "stake" },
+      { id: "t13878", label: "igaming", slug: "igaming" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Entain Weighs Options on BetMGM: Seven-Year JV Review 2026 | iGaming Pulse",
+    metaDescription: "Entain maintains strategic flexibility on BetMGM stake seven years after MGM joint venture launch, signaling potential structural review.",
+    likes: 21,
+    comments: [],
+  },
+
+  {
+    id: "1801",
+    slug: "us-army-officer-trial-409k-prediction-market-2026",
+    language: "en",
+    translationGroupId: "tg-1801",
+    title: "US Army Officer on Trial for $409K Prediction Market Trade in 2026",
+    excerpt: "Federal prosecutors accuse U.S. Army Special Forces master sergeant of using classified intelligence to profit $409K on a prediction market platform.",
+    content: `## Federal Case Targets Prediction Market Insider Trading
+
+A U.S. Army Special Forces master sergeant went on trial this week in federal court in Manhattan, accused of exploiting classified military intelligence to generate substantial profits through prediction market trading. Gannon Van Dyke, 38, allegedly used government information to place winning trades on a political prediction platform, netting approximately $409,000 from his positions.
+
+Federal prosecutors argue that Van Dyke had access to non-public government intelligence that informed his trading decisions, creating an unlevel playing field on the unregulated prediction market. The charges represent one of the first major federal prosecutions targeting insider trading activity on crypto-native prediction platforms, signaling heightened law enforcement attention to the sector.
+
+## Implications for Prediction Market Operators
+
+The Van Dyke prosecution arrives as prediction markets gain mainstream traction and trading volumes surge. Platforms like Polymarket have attracted millions in daily volume, drawing retail and institutional participants. However, the lack of traditional stock-market-style surveillance infrastructure has created enforcement challenges.
+
+For operators in the prediction market space, the trial underscores the need for robust transaction monitoring, customer identity verification, and suspicious activity reporting. The case demonstrates that federal authorities view insider trading on prediction platforms with the same seriousness as traditional securities violations, despite the decentralized and often pseudonymous nature of blockchain-based markets.
+
+## Regulatory Watershed Moment
+
+The outcome of this trial could reshape compliance expectations across the prediction market industry. If prosecutors secure a conviction, it may prompt regulators to impose formal oversight requirements similar to those governing securities exchanges and derivatives platforms.
+
+Operators and market participants should anticipate increased scrutiny of large or unusual trading patterns, particularly around geopolitical events where government officials might possess material non-public information. The case also highlights potential gaps in existing regulatory frameworks, as prediction markets occupy a gray zone between gaming, gambling, and financial derivatives regulation.`,
+    featuredImage: "/images/articles/us-army-officer-trial-409k-prediction-market-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13879", label: "prediction-markets", slug: "prediction-markets" },
+      { id: "t13880", label: "insider-trading", slug: "insider-trading" },
+      { id: "t13881", label: "regulatory-enforcement", slug: "regulatory-enforcement" },
+      { id: "t13882", label: "compliance", slug: "compliance" },
+      { id: "t13883", label: "federal-prosecution", slug: "federal-prosecution" },
+      { id: "t13884", label: "polymarket", slug: "polymarket" },
+      { id: "t13885", label: "fintech-risk", slug: "fintech-risk" },
+      { id: "t13886", label: "2026", slug: "2026" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "US Army Officer on Trial for $409K Prediction Market Trade in 2026 | iGaming Pulse",
+    metaDescription: "Federal prosecutors accuse U.S. Army Special Forces master sergeant of using classified intelligence to profit $409K on a prediction market platform.",
+    likes: 18,
+    comments: [],
+  },
+
+  {
+    id: "1802",
+    slug: "mgm-grand-las-vegas-front-desk-workers-unionize-2026",
+    language: "en",
+    translationGroupId: "tg-1802",
+    title: "MGM Grand Las Vegas Front Desk Workers Vote to Unionize in 2026",
+    excerpt: "Over 100 MGM Grand Las Vegas front desk workers voted to join Teamsters Local 986, expanding union presence at the iconic Strip resort.",
+    content: `## Over 100 MGM Grand Workers Vote for Union Representation
+
+Front desk and lobby workers at MGM Grand Las Vegas secured union representation this week when 102 employees voted to join Teamsters Local 986. The union announced the successful organizing drive on December 7, marking another significant labor organizing victory at a major Las Vegas Strip property.
+
+The vote reflects persistent organizing efforts by the Teamsters to expand membership among gaming and hospitality workers across Nevada. MGM Grand, one of the Strip's largest employers, now has a unionized segment representing customer-facing staff in guest services roles.
+
+## Labor Organizing Accelerates Across Gaming Industry
+
+The MGM Grand unionization follows a broader wave of labor organizing activity within the gaming and hospitality sector. The Teamsters and other unions have targeted major casino operators, citing wage stagnation, insufficient benefits, and scheduling concerns. Gaming companies face compounding pressure as operating margins tighten and labor costs rise.
+
+For MGM Resorts International, the unionization of front desk staff adds complexity to labor relations strategy. Guest services workers occupy a critical position in customer experience and operational efficiency, making wage and scheduling negotiations particularly consequential.
+
+## Operational and Financial Implications
+
+Unionization typically triggers formal collective bargaining, which often results in wage increases, expanded benefit packages, and reduced managerial flexibility in scheduling and staffing decisions. Gaming operators must balance labor cost increases against revenue pressures, particularly in a competitive Las Vegas market where multiple properties compete for the same customer base.
+
+The organizing success at MGM Grand may signal to other properties that worker organizing momentum remains strong, potentially prompting additional unionization campaigns across other departments and casino operators.`,
+    featuredImage: "/images/articles/mgm-grand-las-vegas-front-desk-workers-unionize-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t13887", label: "labor-relations", slug: "labor-relations" },
+      { id: "t13888", label: "unionization", slug: "unionization" },
+      { id: "t13889", label: "teamsters", slug: "teamsters" },
+      { id: "t13890", label: "mgm-resorts", slug: "mgm-resorts" },
+      { id: "t13891", label: "las-vegas-strip", slug: "las-vegas-strip" },
+      { id: "t13892", label: "hospitality-workers", slug: "hospitality-workers" },
+      { id: "t13893", label: "labor-organizing", slug: "labor-organizing" },
+      { id: "t13894", label: "2026", slug: "2026" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "MGM Grand Las Vegas Front Desk Workers Vote to Unionize in 2026 | iGaming Pulse",
+    metaDescription: "Over 100 MGM Grand Las Vegas front desk workers voted to join Teamsters Local 986, expanding union presence at the iconic Strip resort.",
+    likes: 24,
+    comments: [],
+  },
+
+  {
+    id: "1803",
+    slug: "ballys-intralot-playerx-british-columbia-lottery-2026",
+    language: "en",
+    translationGroupId: "tg-1803",
+    title: "Bally's Intralot Deploys PlayerX Platform with BC Lottery in 2026",
+    excerpt: "Bally's Intralot has successfully deployed its PlayerX account management platform with the British Columbia Lottery Corporation, modernizing online lottery operations.",
+    content: `## PlayerX Platform Goes Live for British Columbia Lottery
+
+Bally's Intralot completed the deployment of its PlayerX player account management platform with the British Columbia Lottery Corporation (BCLC), marking a major milestone in the provincial lottery operator's digital transformation initiative. The platform launch follows a development timeline originally announced in November 2024, bringing enhanced account management and digital lottery capabilities to British Columbia's online lottery operations.
+
+PlayerX provides BCLC with a modern, scalable foundation for managing player accounts, promotional workflows, and engagement features across the corporation's digital lottery offerings. The platform integrates account security, player verification, and responsible gambling tools alongside revenue-generating features.
+
+## Technology Validation for Lottery Modernization
+
+The BCLC deployment validates Bally's Intralot's technical approach to lottery platform architecture, demonstrating that the company can deliver large-scale solutions for government-operated lottery operators. BCLC operates one of Canada's largest lottery systems, serving millions of players across multiple game types and channels.
+
+For Bally's Intralot, the British Columbia partnership provides a marquee reference customer and positions the company as a viable partner for other state and provincial lottery operators considering platform modernization. The deployment showcases the platform's ability to handle complex regulatory requirements, player data management, and responsible gambling compliance.
+
+## Broader Market Implications
+
+The lottery technology market has increasingly focused on digital-first capabilities as operator revenues migrate toward online channels. Government-operated lotteries like BCLC have historically lagged commercial gaming operators in digital innovation, but modernization efforts are accelerating. PlayersX and similar platforms address this gap by providing purpose-built account management, player engagement, and analytics tools.
+
+Other North American lottery operators may view the BCLC deployment as evidence that modern platform solutions can integrate successfully with established lottery systems while maintaining compliance with strict regulatory frameworks. This may accelerate adoption of digital platforms across the regional lottery industry.`,
+    featuredImage: "/images/articles/ballys-intralot-playerx-british-columbia-lottery-2026.png",
+    author: AUTHORS[3],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "slots-game-providers",
+    tags: [
+      { id: "t13895", label: "lottery-technology", slug: "lottery-technology" },
+      { id: "t13896", label: "bally-intralot", slug: "bally-intralot" },
+      { id: "t13897", label: "player-account-management", slug: "player-account-management" },
+      { id: "t13898", label: "british-columbia", slug: "british-columbia" },
+      { id: "t13899", label: "digital-lottery", slug: "digital-lottery" },
+      { id: "t13900", label: "platform-deployment", slug: "platform-deployment" },
+      { id: "t13901", label: "canada", slug: "canada" },
+      { id: "t13902", label: "2026", slug: "2026" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Bally's Intralot Deploys PlayerX Platform with BC Lottery in 2026 | iGaming Pulse",
+    metaDescription: "Bally's Intralot has successfully deployed its PlayerX account management platform with the British Columbia Lottery Corporation, modernizing online lottery ope",
+    likes: 16,
+    comments: [],
+  },
+
+  {
+    id: "1804",
+    slug: "uk-online-casino-revenue-flat-participation-2026",
+    language: "en",
+    translationGroupId: "tg-1804",
+    title: "UK Online Casino Revenue Climbs While Player Numbers Stay Flat in 2026",
+    excerpt: "The UK Gambling Commission investigates why online casino revenues are climbing while player participation numbers remain unchanged.",
+    content: `## UK Regulator Probes Online Casino Revenue Growth Without New Players
+
+The UK Gambling Commission is examining a puzzling market dynamic: online casino revenues continue to accelerate while the number of active players remains flat. The divergence suggests that revenue growth is driven primarily by increased spending among existing players rather than customer acquisition, raising important questions about player monetization and responsible gambling compliance.
+
+The trend reflects a maturing market where operators have shifted focus from customer acquisition to player lifetime value optimization. In saturated markets with limited room for new player growth, operators naturally concentrate on deepening engagement and spending intensity among their existing customer bases.
+
+## Spending Intensity and Player Harm Implications
+
+When revenue grows faster than player counts, the logical inference is that average player spending has increased. This can occur through several mechanisms: higher average wager sizes, longer play sessions, increased frequency of play, or introduction of higher-volatility games that attract larger bets.
+
+From a regulatory perspective, the UKGC's investigation addresses a critical concern: whether rising spending intensity indicates successful player monetization or escalating problem gambling risk concentration among vulnerable player segments. The regulator must distinguish between healthy market engagement and patterns that suggest excessive gambling harm.
+
+## Market Maturity and Strategic Implications
+
+The UK iCasino market has reached a phase where organic player acquisition is increasingly difficult and expensive. With most adult gamblers already exposed to online casino marketing, operators compete for market share within a relatively fixed addressable market. This encourages operators to adopt retention-focused strategies that maximize spending from existing players.
+
+Operators must navigate increasingly stringent responsible gambling requirements while simultaneously pursuing player monetization targets. The UKGC's examination will likely inform future guidance on player affordability checks, spending limits, and intervention triggers—factors that directly impact operator revenue models.
+
+The investigation outcome may also influence how other regulated markets approach similar revenue-participation divergences, making the UK regulator's analysis a bellwether for responsible gambling enforcement globally.`,
+    featuredImage: "/images/articles/uk-online-casino-revenue-flat-participation-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13903", label: "uk-regulation", slug: "uk-regulation" },
+      { id: "t13904", label: "online-casino", slug: "online-casino" },
+      { id: "t13905", label: "revenue-analysis", slug: "revenue-analysis" },
+      { id: "t13906", label: "player-participation", slug: "player-participation" },
+      { id: "t13907", label: "ukgc", slug: "ukgc" },
+      { id: "t13908", label: "market-maturity", slug: "market-maturity" },
+      { id: "t13909", label: "responsible-gambling", slug: "responsible-gambling" },
+      { id: "t13910", label: "2026", slug: "2026" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "UK Online Casino Revenue Climbs While Player Numbers Stay Flat in 2026 | iGaming Pulse",
+    metaDescription: "The UK Gambling Commission investigates why online casino revenues are climbing while player participation numbers remain unchanged.",
+    likes: 12,
+    comments: [],
+  },
+
+  {
+    id: "1805",
+    slug: "kalshi-nfl-week-13-trading-volume-upsets-2026",
+    language: "en",
+    translationGroupId: "tg-1805",
+    title: "NFL Week 13 Upsets Trigger 11% Drop in Kalshi Sunday Trading Volume 2026",
+    excerpt: "Five NFL upsets in Week 13 games corresponded with an 11% decline in prediction market trading volume on Kalshi's platform.",
+    content: `## Upset-Heavy NFL Week Correlates With Prediction Market Volume Decline
+
+Prediction market platform Kalshi experienced an 11% drop in trading volume during Sunday's NFL Week 13 games, a decline that coincided with an unusually high number of upset victories. The Patriots, Browns, Cardinals, Titans, and Steelers all won as underdogs during the week, disrupting betting market consensus and potentially dampening player engagement.
+
+Kalshi's 12 Sunday game-winner markets traded 231.8 million contracts during Week 13, compared to substantially higher volumes during the platform's three Thanksgiving-week games, which occurred 10 days prior. The drop-off suggests that high-uncertainty outcomes and upset results may suppress player activity on prediction markets that derive engagement from perceived edge-finding and forecast accuracy.
+
+## Sporting Outcomes Drive Prediction Market Dynamics
+
+The relationship between upset frequency and trading volume illustrates how prediction market engagement is sensitive to event characteristics. When favorites underperform consensus expectations, players who wagered based on conventional wisdom experience losses, potentially reducing their willingness to place subsequent trades during the same event cycle.
+
+Conversely, low-upset weeks with predictable outcomes may sustain higher trading volumes as winning players reinvest profits and seeking players chase losses. The Week 13 pattern suggests that high-variance outcomes reduce near-term trading appetite, possibly because players reassess their forecasting models or risk management parameters after absorbing unexpected losses.
+
+## Comparison to Thanksgiving Trading
+
+Kalshi's Thanksgiving games generated substantially higher trading volumes during each of the three contests compared to Week 13 aggregate performance. This likely reflects a combination of factors: holiday weekend leisure time, larger holiday family gatherings with group betting activity, and concentrated attention on marquee holiday games.
+
+The Thanksgiving versus Week 13 comparison suggests that event scheduling, day-of-week timing, and game quality all influence prediction market participation rates, independent of sporting outcomes. Operators can leverage this insight to structure promotional calendars and anticipate volume fluctuations around key sporting events.`,
+    featuredImage: "/images/articles/kalshi-nfl-week-13-trading-volume-upsets-2026.png",
+    author: AUTHORS[3],
+    publishedAt: "2026-12-07T08:30:00Z",
+    category: "marketing-traffic",
+    tags: [
+      { id: "t13911", label: "prediction-markets", slug: "prediction-markets" },
+      { id: "t13912", label: "kalshi", slug: "kalshi" },
+      { id: "t13913", label: "nfl-betting", slug: "nfl-betting" },
+      { id: "t13914", label: "sports-trading", slug: "sports-trading" },
+      { id: "t13915", label: "market-volume", slug: "market-volume" },
+      { id: "t13916", label: "betting-trends", slug: "betting-trends" },
+      { id: "t13917", label: "week-13", slug: "week-13" },
+      { id: "t13918", label: "2026", slug: "2026" },
+    ],
+    sourceName: "gamblinginsider.com",
+    sourceUrl: "https://www.gamblinginsider.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "NFL Week 13 Upsets Trigger 11% Drop in Kalshi Sunday Trading Volume 2026 | iGaming Pulse",
+    metaDescription: "Five NFL upsets in Week 13 games corresponded with an 11% decline in prediction market trading volume on Kalshi's platform.",
+    likes: 16,
+    comments: [],
   }
 ];
 
