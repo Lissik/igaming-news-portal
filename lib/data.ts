@@ -88048,6 +88048,821 @@ The Thanksgiving versus Week 13 comparison suggests that event scheduling, day-o
     metaDescription: "Five NFL upsets in Week 13 games corresponded with an 11% decline in prediction market trading volume on Kalshi's platform.",
     likes: 16,
     comments: [],
+  },
+
+  {
+    id: "1806",
+    slug: "germany-ggl-prediction-markets-pilot-review-2026",
+    language: "en",
+    translationGroupId: "tg-1806",
+    title: "Germany's GGL to Review Prediction Markets Pilot Framework in 2026",
+    excerpt: "Germany's gambling regulator begins formal review of a two-tier pilot framework to bring prediction markets into the country's regulated market structure.",
+    content: `## Germany to Review Prediction Markets Regulatory Framework
+
+Germany's Joint Gambling Authority of the States (GGL) has signalled its intention to review a proposal for a time-limited pilot programme that would bring prediction markets into the regulated gambling market. The move represents a potential opening for a sector that has operated in legal grey areas across much of Europe.
+
+The two-tier proposal under review would establish a structured pathway for prediction market operators to function within German regulatory parameters. Rather than operating outside the system entirely, the pilot would test how prediction markets can coexist with existing protective frameworks already mandated for sports betting and casino operations.
+
+## What This Means for Operators
+
+The GGL's review process signals that prediction markets are gaining mainstream attention among European regulators. Unlike blanket prohibitions, a pilot approach suggests incremental market development—meaning operators with established compliance infrastructure may find pathways to entry before full market liberalisation.
+
+The outcome will likely influence broader European regulatory thinking. If the GGL approves a sustainable model, other German-speaking markets and EU member states may follow suit. Conversely, if the pilot reveals consumer protection gaps, it may harden resistance to prediction market expansion elsewhere.
+
+## What to Watch
+
+Industry participants should monitor the GGL's formal decision timeline and any conditions attached to pilot participation. Key questions include: Which operators will be invited to participate? What consumer limits, affordability checks, and marketing restrictions will apply? And how long is the pilot window before the GGL decides on permanent licensing?
+
+The review process underscores a broader regulatory trend: European authorities are moving beyond outright bans toward managed market access for emerging gaming verticals, provided adequate consumer safeguards are embedded from launch.`,
+    featuredImage: "/images/articles/germany-ggl-prediction-markets-pilot-review-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13919", label: "Germany", slug: "germany" },
+      { id: "t13920", label: "prediction markets", slug: "prediction-markets" },
+      { id: "t13921", label: "GGL", slug: "ggl" },
+      { id: "t13922", label: "regulation", slug: "regulation" },
+      { id: "t13923", label: "pilot programme", slug: "pilot-programme" },
+      { id: "t13924", label: "market access", slug: "market-access" },
+      { id: "t13925", label: "consumer protection", slug: "consumer-protection" },
+      { id: "t13926", label: "gambling framework", slug: "gambling-framework" },
+      { id: "t13927", label: "2026 review", slug: "2026-review" },
+      { id: "t13928", label: "regulatory approval", slug: "regulatory-approval" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Germany's GGL to Review Prediction Markets Pilot Framework in 2026 | iGaming Pulse",
+    metaDescription: "Germany's gambling regulator begins formal review of a two-tier pilot framework to bring prediction markets into the country's regulated market structure.",
+    likes: 21,
+    comments: [],
+  },
+
+  {
+    id: "1807",
+    slug: "conservative-staffer-guilty-election-betting-2026",
+    language: "en",
+    translationGroupId: "tg-1807",
+    title: "Second UK Conservative Staffer Pleads Guilty to Election Betting Violation",
+    excerpt: "A second Conservative Party official has pleaded guilty to illegal betting on the 2024 election date, underscoring persistent regulatory action against insider wagers on political events.",
+    content: `## Second Election Betting Guilty Plea Signals Ongoing Enforcement Push
+
+A former consultant at Conservative Party headquarters entered a guilty plea to charges related to betting on the date of the 2024 UK General Election. The admission represents the latest enforcement action in an ongoing regulatory crackdown on insider betting surrounding the parliamentary contest.
+
+The consultant's guilty plea indicates that the Gambling Commission continues to pursue cases where insiders—individuals with access to non-public information about politically significant events—have used that advantage to place wagers with betting operators. Election timing was a particularly sensitive betting market in 2024, as the precise date remained known only to senior government figures until public announcement.
+
+## Operational Risk for Sportsbooks
+
+For betting operators, the case underscores a critical compliance vulnerability: political betting markets can attract insider activity, and accepting such wagers creates both legal liability and regulatory scrutiny. The Gambling Commission has demonstrated it will prosecute both bettors and operators who fail to implement adequate controls.
+
+Operators offering political betting products must now evaluate their enhanced due diligence protocols. Know-Your-Customer (KYC) procedures for high-value political wagers, transaction monitoring systems tuned to flag unusual betting patterns, and reporting mechanisms for suspected insider activity are becoming tablestakes compliance expectations rather than optional safeguards.
+
+## Systemic Implications
+
+The enforcement pattern suggests the Gambling Commission views political betting integrity as a priority alongside sports betting vigilance. Operators should expect heightened scrutiny on political and event-based betting products going forward. Those lacking robust transaction monitoring and insider-detection systems face elevated enforcement risk and reputational damage if implicated in future insider betting schemes.`,
+    featuredImage: "/images/articles/conservative-staffer-guilty-election-betting-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13929", label: "UK", slug: "uk" },
+      { id: "t13930", label: "election betting", slug: "election-betting" },
+      { id: "t13931", label: "insider trading", slug: "insider-trading" },
+      { id: "t13932", label: "Gambling Commission", slug: "gambling-commission" },
+      { id: "t13933", label: "enforcement", slug: "enforcement" },
+      { id: "t13934", label: "2024 election", slug: "2024-election" },
+      { id: "t13935", label: "Conservative Party", slug: "conservative-party" },
+      { id: "t13936", label: "regulatory violation", slug: "regulatory-violation" },
+      { id: "t13937", label: "betting integrity", slug: "betting-integrity" },
+      { id: "t13938", label: "political betting", slug: "political-betting" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Second UK Conservative Staffer Pleads Guilty to Election Betting Violation | iGaming Pulse",
+    metaDescription: "A second Conservative Party official has pleaded guilty to illegal betting on the 2024 election date, underscoring persistent regulatory action against insider ",
+    likes: 25,
+    comments: [],
+  },
+
+  {
+    id: "1808",
+    slug: "entain-protests-stake-anthony-joshua-sponsorship-2026",
+    language: "en",
+    translationGroupId: "tg-1808",
+    title: "Entain Challenges Unlicensed Stake Sponsorship of Anthony Joshua",
+    excerpt: "Entain formally objects to Stake.com's sponsorship of boxer Anthony Joshua, arguing the unlicensed operator violates UK gambling law and Gambling Commission regulations.",
+    content: `## Licensed Operator Challenges Unlicensed Rival's High-Profile Sports Deal
+
+Entain has lodged a formal protest against cryptocurrency-linked sports betting platform Stake.com over its sponsorship deal with heavyweight boxer Anthony Joshua. The core allegation: Stake does not hold a Gambling Commission licence and is therefore prohibited from accepting wagers from customers in Great Britain.
+
+The sponsorship arrangement places Stake.com in direct promotional competition with licensed UK operators like Entain, raising questions about enforcement priorities and the effectiveness of regulatory barriers against unlicensed operators. While Stake operates legally in multiple jurisdictions where it holds proper licensing, its absence from the UK regulatory regime creates a legal vulnerability that Entain has now escalated through formal complaint.
+
+## Regulatory Status and Market Access
+
+Stake.com's business model has historically centred on accepting bets from customers in jurisdictions where the operator lacks direct licensing—relying instead on offshore licensing from authorities in other countries. This approach has repeatedly drawn regulatory attention in markets like the UK, where the Gambling Commission maintains strict licensing requirements.
+
+The Joshua sponsorship represents a high-visibility marketing play designed to build brand awareness among UK sports fans. By attaching Stake's brand to one of professional boxing's most recognisable athletes, the platform gains mainstream media exposure and sports entertainment credibility. However, that same visibility amplifies regulatory risk and invites complaints from licensed competitors.
+
+## Strategic Implications for Operators
+
+Entain's protest signals that licensed operators are increasingly comfortable leveraging regulatory compliance as a competitive weapon. Rather than competing solely on marketing spend and product features, established players are filing formal objections to draw regulatory scrutiny toward rival platforms.
+
+This trend may accelerate Gambling Commission enforcement action against high-profile unlicensed operators. It also sets a precedent: UK-licensed operators can expect regulatory bodies to respond to formal complaints about offshore competitors' sponsorship activities, particularly where those activities target UK audiences.
+
+For Stake, the protest creates reputational and operational pressure. The Gambling Commission could move to block the platform's access to payment processors serving UK customers or pursue other enforcement measures. For other unlicensed operators targeting the UK market, the dispute serves as a cautionary signal that high-visibility marketing campaigns increase enforcement risk.`,
+    featuredImage: "/images/articles/entain-protests-stake-anthony-joshua-sponsorship-2026.png",
+    author: AUTHORS[3],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "marketing-traffic",
+    tags: [
+      { id: "t13939", label: "Entain", slug: "entain" },
+      { id: "t13940", label: "Stake", slug: "stake" },
+      { id: "t13941", label: "Anthony Joshua", slug: "anthony-joshua" },
+      { id: "t13942", label: "Gambling Commission", slug: "gambling-commission" },
+      { id: "t13943", label: "UK licensing", slug: "uk-licensing" },
+      { id: "t13944", label: "sponsorship dispute", slug: "sponsorship-dispute" },
+      { id: "t13945", label: "unlicensed operator", slug: "unlicensed-operator" },
+      { id: "t13946", label: "Great Britain", slug: "great-britain" },
+      { id: "t13947", label: "sports marketing", slug: "sports-marketing" },
+      { id: "t13948", label: "regulatory compliance", slug: "regulatory-compliance" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Entain Challenges Unlicensed Stake Sponsorship of Anthony Joshua | iGaming Pulse",
+    metaDescription: "Entain formally objects to Stake.com's sponsorship of boxer Anthony Joshua, arguing the unlicensed operator violates UK gambling law and Gambling Commission reg",
+    likes: 16,
+    comments: [],
+  },
+
+  {
+    id: "1809",
+    slug: "lotteries-council-harm-based-levy-stakes-proposal-2026",
+    language: "en",
+    translationGroupId: "tg-1809",
+    title: "Lotteries Council Proposes Harm-Based Levy on Stakes Instead of GGY",
+    excerpt: "UK charity lottery body recommends restructuring the gambling levy to charge operators on stakes rather than GGY, fundamentally reshaping operator contribution calculations.",
+    content: `## Charity Lottery Body Proposes Radical Overhaul of UK Gambling Tax Model
+
+The Lotteries Council, which represents UK-licensed charity lottery operators, has released a report advocating for a fundamental restructuring of how the UK gambling levy is calculated. Under the current model, operators contribute based on Gross Gaming Yield—the amount of money retained after payouts. The Lotteries Council proposes shifting to a stakes-based model, where operators would pay levy on the total amount of customer wagers regardless of profitability.
+
+The shift would constitute one of the most significant changes to operator economics in recent years, affecting how every licensed sportsbook, casino, and gaming operator calculates its regulatory contribution. The report frames the change as harm-reduction oriented, linking levy obligations directly to the volume of wagering activity rather than operator profit margins.
+
+## How Operator Economics Would Shift
+
+Under a stakes-based model, an operator processing £100 million in total wagers would owe levy on that full amount, irrespective of whether its GGY was £5 million or £20 million. The financial impact varies sharply by business model:
+
+- **High-margin operators** (e.g., skill-based or low-payout game verticals): Would likely see reduced levy obligations, as the stakes-based model decouples contribution from profitability.
+- **High-volume, low-margin operators** (e.g., sports betting focused): Would face significantly increased contributions, as leverage shifts to activity volume rather than retained revenue.
+- **Balanced operators**: Would experience mixed impacts depending on their payout ratios and customer base composition.
+
+The Lotteries Council's framing emphasises harm reduction: operators facilitating more gambling activity would automatically contribute more to harm mitigation programmes, creating economic incentives to moderate player engagement rather than maximise volume.
+
+## Industry Response and Timeline
+
+The proposal is not yet law; it enters a consultation phase where the Gambling Commission and Parliament will evaluate feasibility and industry impact. Operators should anticipate formal consultation requests in coming months and prepare detailed financial modelling of their exposure under both levy structures.
+
+Licensed operators with strong profitability margins may support the shift, seeing it as a competitive advantage against lower-margin rivals. High-volume, low-margin platforms will likely mount vigorous opposition, arguing that stakes-based levies penalise customer acquisition and market competition.
+
+The debate also touches on fundamental regulatory philosophy: whether the levy should fund harm mitigation proportionally to operator profit (current model) or proportionally to the volume of gambling activity enabled (proposed model). That philosophical clash will shape consultation submissions and political discourse.`,
+    featuredImage: "/images/articles/lotteries-council-harm-based-levy-stakes-proposal-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13949", label: "Lotteries Council", slug: "lotteries-council" },
+      { id: "t13950", label: "gambling levy", slug: "gambling-levy" },
+      { id: "t13951", label: "UK regulation", slug: "uk-regulation" },
+      { id: "t13952", label: "GGY", slug: "ggy" },
+      { id: "t13953", label: "stakes-based taxation", slug: "stakes-based-taxation" },
+      { id: "t13954", label: "operator economics", slug: "operator-economics" },
+      { id: "t13955", label: "harm-based approach", slug: "harm-based-approach" },
+      { id: "t13956", label: "tax reform", slug: "tax-reform" },
+      { id: "t13957", label: "2026 proposal", slug: "2026-proposal" },
+      { id: "t13958", label: "regulatory consultation", slug: "regulatory-consultation" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Lotteries Council Proposes Harm-Based Levy on Stakes Instead of GGY | iGaming Pulse",
+    metaDescription: "UK charity lottery body recommends restructuring the gambling levy to charge operators on stakes rather than GGY, fundamentally reshaping operator contribution ",
+    likes: 19,
+    comments: [],
+  },
+
+  {
+    id: "1810",
+    slug: "aga-prediction-markets-investment-perception-2026",
+    language: "en",
+    translationGroupId: "tg-1810",
+    title: "AGA Report: 28% of Prediction Market Users Treat Contracts as Investments",
+    excerpt: "AGA survey finds 28% of prediction market users view sports contracts as investments, raising regulatory questions about market classification and consumer protection frameworks.",
+    content: `## Prediction Market Users Increasingly See Contracts as Investments
+
+A survey conducted by the American Gaming Association has found that 28% of prediction market users regard sports contracts as investment vehicles rather than entertainment or wagering products. The finding adds nuance to regulatory debates about how prediction markets should be classified and supervised, while highlighting a growing market segment motivated by financial returns rather than recreational gambling.
+
+The AGA report also identifies secondary concerns within the prediction market ecosystem: cryptocurrency-based funding mechanisms and the displacement of gaming customers toward alternative entertainment venues like restaurants and bars.
+
+## Investment Mindset vs. Gaming Classification
+
+That nearly three in ten prediction market users adopt an investment perspective is significant for regulatory policy. Traditional sports betting is supervised under gambling frameworks, which typically enforce limits on stakes, mandatory affordability checks, and player protection safeguards designed for entertainment-oriented activities. Investment-oriented activities, by contrast, often face different regulatory treatment—particularly if contracts are deemed securities or financial derivatives.
+
+The investment perspective also suggests prediction market users may differ demographically and psychographically from traditional sports bettors. They may seek different product features (longer holding periods, complex analytics, leverage mechanisms) and tolerate higher volatility in pursuit of financial gain. These users present distinct compliance and risk management challenges for operators.
+
+## Cryptocurrency Funding Concerns
+
+The AGA report flags cryptocurrency as a funding mechanism creating regulatory friction in prediction markets. Many platforms use blockchain-based tokens for deposits, wagering, and payouts, which complicates traditional anti-money laundering (AML) and know-your-customer (KYC) procedures. Regulators worry that crypto's pseudonymous transaction history can obscure the identity and financial history of market participants, particularly high-value investors.
+
+For operators integrating crypto funding, the AGA survey provides evidence of consumer-facing concerns that may shape regulatory policy toward stricter oversight of digital asset integration in gambling and prediction markets.
+
+## Competitive Displacement
+
+The report also reveals that restaurants and bars are the leading alternative entertainment choice among casino, sports betting, and iGaming customers. This finding suggests that gaming operators are not only competing with each other but losing engagement to wider leisure and hospitality venues.
+
+Operators should interpret this as a signal to enhance experiential and social dimensions of their offerings, potentially through live-betting features, community features, or integrations with hospitality partners that position gaming as part of broader entertainment consumption rather than a standalone activity.`,
+    featuredImage: "/images/articles/aga-prediction-markets-investment-perception-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t13959", label: "AGA", slug: "aga" },
+      { id: "t13960", label: "prediction markets", slug: "prediction-markets" },
+      { id: "t13961", label: "sports contracts", slug: "sports-contracts" },
+      { id: "t13962", label: "user behaviour", slug: "user-behaviour" },
+      { id: "t13963", label: "investment perspective", slug: "investment-perspective" },
+      { id: "t13964", label: "cryptocurrency concerns", slug: "cryptocurrency-concerns" },
+      { id: "t13965", label: "alternative entertainment", slug: "alternative-entertainment" },
+      { id: "t13966", label: "consumer trends", slug: "consumer-trends" },
+      { id: "t13967", label: "2026 survey", slug: "2026-survey" },
+      { id: "t13968", label: "sports betting", slug: "sports-betting" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "AGA Report: 28% of Prediction Market Users Treat Contracts as Investments | iGaming Pulse",
+    metaDescription: "AGA survey finds 28% of prediction market users view sports contracts as investments, raising regulatory questions about market classification and consumer prot",
+    likes: 12,
+    comments: [],
+  },
+
+  {
+    id: "1811",
+    slug: "bulgaria-gambling-advertising-ban-parliament-2026",
+    language: "en",
+    translationGroupId: "tg-1811",
+    title: "Bulgaria Tightens Gambling Ad Ban Rules in Parliament 2026",
+    excerpt: "Bulgaria's parliament edges closer to outlawing gambling advertising following Budget Committee approval of amended reform proposals.",
+    content: `## Bulgaria Advances Toward Gambling Ad Ban
+
+Bulgaria's parliamentary Budget and Finance Committee has cleared the second reading of proposed gambling reforms, bringing the country significantly closer to implementing comprehensive restrictions on gambling advertising.
+
+The committee's approval included notable amendments specifically targeting licensed affiliate marketing practices. The changes represent a substantial tightening of how operators and third-party marketers can promote gambling services within the jurisdiction.
+
+## Impact on Affiliate Operations
+
+The amendments focus on restricting how licensed affiliates—the middlemen who promote gambling operators through content and advertising channels—can conduct their business. These revisions suggest Bulgaria is moving beyond traditional regulatory oversight into active suppression of promotional channels, mirroring trends already underway in other European markets.
+
+Operators currently active in Bulgaria will need to reassess their marketing spend and affiliate partnerships as the legislation progresses toward final passage. The restrictions appear designed to limit visibility and accessibility of gambling marketing to the general population, particularly minors.
+
+## What to Watch
+
+The next critical stage will be the third and final reading in parliament. Industry stakeholders are monitoring whether the amendments survive this final hurdle unchanged or face further modification. The timing of implementation—and any grace period for existing marketing arrangements—remains unclear but will be essential for operators to plan compliance timelines.
+
+Bulgaria joins an expanding list of European jurisdictions tightening gambling advertising controls, following similar moves in Germany, the UK, and other EU member states.`,
+    featuredImage: "/images/articles/bulgaria-gambling-advertising-ban-parliament-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13969", label: "Bulgaria", slug: "bulgaria" },
+      { id: "t13970", label: "advertising ban", slug: "advertising-ban" },
+      { id: "t13971", label: "regulation", slug: "regulation" },
+      { id: "t13972", label: "affiliate marketing", slug: "affiliate-marketing" },
+      { id: "t13973", label: "parliament", slug: "parliament" },
+      { id: "t13974", label: "compliance", slug: "compliance" },
+      { id: "t13975", label: "marketing restrictions", slug: "marketing-restrictions" },
+      { id: "t13976", label: "2026", slug: "2026" },
+      { id: "t13977", label: "Eastern Europe", slug: "eastern-europe" },
+      { id: "t13978", label: "legislative reform", slug: "legislative-reform" },
+    ],
+    sourceName: "iGaming Business",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Bulgaria Tightens Gambling Ad Ban Rules in Parliament 2026 | iGaming Pulse",
+    metaDescription: "Bulgaria's parliament edges closer to outlawing gambling advertising following Budget Committee approval of amended reform proposals.",
+    likes: 25,
+    comments: [],
+  },
+
+  {
+    id: "1812",
+    slug: "veikkaus-finland-three-licences-2026",
+    language: "en",
+    translationGroupId: "tg-1812",
+    title: "Veikkaus Wins Three Licences in Finland's Market Opening 2026",
+    excerpt: "Veikkaus secured three licences in Finland's market liberalisation, though its new venture Viabet failed to gain approval in this round.",
+    content: `## Finland Awards Three Licences to Veikkaus
+
+Finland's gaming authority has greenlighted three separate gaming licences for Veikkaus, marking a significant moment in the Nordic country's transition from monopoly to a more liberalised market structure.
+
+The licence approvals represent a substantial affirmation of Veikkaus's position as the country begins to open its historically closed gaming market. However, the decision to exclude Veikkaus's new venture Viabet from this round of approvals reveals that Finnish regulators are exercising selective gatekeeping over market expansion.
+
+## Viabet Application Rejected
+
+Veikkaus had submitted four applications in total, including one for Viabet, its newly established venture. The regulator's decision to approve only three—while declining the Viabet application—suggests the authority is implementing a measured approach to market liberalisation rather than opening the floodgates to unrestricted competition.
+
+This selective approval strategy may reflect regulatory concerns about potential market saturation, consumer protection considerations, or simply a preference for phased market entry. The specific reasons for Viabet's rejection have not been detailed, leaving industry participants to speculate about whether the decision signals broader hesitation around certain operator models or entry strategies.
+
+## Market Liberalisation Strategy
+
+Finland's approach to market opening contrasts with other European liberalisations that have moved toward broader licensing frameworks. By granting Veikkaus multiple licences while rejecting Viabet, regulators appear to be balancing competitive pressure against control over market structure.
+
+Operators seeking Finnish entry will need to closely observe whether future licensing rounds show similar selectivity or whether the authority gradually loosens approval criteria. The Viabet decision may also signal that standalone startups face higher barriers than established operators with proven track records—a pattern that could shape competitive dynamics as liberalisation continues.`,
+    featuredImage: "/images/articles/veikkaus-finland-three-licences-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t13979", label: "Finland", slug: "finland" },
+      { id: "t13980", label: "Veikkaus", slug: "veikkaus" },
+      { id: "t13981", label: "market liberalisation", slug: "market-liberalisation" },
+      { id: "t13982", label: "gaming licences", slug: "gaming-licences" },
+      { id: "t13983", label: "regulation", slug: "regulation" },
+      { id: "t13984", label: "monopoly", slug: "monopoly" },
+      { id: "t13985", label: "2026", slug: "2026" },
+      { id: "t13986", label: "Nordic markets", slug: "nordic-markets" },
+      { id: "t13987", label: "operator licensing", slug: "operator-licensing" },
+      { id: "t13988", label: "Viabet", slug: "viabet" },
+    ],
+    sourceName: "iGaming Business",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Veikkaus Wins Three Licences in Finland's Market Opening 2026 | iGaming Pulse",
+    metaDescription: "Veikkaus secured three licences in Finland's market liberalisation, though its new venture Viabet failed to gain approval in this round.",
+    likes: 8,
+    comments: [],
+  },
+
+  {
+    id: "1813",
+    slug: "iagr-worldgaming-council-illegal-markets-2026",
+    language: "en",
+    translationGroupId: "tg-1813",
+    title: "IAGR Joins WorldGaming Council to Combat Illegal Markets 2026",
+    excerpt: "The International Association of Gaming Regulators gains seat on WorldGaming Council to strengthen global coordination against illegal gaming.",
+    content: `## IAGR Enters WorldGaming Council
+
+The International Association of Gaming Regulators (IAGR) has been appointed to the WorldGaming Council, joining a selective group of stakeholders in a closed-door forum dedicated to addressing global illegal gaming markets.
+
+The seat represents a formal elevation of IAGR's voice in high-level international gaming policy coordination. By bringing IAGR's committee work directly into the WorldGaming Council structure, regulators gain a more institutionalised platform for collaborative enforcement and market intelligence sharing.
+
+## ICE Barcelona 2027 as Nexus
+
+The WorldGaming Council holds its primary annual meeting at ICE Barcelona in February 2027, transforming the industry's flagship conference into more than a trade show—it becomes a nexus for official regulatory coordination and policy alignment.
+
+This timing is significant for operators and affiliates planning 2027 compliance strategies. Decisions made at the January 2027 WorldGaming Council meeting at ICE Barcelona will likely influence regulatory priorities across jurisdictions in the year ahead, potentially shaping enforcement focus, international best practice standards, and cross-border cooperation protocols.
+
+## Strengthening Regulatory Coordination
+
+IAGR's council membership signals that regulators are increasingly formalising their collaborative response to illegal gaming. The association represents gaming regulators across multiple jurisdictions, giving it a powerful collective voice in advocating for unified enforcement approaches and information sharing protocols.
+
+Operators expanding internationally should view this development as a signal that regulatory coordination is deepening. What was once siloed jurisdiction-by-jurisdiction enforcement may increasingly reflect coordinated global strategies developed through forums like the WorldGaming Council. The implications for compliance complexity—but also for industry legitimacy and market integrity—are substantial.`,
+    featuredImage: "/images/articles/iagr-worldgaming-council-illegal-markets-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t13989", label: "IAGR", slug: "iagr" },
+      { id: "t13990", label: "WorldGaming Council", slug: "worldgaming-council" },
+      { id: "t13991", label: "illegal markets", slug: "illegal-markets" },
+      { id: "t13992", label: "regulation", slug: "regulation" },
+      { id: "t13993", label: "international cooperation", slug: "international-cooperation" },
+      { id: "t13994", label: "enforcement", slug: "enforcement" },
+      { id: "t13995", label: "ICE Barcelona 2027", slug: "ice-barcelona-2027" },
+      { id: "t13996", label: "2026", slug: "2026" },
+      { id: "t13997", label: "Global", slug: "global" },
+      { id: "t13998", label: "regulatory bodies", slug: "regulatory-bodies" },
+    ],
+    sourceName: "iGaming Business",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "IAGR Joins WorldGaming Council to Combat Illegal Markets 2026 | iGaming Pulse",
+    metaDescription: "The International Association of Gaming Regulators gains seat on WorldGaming Council to strengthen global coordination against illegal gaming.",
+    likes: 6,
+    comments: [],
+  },
+
+  {
+    id: "1814",
+    slug: "brazil-betting-ban-football-sponsorship-2026",
+    language: "en",
+    translationGroupId: "tg-1814",
+    title: "Brazil Betting Ban Reshapes Football Sponsorship Deals 2026",
+    excerpt: "Palmeiras secures alternative sponsorship revenue following Brazil's betting ban while preserving future partnership potential with Sportingbet.",
+    content: `## Palmeiras Navigates Brazil's Betting Ban With Creative Sponsorship Pivot
+
+Brazil's betting ban has set off a chain reaction in sports sponsorship arrangements, with top clubs like Palmeiras finding creative solutions to maintain revenue while adapting to regulatory constraints.
+
+Palmeiras' approach reveals how clubs are thinking pragmatically about the transition. Rather than severing ties with betting operators entirely, the club has restructured its sponsorship portfolio to secure immediate alternative revenue sources while deliberately keeping the door open for future Sportingbet partnerships once the regulatory landscape potentially shifts.
+
+## The Betting Ban Impact
+
+Brazil's prohibition on betting operator sponsorships struck hard at football clubs that had built significant revenue streams around gaming partnerships. These deals typically represent substantial portions of club budgets, making the transition economically painful for many organisations.
+
+Palmeiras' decision to pursue pragmatic interim sponsorship arrangements rather than pursuing a confrontational legal challenge signals that elite clubs are accepting the ban as a medium-term reality while positioning for potential future opportunities. This suggests clubs believe regulatory restrictions may eventually relax or that specific carve-outs might emerge for established relationships.
+
+## Strategic Optionality
+
+By securing replacement sponsorship revenue while explicitly maintaining relationship pathways with Sportingbet, Palmeiras is effectively hedging its bets on Brazil's long-term betting regulatory trajectory. The club avoids the immediate revenue cliff that an outright partnership termination would create, while preserving negotiation capital if regulations evolve.
+
+This approach may become a template for other Brazilian clubs navigating the ban. Rather than viewing the restriction as permanent market closure, operators and clubs are increasingly treating it as a temporary constraint requiring structural adaptation but not existential business model abandonment. The question for the industry is whether this interim flexibility persists or whether Brazilian regulatory stance eventually hardens into permanent exclusions.`,
+    featuredImage: "/images/articles/brazil-betting-ban-football-sponsorship-2026.png",
+    author: AUTHORS[3],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "marketing-traffic",
+    tags: [
+      { id: "t13999", label: "Brazil", slug: "brazil" },
+      { id: "t14000", label: "betting ban", slug: "betting-ban" },
+      { id: "t14001", label: "sports sponsorship", slug: "sports-sponsorship" },
+      { id: "t14002", label: "Palmeiras", slug: "palmeiras" },
+      { id: "t14003", label: "Sportingbet", slug: "sportingbet" },
+      { id: "t14004", label: "football", slug: "football" },
+      { id: "t14005", label: "marketing", slug: "marketing" },
+      { id: "t14006", label: "2026", slug: "2026" },
+      { id: "t14007", label: "Latin America", slug: "latin-america" },
+      { id: "t14008", label: "regulatory impact", slug: "regulatory-impact" },
+    ],
+    sourceName: "iGaming Business",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Brazil Betting Ban Reshapes Football Sponsorship Deals 2026 | iGaming Pulse",
+    metaDescription: "Palmeiras secures alternative sponsorship revenue following Brazil's betting ban while preserving future partnership potential with Sportingbet.",
+    likes: 16,
+    comments: [],
+  },
+
+  {
+    id: "1815",
+    slug: "1800gambler-online-website-launch-2026",
+    language: "en",
+    translationGroupId: "tg-1815",
+    title: "1-800-GAMBLER Launches Online Support Website December 2026",
+    excerpt: "1-800-GAMBLER expands its reach with new 800Gambler.com website, bringing digital-first support to problem gambling help-seeking.",
+    content: `## 1-800-GAMBLER Goes Digital With New Help Website
+
+The iconic 1-800-GAMBLER helpline has expanded into the digital space with the launch of 800Gambler.com, a new website developed collaboratively by three non-profit organisations focused on gambling addiction prevention and support.
+
+The new platform represents a significant modernisation of North America's longest-running gambling helpline. For more than two decades, 1-800-GAMBLER has provided telephonic counselling to problem gamblers, but the new website signals recognition that helpline-only models are insufficient for reaching individuals in crisis, particularly younger demographics that prefer digital-first communication channels.
+
+## Multi-Organisation Collaboration
+
+The Council on Compulsive Gambling and two other non-profits joined forces to develop the website, pooling expertise across the harm minimisation sector. This collaborative approach reflects the complexity of problem gambling intervention and the need for sophisticated, evidence-based support resources.
+
+The site launch occurred Tuesday, December 8, coinciding with industry-wide momentum around responsible gambling infrastructure. The timing suggests these non-profits are responding to increased pressure—both regulatory and from operators themselves—to expand and modernise harm reduction services.
+
+## Industry Implications
+
+Operators face increasing compliance expectations around responsible gambling services. Many jurisdictions now mandate that licensed operators fund or partner with accredited support organisations. The emergence of more sophisticated, accessible digital support platforms like 800Gambler.com raises the bar for what regulators and advocacy groups consider adequate operator-funded harm minimisation.
+
+The new website's emphasis on digital accessibility—offering alternatives to phone-based help—may eventually influence how gaming operators structure their own responsible gambling offerings. As players increasingly expect omnichannel support options (chat, email, SMS, web-based tools), the gap between basic link-to-helpline compliance and comprehensive, modern harm reduction services will become more apparent.
+
+Operators should view 800Gambler.com's launch as a signal that problem gambling support is becoming a more sophisticated, digitally integrated ecosystem—and that regulatory expectations around support quality and accessibility will likely continue to evolve.`,
+    featuredImage: "/images/articles/1800gambler-online-website-launch-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t14009", label: "1-800-GAMBLER", slug: "1-800-gambler" },
+      { id: "t14010", label: "responsible gambling", slug: "responsible-gambling" },
+      { id: "t14011", label: "harm minimisation", slug: "harm-minimisation" },
+      { id: "t14012", label: "support services", slug: "support-services" },
+      { id: "t14013", label: "online counselling", slug: "online-counselling" },
+      { id: "t14014", label: "problem gambling", slug: "problem-gambling" },
+      { id: "t14015", label: "2026", slug: "2026" },
+      { id: "t14016", label: "North America", slug: "north-america" },
+      { id: "t14017", label: "non-profit", slug: "non-profit" },
+      { id: "t14018", label: "player protection", slug: "player-protection" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "1-800-GAMBLER Launches Online Support Website December 2026 | iGaming Pulse",
+    metaDescription: "1-800-GAMBLER expands its reach with new 800Gambler.com website, bringing digital-first support to problem gambling help-seeking.",
+    likes: 6,
+    comments: [],
+  },
+
+  {
+    id: "1816",
+    slug: "ballys-chicago-casino-rent-coverage-2026",
+    language: "en",
+    translationGroupId: "tg-1816",
+    title: "Bally's Chicago Casino May Ease Financing Concerns Post-2027",
+    excerpt: "Bally's Chicago casino is expected to generate immediate positive cash flow upon its May 2027 opening, potentially reducing financial pressure on the operator.",
+    content: `## Bally's Chicago Positioned to Deliver Immediate Returns
+
+Bally's Entertainment is banking on its Chicago casino hotel to quickly demonstrate financial viability when doors open in May 2027. Analyst commentary from Citizens Research suggests the property could achieve "healthy rent coverage" from launch, a meaningful signal for a company navigating significant debt and capital structure questions.
+
+The timing is strategically important. With major urban casino developments in limited supply—particularly in a mature market like Chicago—successful execution of the ramp would validate Bally's expansion thesis and potentially ease refinancing conversations with lenders and capital partners.
+
+## Why Cash Flow Timing Matters Now
+
+For a gaming operator carrying legacy debt obligations, early cash generation from a new property isn't merely an operational metric—it's a capital structure narrative. The ability to cover rent payments and debt service immediately upon opening would contrast favorably with typical casino ramp curves, which often see 12–24 months of gradual revenue buildup.
+
+If realized, this performance could reduce balance sheet strain and open pathways to future financing for other development initiatives, whether organic expansion or acquisitions.
+
+## What Operators Should Monitor
+
+The Chicago casino's performance trajectory will become a critical benchmark in the iGaming and casino development sector. Watch for:
+
+- **Soft opening and VIP preview metrics** as the May 2027 launch approaches
+- **Actual rent coverage and EBITDA figures** in Bally's post-opening quarterly reports
+- **Market share capture** relative to competing Illinois properties
+- **Management commentary** on financing strategy refinements based on Chicago revenue
+
+If the property underperforms early guidance, questions about Bally's development model and capital efficiency would resurface quickly. Success, conversely, could unlock accelerated growth plans and attract new institutional capital to the company's portfolio.`,
+    featuredImage: "/images/articles/ballys-chicago-casino-rent-coverage-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t14019", label: "Bally's", slug: "bally-s" },
+      { id: "t14020", label: "Chicago", slug: "chicago" },
+      { id: "t14021", label: "casino development", slug: "casino-development" },
+      { id: "t14022", label: "cash flow", slug: "cash-flow" },
+      { id: "t14023", label: "financing", slug: "financing" },
+      { id: "t14024", label: "2027 openings", slug: "2027-openings" },
+      { id: "t14025", label: "real estate", slug: "real-estate" },
+      { id: "t14026", label: "venue operations", slug: "venue-operations" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Bally's Chicago Casino May Ease Financing Concerns Post-2027 | iGaming Pulse",
+    metaDescription: "Bally's Chicago casino is expected to generate immediate positive cash flow upon its May 2027 opening, potentially reducing financial pressure on the operator.",
+    likes: 6,
+    comments: [],
+  },
+
+  {
+    id: "1817",
+    slug: "eeoc-horseshoe-indianapolis-discrimination-suit-2026",
+    language: "en",
+    translationGroupId: "tg-1817",
+    title: "EEOC Sues Horseshoe Indianapolis for Employment Discrimination",
+    excerpt: "Federal regulators have sued Horseshoe Indianapolis for allegedly steering high-value players to Asian casino hosts, raising employment discrimination concerns across the gaming sector.",
+    content: `## EEOC Challenges VIP Host Assignment Practices
+
+The Equal Employment Opportunity Commission has escalated employment discrimination concerns at Horseshoe Indianapolis, alleging systemic bias in how the casino assigned premium gaming customers to staff. The federal agency's lawsuit, filed December 7, contends that beginning around February 2020, non-Asian casino hosts experienced adverse treatment because management steered affluent players—and their associated revenue and commissions—toward Asian colleagues.
+
+The allegation strikes at a core operational practice in casino management: VIP customer allocation. High-value players drive disproportionate revenue, and host assignments determine earning potential and career advancement. Alleged steering based on guest ethnicity raises both employment fairness and discrimination concerns.
+
+## Operational and Legal Exposure
+
+For casino operators, the Horseshoe case signals regulatory focus on hidden bias in customer routing and staff management. The EEOC's willingness to pursue a federal case suggests the agency views this as a pattern-and-practice violation rather than isolated incident.
+
+Operators nationwide now face implicit pressure to audit their own host assignment protocols. Questions likely being asked across properties include:
+
+- Do VIP host assignments correlate with employee ethnicity or customer preference?
+- Are decision-making criteria for host-to-player matching documented and objective?
+- Do non-Asian staff have equal access to high-value customer relationships and earning opportunities?
+- Are managers trained on discrimination laws as they apply to customer routing?
+
+## Industry Implications and Next Steps
+
+If the EEOC prevails, Horseshoe could face compensatory damages, back pay awards, and mandatory remedial policies. Such an outcome would likely accelerate compliance reviews across regional and national casino chains.
+
+The case also underscores broader gaming industry scrutiny on workplace fairness and diversity. As casinos compete for talent in tight labor markets, employment discrimination exposure becomes a reputational and operational liability that extends beyond legal costs alone.`,
+    featuredImage: "/images/articles/eeoc-horseshoe-indianapolis-discrimination-suit-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t14027", label: "employment law", slug: "employment-law" },
+      { id: "t14028", label: "discrimination", slug: "discrimination" },
+      { id: "t14029", label: "EEOC", slug: "eeoc" },
+      { id: "t14030", label: "casino hosts", slug: "casino-hosts" },
+      { id: "t14031", label: "VIP services", slug: "vip-services" },
+      { id: "t14032", label: "compliance", slug: "compliance" },
+      { id: "t14033", label: "Horseshoe", slug: "horseshoe" },
+      { id: "t14034", label: "Indianapolis", slug: "indianapolis" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "EEOC Sues Horseshoe Indianapolis for Employment Discrimination | iGaming Pulse",
+    metaDescription: "Federal regulators have sued Horseshoe Indianapolis for allegedly steering high-value players to Asian casino hosts, raising employment discrimination concerns ",
+    likes: 19,
+    comments: [],
+  },
+
+  {
+    id: "1818",
+    slug: "stake-anthony-joshua-sponsorship-uk-concerns-2026",
+    language: "en",
+    translationGroupId: "tg-1818",
+    title: "Stake's Anthony Joshua Sponsorship Renews UK Betting Ad Concerns",
+    excerpt: "Crypto betting site Stake named Anthony Joshua as global ambassador, sparking fresh regulatory questions about gambling sponsorship rules in the UK market.",
+    content: `## High-Profile Boxing Deal Attracts Regulatory Attention
+
+Stake, a cryptocurrency-native betting platform, has secured Anthony Joshua as a global ambassador to promote its brand ahead of the heavyweight's clash with Tyson Fury. The sponsorship deal exemplifies the evolving playbook of offshore and emerging betting operators seeking mainstream credibility through elite sports partnerships—and equally, the tension those deals create with UK regulators and responsible gambling advocates.
+
+Boxing partnerships carry particular appeal for betting operators: live events, global reach, and core audiences with high betting engagement. Yet they also invite scrutiny. High-profile athletes serve as de facto brand ambassadors to younger and broader demographics, raising questions about marketing practices in regulated jurisdictions.
+
+## Regulatory and Competitive Context
+
+Stake's move arrives amid ongoing UK gambling regulatory debate. The Gambling Commission and Department for Culture, Media and Sport have both flagged concerns about operator marketing practices, with particular focus on:
+
+- Sponsorships that appeal to younger audiences or vulnerable populations
+- Brand visibility in mainstream sports without adequate harm-prevention messaging
+- Compliance by unlicensed operators offering services to UK residents
+- Cross-border marketing practices and jurisdiction-specific regulatory gaps
+
+The Joshua deal also invites comparison to mainstream betting operator sponsorships (DraftKings, BetMGM, etc.), raising questions about whether regulatory standards are applied consistently across licensed and unlicensed platforms.
+
+## Implications for Operator Strategy
+
+For operators evaluating sports sponsorships, the Stake deal underscores the need for jurisdiction-specific compliance review. A partnership that works in permissive markets may invite regulatory action or reputational risk in the UK.
+
+Expect ongoing industry debate about whether high-profile athlete endorsements constitute responsible marketing or whether betting operators should face tighter restrictions on sports partnerships—particularly those targeting audiences beyond core bettors.`,
+    featuredImage: "/images/articles/stake-anthony-joshua-sponsorship-uk-concerns-2026.png",
+    author: AUTHORS[3],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "marketing-traffic",
+    tags: [
+      { id: "t14035", label: "Stake", slug: "stake" },
+      { id: "t14036", label: "sponsorship", slug: "sponsorship" },
+      { id: "t14037", label: "Anthony Joshua", slug: "anthony-joshua" },
+      { id: "t14038", label: "sports marketing", slug: "sports-marketing" },
+      { id: "t14039", label: "UK regulation", slug: "uk-regulation" },
+      { id: "t14040", label: "betting ads", slug: "betting-ads" },
+      { id: "t14041", label: "boxing", slug: "boxing" },
+      { id: "t14042", label: "brand partnerships", slug: "brand-partnerships" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Stake's Anthony Joshua Sponsorship Renews UK Betting Ad Concerns | iGaming Pulse",
+    metaDescription: "Crypto betting site Stake named Anthony Joshua as global ambassador, sparking fresh regulatory questions about gambling sponsorship rules in the UK market.",
+    likes: 19,
+    comments: [],
+  },
+
+  {
+    id: "1819",
+    slug: "cftc-prediction-market-bonus-sportsbook-proposal-2026",
+    language: "en",
+    translationGroupId: "tg-1819",
+    title: "CFTC Targets Prediction Market Bonuses and Sportsbook Super Apps",
+    excerpt: "Federal regulators propose rules presuming prediction market bonuses are unfair and requiring market separation from sportsbooks—directly targeting DraftKings and Kalshi business models.",
+    content: `## Regulator Eyes Platform Architecture and Bonus Structures
+
+The Commodity Futures Trading Commission is moving to constrain two operational pillars of modern betting platforms: integrated super-app design and randomized bonus incentives. The proposed rules would classify chance-based reward mechanisms (prize wheels, random payout bonuses) as presumptively unfair offerings within prediction markets, and would mandate product isolation between prediction markets and other wagering products offered on shared platforms.
+
+The proposals directly challenge established business models at major operators, particularly DraftKings' sprawling multi-product ecosystem and Kalshi's bonus code strategy.
+
+## Implications for Major Operators
+
+**Platform Architecture**: Forcing separation between prediction markets and sportsbooks would require DraftKings and similar platforms to:
+
+- Establish distinct user experiences or separate login environments for prediction markets vs. sportsbooks
+- Segregate customer funding, promotional mechanics, and account management systems
+- Redesign cross-product bonus structures and incentive programs
+
+**Bonus and Promotional Mechanics**: The presumption against chance-based bonuses would eliminate strategies like:
+
+- Random payout reward programs (Kalshi's current model)
+- Prize-wheel mechanics tied to prediction market participation
+- Luck-based promotional escalation or tiered incentives
+
+Operators would need to shift to deterministic, transparent bonus structures or face regulatory action.
+
+## Competitive and Strategic Fallout
+
+If finalized, these rules would level competitive differentiation. Operators relying on integrated platform convenience and randomized reward mechanics to drive engagement would need to reinvent customer acquisition and retention strategies.
+
+Smaller prediction market specialists (Kalshi, Polymarket-adjacent platforms) might benefit from regulatory clarity, while large multi-product operators face engineering and compliance costs.
+
+## What to Watch
+
+The CFTC proposal is not yet finalized. Industry comment periods, operator pushback, and potential legislative intervention could modify final rules. Watch for:
+
+- DraftKings and other major operators' formal responses to the CFTC proposal
+- Technical compliance feasibility assessments from platform engineers
+- Potential litigation challenging regulatory authority
+- Alternative bonus structures operators may propose to regulators`,
+    featuredImage: "/images/articles/cftc-prediction-market-bonus-sportsbook-proposal-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t14043", label: "CFTC", slug: "cftc" },
+      { id: "t14044", label: "prediction markets", slug: "prediction-markets" },
+      { id: "t14045", label: "DraftKings", slug: "draftkings" },
+      { id: "t14046", label: "Kalshi", slug: "kalshi" },
+      { id: "t14047", label: "bonuses", slug: "bonuses" },
+      { id: "t14048", label: "sportsbook", slug: "sportsbook" },
+      { id: "t14049", label: "super apps", slug: "super-apps" },
+      { id: "t14050", label: "regulation", slug: "regulation" },
+    ],
+    sourceName: "gamblinginsider.com",
+    sourceUrl: "https://www.gamblinginsider.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "CFTC Targets Prediction Market Bonuses and Sportsbook Super Apps | iGaming Pulse",
+    metaDescription: "Federal regulators propose rules presuming prediction market bonuses are unfair and requiring market separation from sportsbooks—directly targeting DraftKings a",
+    likes: 22,
+    comments: [],
+  },
+
+  {
+    id: "1820",
+    slug: "aga-gambling-discretionary-spending-stable-2026",
+    language: "en",
+    translationGroupId: "tg-1820",
+    title: "AGA Report: Gambling Share of US Discretionary Spending Stable",
+    excerpt: "New AGA research indicates Americans allocate roughly the same share of discretionary income to gambling as they did 20 years ago, countering concerns about rising problem gambling.",
+    content: `## Industry-Funded Study Challenges Spending Growth Narrative
+
+The American Gaming Association commissioned Heart+Mind Strategies to analyze trends in Americans' gambling expenditure relative to discretionary income. The resulting study, released this week, concludes that the proportion of discretionary dollars spent on gambling has remained stable over approximately two decades—a finding that contradicts some advocacy narratives about escalating gambling burden on households.
+
+The research provides ammunition for operators and industry groups defending against regulatory expansion arguments rooted in consumer spending trends. If accurate, the data suggests gambling market growth has been driven by increased frequency and new player adoption rather than deepening per-capita spend intensity.
+
+## Strategic Significance for Operators and Advocates
+
+For gaming companies, the AGA-funded research is valuable in several contexts:
+
+**Regulatory Defense**: When state legislators or regulators propose new restrictions or taxes, the AGA can cite data showing current consumption levels are historically normal and stable.
+
+**Responsible Gambling Messaging**: Operators can reference the study when positioning harm-reduction initiatives, arguing that the industry is managing market expansion responsibly without disproportionate consumption growth.
+
+**Public Health Dialogue**: The findings may influence conversations with public health organizations about whether gambling-related harms are driven by volume growth or by vulnerable population vulnerability regardless of aggregate spending.
+
+## Methodological Considerations
+
+Industry-funded research warrants careful interpretation. The AGA-funded study will likely face scrutiny regarding:
+
+- Sample methodology and population representation
+- Definition of "discretionary income" and how it's measured
+- Whether the study accounts for demographic shifts (younger players, regional expansion, online adoption)
+- Comparison to independently-funded research on the same question
+
+Academic and advocacy researchers may challenge the findings or propose alternative analytical frameworks.
+
+## Broader Industry Context
+
+The research arrives amid broader debate about gambling market saturation, responsible gambling obligations, and whether market expansion should continue without corresponding regulatory tightening. The AGA's data point will feature prominently in that conversation—whether as evidence of responsible market stewardship or as subject to legitimate methodological critique.`,
+    featuredImage: "/images/articles/aga-gambling-discretionary-spending-stable-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-12-09T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t14051", label: "AGA", slug: "aga" },
+      { id: "t14052", label: "consumer spending", slug: "consumer-spending" },
+      { id: "t14053", label: "discretionary income", slug: "discretionary-income" },
+      { id: "t14054", label: "market research", slug: "market-research" },
+      { id: "t14055", label: "gambling participation", slug: "gambling-participation" },
+      { id: "t14056", label: "public health", slug: "public-health" },
+      { id: "t14057", label: "industry advocacy", slug: "industry-advocacy" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "AGA Report: Gambling Share of US Discretionary Spending Stable | iGaming Pulse",
+    metaDescription: "New AGA research indicates Americans allocate roughly the same share of discretionary income to gambling as they did 20 years ago, countering concerns about ris",
+    likes: 18,
+    comments: [],
   }
 ];
 
