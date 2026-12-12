@@ -92389,6 +92389,749 @@ Executives' willingness to explore buybacks publicly suggests the company believ
     metaDescription: "Gaming and Leisure Properties signals potential shift in capital allocation, exploring share buybacks alongside its traditional casino property acquisition stra",
     likes: 11,
     comments: [],
+  },
+
+  {
+    id: "1889",
+    slug: "atlantic-city-pilot-extension-advances-2026",
+    language: "en",
+    translationGroupId: "tg-1889",
+    title: "New Jersey Lawmakers Push Atlantic City PILOT Extension Before Year-End Deadline 2026",
+    excerpt: "New Jersey lawmakers advance PILOT program extension for Atlantic City casinos before year-end expiration.",
+    content: `## Atlantic City PILOT Extension Legislation Advances Amid Year-End Deadline Pressure
+
+New Jersey lawmakers are working to secure an extension of the PILOT (Payment in Lieu of Taxes) program for Atlantic City casinos before the current framework expires at the end of 2026. The legislative push reflects the program's importance to both casino operators and the state's gaming tax revenue structure.
+
+## Context
+
+The PILOT program has served as a central pillar of Atlantic City's gaming taxation system, establishing the framework for how casinos contribute to municipal and state coffers. As the December 31 expiration date approaches, the absence of legislative action would create significant uncertainty for casino operators regarding their tax obligations and municipal payment commitments.
+
+Lawmakers across both parties appear to recognize the urgency, with the extension bill advancing through the legislative calendar. The timing suggests legislators intend to resolve the matter before the legislative session concludes for the year.
+
+## What This Means
+
+For Atlantic City's casino operators, an expiring PILOT program without an extension in place would create operational and financial uncertainty heading into 2027. Any gap in the program's framework could force casinos to operate under unclear tax and payment obligations, complicating financial planning and reporting.
+
+Municipalities and the state depend on PILOT-related revenue streams to fund public services and gaming-related expenditures. A lapse would immediately impact municipal budgets and state gaming revenues, potentially forcing budget adjustments mid-fiscal year.
+
+The legislative advancement suggests lawmakers intend to maintain continuity rather than allow a disruption, signaling that stakeholders view extension as the preferred outcome.
+
+## What to Watch
+
+Monitor whether the extension passes before year-end or whether lawmakers carry the matter into 2027. Any extension legislation may also include modifications to the program's terms, so watch for details on payment obligations, effective dates, and any changes to tax rates or municipal distributions. The final legislation could signal the state's broader approach to gaming taxation and casino regulation going forward.`,
+    featuredImage: "/images/articles/atlantic-city-pilot-extension-advances-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t14665", label: "Atlantic City", slug: "atlantic-city" },
+      { id: "t14666", label: "New Jersey", slug: "new-jersey" },
+      { id: "t14667", label: "PILOT program", slug: "pilot-program" },
+      { id: "t14668", label: "taxation", slug: "taxation" },
+      { id: "t14669", label: "casino regulation", slug: "casino-regulation" },
+      { id: "t14670", label: "gaming policy", slug: "gaming-policy" },
+      { id: "t14671", label: "tax legislation", slug: "tax-legislation" },
+      { id: "t14672", label: "municipal funding", slug: "municipal-funding" },
+      { id: "t14673", label: "regulatory compliance", slug: "regulatory-compliance" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "New Jersey Lawmakers Push Atlantic City PILOT Extension Before Year-End Deadline 2026 | iGaming Pulse",
+    metaDescription: "New Jersey lawmakers advance PILOT program extension for Atlantic City casinos before year-end expiration.",
+    likes: 20,
+    comments: [],
+  },
+
+  {
+    id: "1890",
+    slug: "ex-nba-davis-facing-prison-sports-betting-scheme-2026",
+    language: "en",
+    translationGroupId: "tg-1890",
+    title: "Ex-NBA Forward Davis Faces Prison Time in Sports Betting Scheme Case 2026",
+    excerpt: "Ex-NBA forward Ed Davis faces up to 41 months in prison after pleading guilty in an illegal prop betting scheme.",
+    content: `## Fourth NBA Player in Two Years Faces Federal Prison in Betting Scheme Case
+
+Former NBA forward Ed Davis has pleaded guilty to federal charges related to assisting in an illegal sports betting proposition scheme, facing a potential sentence of up to 41 months in prison. The guilty plea marks the fourth instance since early 2024 of a former NBA player entering a guilty plea to gambling-related charges in Brooklyn federal court.
+
+## Context
+
+Davis's case centers on his involvement in assisting with a prop betting scheme, reportedly connected to fellow athlete Malik Beasley. The specific charges and Davis's role in the scheme have drawn federal prosecutors' attention as part of a broader enforcement wave targeting illegal sports betting activities involving professional athletes.
+
+The Brooklyn federal court has become a focal point for these cases, with four former NBA players now having entered guilty pleas on gambling-related charges over a 24-month period. The concentration of cases in a single jurisdiction suggests coordinated federal prosecution efforts.
+
+## What This Means
+
+The Davis case demonstrates that federal law enforcement is actively pursuing not just the primary actors in illegal gambling schemes, but also secondary participants who assist in such operations. The 41-month sentencing exposure sends a clear message about the severity with which prosecutors are treating these matters.
+
+For professional sports leagues and their players, the trend reinforces that involvement in illegal betting schemes carries serious federal criminal consequences. Even assisting in such schemes rather than personally placing bets can result in significant prison time.
+
+The cases may also influence how regulated sports betting operators market their services and how leagues approach player education on legal betting versus illegal schemes.
+
+## What to Watch
+
+Monitor Davis's actual sentencing to understand the range federal judges are imposing in these cases. Watch whether additional former NBA players face charges, as the four cases since 2024 suggest an ongoing investigation. The NBA's response to these cases and whether the league implements additional player conduct policies regarding betting will also be significant for the broader sports betting ecosystem.`,
+    featuredImage: "/images/articles/ex-nba-davis-facing-prison-sports-betting-scheme-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t14674", label: "Ed Davis", slug: "ed-davis" },
+      { id: "t14675", label: "NBA", slug: "nba" },
+      { id: "t14676", label: "sports betting", slug: "sports-betting" },
+      { id: "t14677", label: "illegal gambling", slug: "illegal-gambling" },
+      { id: "t14678", label: "federal prosecution", slug: "federal-prosecution" },
+      { id: "t14679", label: "Brooklyn", slug: "brooklyn" },
+      { id: "t14680", label: "prop betting", slug: "prop-betting" },
+      { id: "t14681", label: "player conduct", slug: "player-conduct" },
+      { id: "t14682", label: "gaming enforcement", slug: "gaming-enforcement" },
+      { id: "t14683", label: "sports integrity", slug: "sports-integrity" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Ex-NBA Forward Davis Faces Prison Time in Sports Betting Scheme Case 2026 | iGaming Pulse",
+    metaDescription: "Ex-NBA forward Ed Davis faces up to 41 months in prison after pleading guilty in an illegal prop betting scheme.",
+    likes: 5,
+    comments: [],
+  },
+
+  {
+    id: "1891",
+    slug: "luckia-euroleague-eurocup-sponsorship-2028-2026",
+    language: "en",
+    translationGroupId: "tg-1891",
+    title: "Luckia Extends Basketball Footprint with EuroLeague, EuroCup Deal Through 2028",
+    excerpt: "Spanish betting operator Luckia becomes Official Partner of EuroLeague and EuroCup through 2028 season.",
+    content: `## Luckia Strengthens European Basketball Presence with Multi-Year EuroLeague, EuroCup Deal
+
+Spanish entertainment and betting group Luckia has secured Official Partner status for both EuroLeague and EuroCup basketball competitions in Spain, extending its sports sponsorship portfolio through the conclusion of the 2027–28 season. The partnership positions Luckia as an official betting and entertainment partner across Europe's two premier basketball competition tiers.
+
+## Strategic Sports Marketing Move
+
+The sponsorship represents a significant expansion of Luckia's sports marketing presence in one of Europe's most engaged sporting verticals. Basketball sponsorships provide betting operators with continuous brand exposure across regular seasons, playoff competitions, and media broadcasts to highly engaged sports audiences.
+
+EuroLeague competitions generate substantial viewership across Europe, with particular strength in Spain, where basketball has a devoted following. EuroCup provides access to a secondary but still substantial tier of basketball fans and teams.
+
+## Partnership Details
+
+Luckia's Official Partner designation gives the operator branded presence at competition venues, media partnerships, and league marketing channels through the 2027–28 season. The deal spans both competitions, suggesting a comprehensive basketball marketing strategy rather than a single-competition activation.
+
+For EuroLeague and EuroCup, partnerships with regulated betting operators represent important commercial revenue that supports league operations, production quality, and prize distributions across member clubs.
+
+## What This Signals
+
+The multi-year commitment through 2028 indicates Luckia's confidence in sports sponsorship as a customer acquisition and retention vehicle. Spanish regulated betting operators are increasingly investing in premium sports partnerships as a way to differentiate from competitors and build brand loyalty.
+
+The deal also reflects the maturity of sports betting sponsorships in regulated European markets, where betting operators have become standard partners across major sporting competitions. This normalization of sports betting sponsors has evolved significantly over the past five years.
+
+## Market Context
+
+Spain's regulated sports betting market has become increasingly competitive, with operators differentiating through sports partnerships and premium content access. Luckia's investment in basketball sponsorships complements the broader industry trend of betting operators securing media rights and official partnership designations across European sports.`,
+    featuredImage: "/images/articles/luckia-euroleague-eurocup-sponsorship-2028-2026.png",
+    author: AUTHORS[3],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "marketing-traffic",
+    tags: [
+      { id: "t14684", label: "Luckia", slug: "luckia" },
+      { id: "t14685", label: "EuroLeague", slug: "euroleague" },
+      { id: "t14686", label: "EuroCup", slug: "eurocup" },
+      { id: "t14687", label: "sports sponsorship", slug: "sports-sponsorship" },
+      { id: "t14688", label: "basketball", slug: "basketball" },
+      { id: "t14689", label: "Spain", slug: "spain" },
+      { id: "t14690", label: "sports betting", slug: "sports-betting" },
+      { id: "t14691", label: "official partner", slug: "official-partner" },
+      { id: "t14692", label: "marketing", slug: "marketing" },
+      { id: "t14693", label: "sports rights", slug: "sports-rights" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Luckia Extends Basketball Footprint with EuroLeague, EuroCup Deal Through 2028 | iGaming Pulse",
+    metaDescription: "Spanish betting operator Luckia becomes Official Partner of EuroLeague and EuroCup through 2028 season.",
+    likes: 24,
+    comments: [],
+  },
+
+  {
+    id: "1892",
+    slug: "predictor-hires-betting-veteran-media-markets-2026",
+    language: "en",
+    translationGroupId: "tg-1892",
+    title: "Prediction Market Platform Predictor Hires Betting Industry Veteran to Expand 2026",
+    excerpt: "Prediction platform Predictor hires 888 and Hard Rock veteran Noam Klivitzky to lead customer acquisition efforts.",
+    content: `Prediction-market platform Predictor has appointed Noam Klivitzky as a key leadership hire focused on customer acquisition and engagement as the platform scales its media-linked markets strategy. Klivitzky brings experience from both 888 and Hard Rock Entertainment, two major players in the regulated gaming and entertainment sectors.
+
+Klivitzky's mandate will center on expanding Predictor's customer base through media partnerships and engagement initiatives. The hire reflects Predictor's strategic focus on positioning prediction markets alongside media content and entertainment properties, a differentiation strategy within the broader gaming sector.
+
+Prediction markets remain an emerging but growing segment, with platforms differentiating through unique content partnerships, user experience, and media integration. By recruiting experienced customer acquisition talent from established betting operators, Predictor is signaling both its maturity as a business and its commitment to competing for market share against other prediction market platforms and traditional sports betting operators.
+
+The emphasis on media-linked markets suggests Predictor is pursuing partnerships with content creators, sports broadcasters, entertainment properties, and other media entities to drive user acquisition and engagement. This strategy differs from traditional sports betting platforms that rely primarily on direct marketing and sports sponsorships.
+
+Klivitzky's background in customer-facing roles at both a major sportsbook operator (888) and an entertainment company (Hard Rock) positions him to bridge prediction markets with broader entertainment and media strategies.
+
+For the prediction market sector, the hire underscores intensifying competition for talent and investment as platforms seek to establish themselves as legitimate alternatives to traditional sports betting. The incoming capital and experienced hires suggest the sector is moving from experimental to growth mode.`,
+    featuredImage: "/images/articles/predictor-hires-betting-veteran-media-markets-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t14694", label: "Predictor", slug: "predictor" },
+      { id: "t14695", label: "prediction markets", slug: "prediction-markets" },
+      { id: "t14696", label: "customer acquisition", slug: "customer-acquisition" },
+      { id: "t14697", label: "media partnerships", slug: "media-partnerships" },
+      { id: "t14698", label: "Noam Klivitzky", slug: "noam-klivitzky" },
+      { id: "t14699", label: "888", slug: "888" },
+      { id: "t14700", label: "Hard Rock", slug: "hard-rock" },
+      { id: "t14701", label: "platform scaling", slug: "platform-scaling" },
+      { id: "t14702", label: "engagement", slug: "engagement" },
+      { id: "t14703", label: "talent acquisition", slug: "talent-acquisition" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Prediction Market Platform Predictor Hires Betting Industry Veteran to Expand 2026 | iGaming Pulse",
+    metaDescription: "Prediction platform Predictor hires 888 and Hard Rock veteran Noam Klivitzky to lead customer acquisition efforts.",
+    likes: 11,
+    comments: [],
+  },
+
+  {
+    id: "1893",
+    slug: "dutch-lottery-licences-renewed-charitable-requirements-2026",
+    language: "en",
+    translationGroupId: "tg-1893",
+    title: "Dutch Lottery Operators Renew Licences Under Stricter Charitable Giving Rules 2026",
+    excerpt: "Dutch lottery operators renew licences for 2027–2031 with 40% charitable contribution and strengthened player protection rules.",
+    content: `## Dutch Regulator Renews Lottery Licences with Enhanced Charitable Contributions and Player Protections
+
+Three Dutch lottery operators have successfully renewed their operating licences for a five-year term commencing in 2027, with the renewals contingent on compliance with strengthened regulatory requirements. Beter Lot, Postcode Loterij, and VriendenLoterij will operate through the end of the 2031–32 licensing period under a new regulatory framework emphasizing charitable contributions and player safety.
+
+## Context
+
+The Dutch lottery market has operated under a licensing framework that balances commercial operations with social responsibility objectives. The renewal process represents a comprehensive review of regulatory priorities and operator compliance records.
+
+The new licensing terms reflect the Dutch regulator's assessment of market conditions and societal expectations regarding lottery operations. The 40% mandatory charitable contribution rate is a significant component of the new framework, establishing a fixed allocation of lottery revenue to charitable causes.
+
+## Key Requirements
+
+The renewed licences require operators to allocate 40% of revenues to charitable contributions, a substantial commitment that reduces net operator revenue retention. This mandated contribution level reflects regulatory emphasis on ensuring lottery operations generate meaningful social benefit.
+
+Beyond charitable contributions, the renewed licences include strengthened player protection measures and enhanced reporting obligations. These provisions indicate the regulator is tightening oversight of consumer-facing operations and demanding greater transparency from licensed operators.
+
+The five-year license period provides operational continuity for the three operators while establishing clear performance and compliance benchmarks for the 2027–2031 period.
+
+## What This Means
+
+For the three operators, the renewal with elevated charitable contribution requirements will impact financial performance and profitability metrics. The 40% charitable allocation is non-negotiable and effectively caps net revenue retention, requiring operators to optimize operational efficiency to maintain competitiveness.
+
+The strengthened player protection and reporting rules indicate the regulator prioritizes harm prevention and consumer safeguarding. Operators must invest in compliance infrastructure and monitoring systems to meet the enhanced standards.
+
+For other European jurisdictions, the Dutch framework may influence licensing renewal discussions and regulatory policy development. The emphasis on charitable contributions and player protection reflects broader European trends toward stricter gambling regulation.
+
+## Broader Implications
+
+The renewal demonstrates that established lottery operators can maintain market access under enhanced regulatory conditions. However, the increased compliance burden and revenue allocation requirements signal that European regulators are actively restructuring the terms under which gambling operators may conduct business.`,
+    featuredImage: "/images/articles/dutch-lottery-licences-renewed-charitable-requirements-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t14704", label: "Dutch lotteries", slug: "dutch-lotteries" },
+      { id: "t14705", label: "regulatory compliance", slug: "regulatory-compliance" },
+      { id: "t14706", label: "charitable contributions", slug: "charitable-contributions" },
+      { id: "t14707", label: "player protection", slug: "player-protection" },
+      { id: "t14708", label: "Beter Lot", slug: "beter-lot" },
+      { id: "t14709", label: "Postcode Loterij", slug: "postcode-loterij" },
+      { id: "t14710", label: "VriendenLoterij", slug: "vriendenloterij" },
+      { id: "t14711", label: "Netherlands", slug: "netherlands" },
+      { id: "t14712", label: "licensing", slug: "licensing" },
+      { id: "t14713", label: "social responsibility", slug: "social-responsibility" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Dutch Lottery Operators Renew Licences Under Stricter Charitable Giving Rules 2026 | iGaming Pulse",
+    metaDescription: "Dutch lottery operators renew licences for 2027–2031 with 40% charitable contribution and strengthened player protection rules.",
+    likes: 15,
+    comments: [],
+  },
+
+  {
+    id: "1894",
+    slug: "joshua-fury-black-market-warning-2026",
+    language: "en",
+    translationGroupId: "tg-1894",
+    title: "UK Black Market Could Pocket £1M from Joshua-Fury Fight 2026",
+    excerpt: "UK gambling regulator warns that unlicensed operators could capture £1M in bets on Joshua-Fury fight despite enforcement crackdown.",
+    content: `# UK Black Market Poses £1M Risk to Regulated Operators Ahead of Joshua-Fury Bout
+
+The Betting & Gaming Council has sounded an alarm over the potential for significant black-market betting activity surrounding the upcoming Joshua-Fury fight, with estimates suggesting unlicensed operators could capture roughly £1 million in wagers that would otherwise flow to regulated UK sportsbooks.
+
+The warning underscores a persistent vulnerability in the UK's otherwise mature regulated betting market: major sporting events continue to attract substantial off-shore and unlicensed betting flows, particularly when high-profile athletes with global followings are involved.
+
+## Stake.com Sponsorship Raises Compliance Questions
+
+Entain, one of the UK's largest regulated operators, has already raised specific concerns about Stake.com's prominent sponsorship of Anthony Joshua ahead of the fight. Stake.com, which does not hold a UK Gambling Commission license, has aggressively marketed itself through athlete partnerships and other sponsorship vehicles, allowing the unlicensed operator to gain exposure in a restricted market.
+
+The contrast is stark: licensed operators must navigate strict affordability checks, safer gambling protections, and advertising restrictions, while unlicensed competitors operate with minimal regulatory overhead. This structural disadvantage has long frustrated the regulated industry and prompted calls for stronger enforcement action.
+
+## Implications for Market Integrity and Revenue
+
+While £1 million may seem modest relative to the broader UK betting market's annual handle, the BGC's warning reflects a broader concern about market share leakage to unregulated channels during peak sporting events. Such events generate disproportionate betting volumes, and the concentration of unrecovered revenue during marquee matchups signals a potential enforcement gap.
+
+For licensed operators paying licensing fees, contributing to problem gambling research funds, and complying with increasingly stringent safer gambling requirements, the existence of well-capitalized unlicensed competitors represents both a commercial and regulatory failure.
+
+The Joshua-Fury fight is expected to draw significant international betting interest, particularly from the UK and Europe, making it an ideal test case for whether regulatory bodies can effectively clamp down on unlicensed operator visibility and market access during high-profile events.`,
+    featuredImage: "/images/articles/joshua-fury-black-market-warning-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t14714", label: "UK regulation", slug: "uk-regulation" },
+      { id: "t14715", label: "unlicensed operators", slug: "unlicensed-operators" },
+      { id: "t14716", label: "sports betting", slug: "sports-betting" },
+      { id: "t14717", label: "enforcement", slug: "enforcement" },
+      { id: "t14718", label: "boxing", slug: "boxing" },
+      { id: "t14719", label: "Stake.com", slug: "stake-com" },
+      { id: "t14720", label: "black market", slug: "black-market" },
+      { id: "t14721", label: "BGC", slug: "bgc" },
+    ],
+    sourceName: "iGaming Business",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "UK Black Market Could Pocket £1M from Joshua-Fury Fight 2026 | iGaming Pulse",
+    metaDescription: "UK gambling regulator warns that unlicensed operators could capture £1M in bets on Joshua-Fury fight despite enforcement crackdown.",
+    likes: 5,
+    comments: [],
+  },
+
+  {
+    id: "1895",
+    slug: "fdj-united-dutch-withdrawal-unibet-2027",
+    language: "en",
+    translationGroupId: "tg-1895",
+    title: "FDJ United Exits Dutch Market, Consolidates Under Unibet 2027",
+    excerpt: "FDJ United will shut down ZEbet and ZEturf operations in the Netherlands next year, consolidating all Dutch activity under the Unibet brand.",
+    content: `# FDJ United Consolidates Dutch Footprint, Exits ZEbet and ZEturf Operations
+
+FDJ United has announced it will discontinue operations of its ZEbet and ZEturf brands in the Dutch market during 2027, consolidating the company's Netherlands presence entirely under the Unibet banner. The strategic move reflects a broader trend among multi-brand operators reassessing portfolio management in smaller, highly regulated European markets.
+
+## Multi-Brand Strategy Under Pressure
+
+The Netherlands represents one of Europe's most tightly regulated gambling markets, with operators required to maintain individual licenses for each brand and strict compliance regimes for marketing, responsible gambling, and player protection. For FDJ United, the operational and compliance burden of maintaining three separate Dutch brands has apparently outweighed the benefits of portfolio diversification.
+
+Unibet, as the retained brand, will serve as the company's primary customer-facing operation in the Dutch market. The Unibet platform typically offers sports betting and online casino services and has established brand recognition across Northern Europe. By consolidating under a single brand, FDJ United can reduce overhead costs, streamline compliance operations, and potentially redirect marketing spend more efficiently.
+
+## Broader Market Consolidation Trends
+
+The announcement aligns with a pattern of operator consolidation across regulated European markets. As regulatory frameworks mature and compliance costs rise, particularly in jurisdictions like the Netherlands that have implemented strict player protection and affordability-check requirements, single-brand operations often prove more economical than multi-brand portfolios.
+
+For ZEbet and ZEturf customers, the withdrawal will require migration to alternative platforms—most likely to Unibet accounts—though FDJ United has not yet disclosed the specific transition process or timeline for account closures.
+
+The move also signals confidence in Unibet's market positioning and brand strength to absorb the customer base and market share currently held by the discontinued brands. It remains to be seen whether other multi-brand operators will follow a similar consolidation path in the Dutch market or pursue alternative efficiency strategies.`,
+    featuredImage: "/images/articles/fdj-united-dutch-withdrawal-unibet-2027.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t14722", label: "Netherlands", slug: "netherlands" },
+      { id: "t14723", label: "market exit", slug: "market-exit" },
+      { id: "t14724", label: "FDJ United", slug: "fdj-united" },
+      { id: "t14725", label: "ZEbet", slug: "zebet" },
+      { id: "t14726", label: "ZEturf", slug: "zeturf" },
+      { id: "t14727", label: "Unibet", slug: "unibet" },
+      { id: "t14728", label: "brand consolidation", slug: "brand-consolidation" },
+      { id: "t14729", label: "Europe", slug: "europe" },
+    ],
+    sourceName: "iGaming Business",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "FDJ United Exits Dutch Market, Consolidates Under Unibet 2027 | iGaming Pulse",
+    metaDescription: "FDJ United will shut down ZEbet and ZEturf operations in the Netherlands next year, consolidating all Dutch activity under the Unibet brand.",
+    likes: 24,
+    comments: [],
+  },
+
+  {
+    id: "1896",
+    slug: "texas-casino-legalization-2027-blue-wave",
+    language: "en",
+    translationGroupId: "tg-1896",
+    title: "Texas Casino Legalization Push Gains Momentum After Blue Wave 2026",
+    excerpt: "Democratic gains in Texas could shift the political landscape for casino legalization in 2027, as both sides prepare for renewed legislative pushback.",
+    content: `# Texas Casinos Back on the Table: Political Winds Shift After 2026 Elections
+
+With a Democratic wave sweeping across Texas in the 2026 midterm elections, the political terrain for casino legalization has shifted noticeably. Advocates for gaming expansion are preparing for what could be the most viable legislative push in years to bring regulated casinos to the second-most populous state in the nation, while opponents are mobilizing to prevent what they view as an expansion of gambling vice and social harm.
+
+## Political Momentum Building
+
+The 2026 election results have emboldened pro-gaming advocates who argue that Texas's population size, tourism infrastructure, and economic potential make it a natural market for regulated casino gaming. With Democratic majorities or stronger minority positions in key legislative committees, the political calculus for gaming bills has improved compared to previous legislative sessions dominated by conservative opponents of gaming expansion.
+
+However, the path to legalization remains steep. Texas has historically resisted casino gaming expansion, with policymakers citing concerns about addiction, social costs, and the existing state lottery and limited tribal gaming framework. These arguments continue to resonate with significant portions of the electorate and legislature.
+
+## Opposition Forces Mobilize
+
+Opponents of casino expansion—including social conservative groups, some religious organizations, and certain law enforcement representatives—are gearing up for what promises to be a contentious 2027 legislative session. They argue that the state's existing gaming options (lottery, tribal casinos in border regions) are sufficient and that expanded casino gaming would impose unmeasured social costs that would exceed tax revenue benefits.
+
+The debate will likely center on three key areas: the number and location of proposed casinos, the tax rate and revenue allocation, and the adequacy of responsible gambling protections.
+
+## Industry Implications
+
+For major gaming operators, Texas remains one of the most coveted untapped US markets. A successful legalization effort could trigger a competitive licensing process and significant capital deployment across the state. Major operators are actively monitoring the legislative landscape and preparing policy advocacy campaigns for the 2027 session.
+
+The outcome in Texas could also influence gaming expansion efforts in other politically uncertain states, making 2027 a pivotal year for the broader US gaming industry's growth trajectory.`,
+    featuredImage: "/images/articles/texas-casino-legalization-2027-blue-wave.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t14730", label: "Texas", slug: "texas" },
+      { id: "t14731", label: "casino legalization", slug: "casino-legalization" },
+      { id: "t14732", label: "2027 legislation", slug: "2027-legislation" },
+      { id: "t14733", label: "gaming expansion", slug: "gaming-expansion" },
+      { id: "t14734", label: "Democratic gains", slug: "democratic-gains" },
+      { id: "t14735", label: "regulated gaming", slug: "regulated-gaming" },
+      { id: "t14736", label: "North America", slug: "north-america" },
+    ],
+    sourceName: "iGaming Business",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Texas Casino Legalization Push Gains Momentum After Blue Wave 2026 | iGaming Pulse",
+    metaDescription: "Democratic gains in Texas could shift the political landscape for casino legalization in 2027, as both sides prepare for renewed legislative pushback.",
+    likes: 25,
+    comments: [],
+  },
+
+  {
+    id: "1897",
+    slug: "ufc-match-fixing-bettor-bond-2026",
+    language: "en",
+    translationGroupId: "tg-1897",
+    title: "UFC Match-Fixing Bettor Released on $1M Bond Despite Flight Risk 2026",
+    excerpt: "First defendant in UFC match-fixing scheme arraigned; court deems him flight risk but releases on $1M bond pending trial.",
+    content: `# UFC Match-Fixing Case Advances: First Defendant Released on $1M Bond
+
+A federal court arraigned the first of five defendants accused of participating in a scheme to fix UFC bout outcomes through fighter bribery, with the defendant deemed a flight risk yet released on a $1 million bond while the case proceeds. The defendant is alleged to have assisted in bribing a fighter during a 2022 bout, triggering a broader criminal investigation into coordinated betting fraud.
+
+## Details of the Alleged Scheme
+
+The match-fixing conspiracy appears to have involved a coordinated effort to influence bout outcomes in order to generate predictable betting results. By allegedly bribing a fighter to perform below capability or to withdraw from competition, the conspirators aimed to manipulate odds and guarantee profitable wagers placed across multiple sportsbooks and betting jurisdictions.
+
+The involvement of multiple defendants suggests an organized, potentially sophisticated operation rather than isolated opportunistic betting fraud. The 2022 bout at the center of the case has likely been subject to extensive investigation by both federal authorities and sports betting integrity monitors.
+
+## Flight Risk Assessment
+
+The court's determination that the defendant poses a flight risk—based on factors such as the severity of charges, potential sentences, and ties to the conspiracy—yet ultimately released him on bond reflects the tension between presumption of innocence and legitimate detention concerns in white-collar and sports fraud cases.
+
+The $1 million bond amount signals that the court took the flight risk assessment seriously while balancing the defendant's rights to pre-trial release. Conditions of release likely include travel restrictions, regular check-ins with a bail monitor, and potentially asset freezes.
+
+## Implications for Sports Betting Integrity
+
+The case reinforces that combat sports, despite their smaller betting handle compared to mainstream team sports, remain attractive targets for match-fixing schemes. The insider nature of fighting—where a single individual's performance or willingness to compete can determine outcomes—creates unique vulnerabilities compared to team sports where individual manipulation is more difficult.
+
+For regulated sportsbooks and integrity monitoring firms, the case underscores the importance of:
+- Monitoring betting patterns on lower-profile bouts for unusual wagering concentrations
+- Flagging insider betting (friends, family, management of fighters) for enhanced scrutiny
+- Coordinating with athletic commissions and law enforcement on suspicious betting activity
+
+The prosecution of all five defendants will likely take 12-24 months, providing the betting industry with detailed insight into how such schemes are structured and executed.`,
+    featuredImage: "/images/articles/ufc-match-fixing-bettor-bond-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t14737", label: "UFC", slug: "ufc" },
+      { id: "t14738", label: "match-fixing", slug: "match-fixing" },
+      { id: "t14739", label: "sports betting fraud", slug: "sports-betting-fraud" },
+      { id: "t14740", label: "fighter bribery", slug: "fighter-bribery" },
+      { id: "t14741", label: "criminal charges", slug: "criminal-charges" },
+      { id: "t14742", label: "integrity", slug: "integrity" },
+      { id: "t14743", label: "combat sports", slug: "combat-sports" },
+    ],
+    sourceName: "iGaming Business",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "UFC Match-Fixing Bettor Released on $1M Bond Despite Flight Risk 2026 | iGaming Pulse",
+    metaDescription: "First defendant in UFC match-fixing scheme arraigned; court deems him flight risk but releases on $1M bond pending trial.",
+    likes: 10,
+    comments: [],
+  },
+
+  {
+    id: "1898",
+    slug: "denise-coates-bet365-naples-estate-311m-2026",
+    language: "en",
+    translationGroupId: "tg-1898",
+    title: "Bet365 Founder Denise Coates Buys $311M Naples Estate Portfolio 2026",
+    excerpt: "Bet365 founder Denise Coates identified as buyer of $311M Naples real estate portfolio, signaling significant wealth from gaming operations.",
+    content: `# Bet365's Denise Coates Disclosed as Buyer of $311M Naples Real Estate Portfolio
+
+The identity of a mystery buyer behind a prominent Naples, Florida real estate portfolio has been revealed as Denise Coates, the British founder and joint CEO of Bet365, one of the world's largest online sports betting and gaming operators. The portfolio comprises two contiguous estates valued at $311 million combined—a $225 million purchase completed in April 2025 and an $86 million neighboring property acquired in June 2026.
+
+## Portfolio Details and Acquisition Timeline
+
+The Naples properties represent some of the most expensive residential real estate in Florida, with the larger estate likely featuring waterfront access, extensive acreage, and luxury amenities typical of ultra-high-net-worth residential acquisitions. The staged purchase approach—acquiring one major property followed by an adjacent estate roughly a year later—suggests a deliberate strategy to assemble a contiguous luxury compound.
+
+While the precise details of the properties remain private, the transaction values exceed those of most celebrity or executive real estate purchases, underscoring the exceptional wealth accumulated by Coates through Bet365's global operations.
+
+## Industry Wealth Concentration
+
+The disclosure adds to a growing body of evidence regarding wealth concentration within the iGaming sector. Coates's personal net worth, bolstered by Bet365's market position in the UK, Europe, and emerging markets, allows for deployment of capital at scales comparable to successful fintech founders, venture capitalists, and established business magnates.
+
+Bet365's business model—offering sports betting and online casino products across multiple regulated and unregulated jurisdictions—generates substantial operating margins and cash flows that have enriched company founders and shareholders. Coates's decision to deploy a portion of that wealth into ultra-premium real estate in one of the world's most desirable residential markets reflects both confidence in personal wealth preservation and lifestyle preferences common among ultra-high-net-worth individuals.
+
+## Implications for Industry Perception
+
+High-profile acquisitions by iGaming executives can influence broader perceptions of the sector's financial viability and legitimacy. As traditional investors and financial institutions have increasingly engaged with regulated gaming operators, signals of wealth creation at the founder level reinforce narratives of a mature, profitable industry. Such acquisitions may also enhance recruitment of top talent seeking to work in a wealth-generating sector.
+
+For Bet365 stakeholders and competitors, the transaction signals continued confidence in the company's market position and long-term revenue prospects, even as the global betting landscape faces regulatory intensification and competitive pressure in key jurisdictions.`,
+    featuredImage: "/images/articles/denise-coates-bet365-naples-estate-311m-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t14744", label: "Denise Coates", slug: "denise-coates" },
+      { id: "t14745", label: "Bet365", slug: "bet365" },
+      { id: "t14746", label: "real estate", slug: "real-estate" },
+      { id: "t14747", label: "Naples Florida", slug: "naples-florida" },
+      { id: "t14748", label: "wealth", slug: "wealth" },
+      { id: "t14749", label: "luxury property", slug: "luxury-property" },
+    ],
+    sourceName: "Casino.org",
+    sourceUrl: "https://casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Bet365 Founder Denise Coates Buys $311M Naples Estate Portfolio 2026 | iGaming Pulse",
+    metaDescription: "Bet365 founder Denise Coates identified as buyer of $311M Naples real estate portfolio, signaling significant wealth from gaming operations.",
+    likes: 9,
+    comments: [],
+  },
+
+  {
+    id: "1899",
+    slug: "michigan-prediction-market-tax-sportsbooks-2026",
+    language: "en",
+    translationGroupId: "tg-1899",
+    title: "Michigan Seeks Prediction Market Tax Parity with Sportsbooks 2026",
+    excerpt: "Michigan lawmakers push to regulate prediction markets like sportsbooks under new bipartisan legislation.",
+    content: `## Michigan Closes Regulatory Gap on Prediction Markets
+
+Michigan legislators are moving to bring prediction markets under the same tax and regulatory regime as sportsbooks, signaling a broader trend toward treating alternative wagering platforms as gambling products.
+
+Senate Bill 1252, introduced by bipartisan sponsors Sens. Jeff Irwin (D-Ann Arbor) and John Damoose (R-Harbor Springs), would assert state authority over online prediction trading exchanges and impose sportsbook-equivalent taxation.
+
+The move reflects growing scrutiny of prediction markets, which have operated in a regulatory gray area in many jurisdictions. By explicitly placing them under existing gaming frameworks, Michigan aims to ensure consistent oversight and revenue capture.
+
+## Why This Matters for the Industry
+
+Prediction market operators have marketed themselves as trading platforms rather than gambling services, allowing many to sidestep traditional gaming taxes and licensing requirements. Michigan's approach would eliminate that distinction at the state level.
+
+For sportsbook operators already licensed in Michigan, the development levels the competitive playing field. For prediction market providers, it creates a path to legitimacy but also introduces material compliance costs and operational constraints.
+
+The legislation also reflects state revenue priorities. As iGaming markets mature and competition intensifies, states are seeking to capture taxes from every category of wagering activity, including prediction markets on political and event outcomes.
+
+## What to Watch
+
+The fate of SB 1252 will likely influence regulatory discussions in other states grappling with prediction market oversight. If Michigan succeeds in implementing taxed, licensed prediction markets, the model could become a blueprint for similar legislation across North America.`,
+    featuredImage: "/images/articles/michigan-prediction-market-tax-sportsbooks-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t14750", label: "prediction markets", slug: "prediction-markets" },
+      { id: "t14751", label: "regulation", slug: "regulation" },
+      { id: "t14752", label: "taxation", slug: "taxation" },
+      { id: "t14753", label: "sportsbooks", slug: "sportsbooks" },
+      { id: "t14754", label: "Michigan", slug: "michigan" },
+      { id: "t14755", label: "iGaming policy", slug: "igaming-policy" },
+      { id: "t14756", label: "licensing", slug: "licensing" },
+      { id: "t14757", label: "state authority", slug: "state-authority" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Michigan Seeks Prediction Market Tax Parity with Sportsbooks 2026 | iGaming Pulse",
+    metaDescription: "Michigan lawmakers push to regulate prediction markets like sportsbooks under new bipartisan legislation.",
+    likes: 21,
+    comments: [],
+  },
+
+  {
+    id: "1900",
+    slug: "pointsbet-alberta-launch-canada-2026",
+    language: "en",
+    translationGroupId: "tg-1900",
+    title: "PointsBet Goes Live in Alberta, Expands Canadian Footprint 2026",
+    excerpt: "PointsBet officially launches wagering in Alberta after months of pre-launch player recruitment.",
+    content: `PointsBet Canada has begun accepting wagers in Alberta, marking the Australian operator's entry into the province's regulated sportsbook market.
+
+The launch follows approximately 10 months of player registration activity that began when PointsBet first started signing up Albertans in the province's fledgling iGaming market. With the Alberta Gaming, Liquor and Cannabis (AGLC) regulating the province's licensed operators, PointsBet now operates within the province's formal licensing structure.
+
+Alberta's regulated iGaming ecosystem, which launched earlier in 2026, includes multiple licensed sportsbook and casino operators. PointsBet's entry underscores the competitive opportunity operators see in Canadian provincial markets, where regulatory oversight and consumer protection frameworks attract international operators seeking expansion into North America.
+
+The company joins other operators in building provincial-by-provincial presence across Canada, where fragmented regulation creates both challenges and opportunities for market access and player acquisition.`,
+    featuredImage: "/images/articles/pointsbet-alberta-launch-canada-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t14758", label: "PointsBet", slug: "pointsbet" },
+      { id: "t14759", label: "Canada", slug: "canada" },
+      { id: "t14760", label: "Alberta", slug: "alberta" },
+      { id: "t14761", label: "regulated markets", slug: "regulated-markets" },
+      { id: "t14762", label: "iGaming expansion", slug: "igaming-expansion" },
+      { id: "t14763", label: "market entry", slug: "market-entry" },
+      { id: "t14764", label: "provincial gaming", slug: "provincial-gaming" },
+      { id: "t14765", label: "operator strategy", slug: "operator-strategy" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "PointsBet Goes Live in Alberta, Expands Canadian Footprint 2026 | iGaming Pulse",
+    metaDescription: "PointsBet officially launches wagering in Alberta after months of pre-launch player recruitment.",
+    likes: 8,
+    comments: [],
+  },
+
+  {
+    id: "1901",
+    slug: "joshua-fury-illegal-bets-uk-bgc-2026",
+    language: "en",
+    translationGroupId: "tg-1901",
+    title: "UK Black Market to Pocket £1M+ from Joshua-Fury Bout, BGC 2026",
+    excerpt: "Unlicensed betting operators expected to handle over £1M in UK wagers on Joshua-Fury fight, BGC warns.",
+    content: `The Betting and Gaming Council has flagged significant illegal wagering on the Joshua versus Fury heavyweight boxing match, projecting that unlicensed operators could accept more than £1 million in bets from UK consumers.
+
+The warning reflects a persistent pattern on marquee sporting events, where black-market operators undercut licensed sportsbooks on odds, promotional offers, or account friction. Major boxing matches, football tournaments, and other high-profile sports consistently generate substantial illegal wagering volume in jurisdictions with active regulatory oversight.
+
+For UK-licensed operators, the black-market leakage on events like Joshua-Fury represents lost revenue and reduced ability to capture player value during peak interest periods. The gap also highlights ongoing enforcement challenges, as unlicensed platforms increasingly operate via offshore infrastructure and cryptocurrency payment rails.
+
+The BGC's warning underscores why UK operators have pushed for stricter affordability controls and marketing restrictions on legal platforms—arguing that consumer-facing regulations disadvantage licensed operators against the unregulated alternatives that face no comparable constraints.`,
+    featuredImage: "/images/articles/joshua-fury-illegal-bets-uk-bgc-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t14766", label: "black market gambling", slug: "black-market-gambling" },
+      { id: "t14767", label: "UK", slug: "uk" },
+      { id: "t14768", label: "boxing", slug: "boxing" },
+      { id: "t14769", label: "illegal wagering", slug: "illegal-wagering" },
+      { id: "t14770", label: "consumer protection", slug: "consumer-protection" },
+      { id: "t14771", label: "BGC", slug: "bgc" },
+      { id: "t14772", label: "enforcement", slug: "enforcement" },
+      { id: "t14773", label: "major events", slug: "major-events" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "UK Black Market to Pocket £1M+ from Joshua-Fury Bout, BGC 2026 | iGaming Pulse",
+    metaDescription: "Unlicensed betting operators expected to handle over £1M in UK wagers on Joshua-Fury fight, BGC warns.",
+    likes: 14,
+    comments: [],
+  },
+
+  {
+    id: "1902",
+    slug: "ufc-fighters-indicted-fight-rigging-gambling-2026",
+    language: "en",
+    translationGroupId: "tg-1902",
+    title: "Former UFC Fighters Indicted in Fight-Rigging, Illegal Betting Scheme 2026",
+    excerpt: "Former UFC fighters and trainer face federal charges for rigging fights and bribing judges in illegal gambling conspiracy.",
+    content: `Federal prosecutors have indicted multiple former Ultimate Fighting Championship fighters and a trainer for allegedly rigging fights and bribing UFC judges as part of an illegal gambling scheme, according to documents unsealed December 10.
+
+The indictment alleges that the conspirators coordinated to fix fight outcomes, then placed bets or facilitated wagers based on foreknowledge of predetermined results. The scheme involved attempts to corrupt judges and officials responsible for scoring bouts.
+
+The case illustrates a persistent vulnerability in sports integrity: coordinated corruption networks that weaponize insider knowledge to gain unfair advantage in gambling markets. While the UFC has implemented monitoring protocols and worked with law enforcement, the indictment demonstrates that sophisticated schemes can still penetrate even heavily scrutinized professional sports.
+
+For regulated sportsbooks, the case reinforces the importance of integrity monitoring infrastructure and suspicious activity reporting. Sudden, unusual wagering patterns on UFC events—or dramatic shifts in betting consensus before announced outcomes—can signal insider corruption and prompt investigation.`,
+    featuredImage: "/images/articles/ufc-fighters-indicted-fight-rigging-gambling-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t14774", label: "fight-rigging", slug: "fight-rigging" },
+      { id: "t14775", label: "UFC", slug: "ufc" },
+      { id: "t14776", label: "gambling scheme", slug: "gambling-scheme" },
+      { id: "t14777", label: "sports corruption", slug: "sports-corruption" },
+      { id: "t14778", label: "indictment", slug: "indictment" },
+      { id: "t14779", label: "illegal gambling", slug: "illegal-gambling" },
+      { id: "t14780", label: "bribery", slug: "bribery" },
+      { id: "t14781", label: "integrity", slug: "integrity" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Former UFC Fighters Indicted in Fight-Rigging, Illegal Betting Scheme 2026 | iGaming Pulse",
+    metaDescription: "Former UFC fighters and trainer face federal charges for rigging fights and bribing judges in illegal gambling conspiracy.",
+    likes: 25,
+    comments: [],
+  },
+
+  {
+    id: "1903",
+    slug: "mike-tyson-defeats-gambling-lawsuit-2026",
+    language: "en",
+    translationGroupId: "tg-1903",
+    title: "Mike Tyson Defeats $1.6M Gambling Sponsor Breach-of-Contract Suit 2026",
+    excerpt: "Mike Tyson wins London court battle against gambling sponsor Medier Ltd over alleged contract breach.",
+    content: `Mike Tyson has prevailed in a London courtroom against a £1.6 million breach-of-contract lawsuit brought by Cyprus-registered Medier Ltd, a gambling promotion company that alleged Tyson failed to meet promotional obligations under their sponsorship agreement.
+
+The dispute centered on Medier Ltd's claims that Tyson breached contractual terms related to gambling promotion activities. The London court's ruling in Tyson's favor resolves the dispute without the former boxer being held liable for the claimed damages.
+
+The case underscores ongoing tensions in gaming sponsorships involving high-profile talent. Celebrity endorsement deals in the gambling sector often include specific deliverables—social media content, appearances, event participation—that can become contentious when parties disagree on fulfillment or scope.
+
+For operators and sponsors, the ruling reinforces the importance of precise contract language defining promotional expectations, compensation structures, and dispute resolution mechanisms. Ambiguity in endorsement agreements frequently leads to litigation, particularly when companies operating across multiple jurisdictions clash over interpretation of obligations.`,
+    featuredImage: "/images/articles/mike-tyson-defeats-gambling-lawsuit-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-12T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t14782", label: "Mike Tyson", slug: "mike-tyson" },
+      { id: "t14783", label: "breach of contract", slug: "breach-of-contract" },
+      { id: "t14784", label: "gambling sponsor", slug: "gambling-sponsor" },
+      { id: "t14785", label: "celebrity endorsement", slug: "celebrity-endorsement" },
+      { id: "t14786", label: "legal dispute", slug: "legal-dispute" },
+      { id: "t14787", label: "Medier Ltd", slug: "medier-ltd" },
+      { id: "t14788", label: "promotion", slug: "promotion" },
+      { id: "t14789", label: "Cyprus", slug: "cyprus" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Mike Tyson Defeats $1.6M Gambling Sponsor Breach-of-Contract Suit 2026 | iGaming Pulse",
+    metaDescription: "Mike Tyson wins London court battle against gambling sponsor Medier Ltd over alleged contract breach.",
+    likes: 9,
+    comments: [],
   }
 ];
 
