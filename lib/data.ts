@@ -97766,6 +97766,53 @@ The Nominet partnership thus represents an important efficiency gain for regulat
     metaDescription: "UK Gambling Commission's partnership with domain registry Nominet enables detection and reporting of unlicensed gambling operations at the infrastructure level.",
     likes: 14,
     comments: [],
+  },
+  {
+    id: "1991",
+    slug: "three-questions-vienna-gambling-operators-2026",
+    language: "en",
+    translationGroupId: "tg-1991",
+    title: "Three Questions Vienna Left for Gambling Operators",
+    excerpt: "The iGaming DACH Summit, Lottery CX Summit and AI in iGaming Summit put three operational questions on the table: how to judge player protection, what retail does better, and who owns a decision made with AI.",
+    content: `At Vienna's Eurostars Grand Hotel Wien on 3–4 December, [Eventus International](https://www.eventusnational.com) brought the iGaming DACH Summit, Lottery CX Summit and AI in iGaming Summit together under one programme. One of the more useful exercises started by taking something familiar away: the Lottery CX Summit asked participants to design a lottery without a single retail outlet. That thought experiment captures what made the Vienna programme useful. It made it harder to take existing practices for granted.
+
+## 1. Player protection: what changed after the intervention?
+
+At the iGaming DACH Summit, a panel moderated by [Michael Auer](https://www.linkedin.com/in/michael-auer-phd/) examined deposit limits, affordability checks and behavioural monitoring. The question for operators is what they measure after a risk flag. Counting messages sent or accounts restricted shows that a process ran. To assess whether it helped, an operator could track repeat high-risk activity over a defined period and report what it cannot see beyond its own platform.
+
+Five days after the summit ended, Austria's National Council approved an online gambling reform that includes cross-operator net deposit limits and a central exclusion register. That was a lower-house vote, not the launch of the new licensing market. It makes the measurement question more immediate: Austria will need to track both whether more play is taking place with licensed operators and whether gambling-related harm is falling. Those are separate outcomes.
+
+## 2. Lottery: what is the shop still there to do?
+
+The digital-only lottery was a workshop exercise. A separate panel looked at how shops, websites and apps could present the same jackpots consistently. Taken together, the two sessions suggest a practical test: give retail a specific job and measure whether it does that job better than the app. If its job is to help first-time players understand the product, for example, measure that rather than judging shops on ticket sales alone.
+
+## 3. AI: who can overturn the model's recommendation?
+
+The AI in iGaming Summit covered early intervention, algorithmic accountability and AI tools that carry out tasks across systems. That combination matters for operators: a model can flag changes in a player's behaviour, but someone still has to decide what happens next. A useful pilot starts with one workflow and names who can override the model, when they should do so and what record the organisation keeps of that decision.
+
+One way to carry Vienna into the next operating review: pick one intervention, one retail journey or one AI decision. Give it an owner and agree what evidence would make you change how it works.`,
+    featuredImage: "/images/articles/three-questions-vienna-gambling-operators-2026.jpg",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-15T08:30:00Z",
+    category: "conferences-events",
+    tags: [
+      { id: "t15575", label: "Eventus International", slug: "eventus-international" },
+      { id: "t15576", label: "iGaming DACH Summit", slug: "igaming-dach-summit" },
+      { id: "t15577", label: "player protection", slug: "player-protection" },
+      { id: "t15578", label: "AI in gambling", slug: "ai-in-gambling" },
+      { id: "t15579", label: "lottery retail", slug: "lottery-retail" },
+      { id: "t15580", label: "Austria gambling reform", slug: "austria-gambling-reform" },
+      { id: "t15581", label: "Vienna", slug: "vienna" },
+    ],
+    sourceName: null,
+    sourceUrl: null,
+    featured: true,
+    trending: true,
+    sponsored: false,
+    seoTitle: "Three Questions Vienna Left for Gambling Operators | iGaming Pulse",
+    metaDescription: "The iGaming DACH Summit, Lottery CX Summit and AI in iGaming Summit put three operational questions on the table at Eventus International's Vienna event.",
+    likes: 5,
+    comments: [],
   }
 ];
 
