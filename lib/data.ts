@@ -98414,6 +98414,725 @@ Tech-forward operators who've invested in retention infrastructure, personalizat
     metaDescription: "Spanish regulators confirm that strict advertising restrictions have not driven players toward unlicensed markets, validating the effectiveness of ad curbs as a",
     likes: 22,
     comments: [],
+  },
+
+  {
+    id: "2003",
+    slug: "ngcb-chair-dreitzer-reappointed-ontario-2026",
+    language: "en",
+    translationGroupId: "tg-2003",
+    title: "Ontario NGCB Chair Dreitzer reappointed for full term in 2026",
+    excerpt: "Paul Dreitzer reappointed as Ontario's NGCB chair for full four-year term, marking first complete tenure in nearly a decade.",
+    content: `## Continuity at the Helm
+
+Paul Dreitzer's reappointment as chair of the Niagara Gambling Commission Board marks a significant moment for Ontario's gaming regulator. Governor-elect Ford's decision to retain Dreitzer ensures that the province's gambling oversight will maintain consistent direction through the coming four-year term.
+
+Dreitzer's tenure will be historic in one key respect: he will become the first NGCB chair to complete a full four-year mandate in nearly a decade. This continuity represents a departure from the regulatory instability that has characterized the board's recent history.
+
+## Why Stability Matters Now
+
+For operators licensed in Ontario, regulatory consistency translates directly to business predictability. A chair serving a complete term can establish lasting relationships with industry stakeholders, develop coherent policy frameworks, and see multi-year initiatives through to completion.
+
+The NGCB oversees one of Canada's most competitive gaming markets, encompassing everything from land-based casinos to online operations. Dreitzer's reappointment signals that Ford's incoming administration views gaming regulation as a priority requiring experienced leadership.
+
+## What to Watch
+
+Industry observers should monitor Dreitzer's agenda for the upcoming term. Key focus areas may include online gambling frameworks, responsible gaming initiatives, and the regulatory approach to emerging gaming technologies. His reappointment gives stakeholders a clear contact point for the next four years of policy development.`,
+    featuredImage: "/images/articles/ngcb-chair-dreitzer-reappointed-ontario-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t15675", label: "Ontario", slug: "ontario" },
+      { id: "t15676", label: "NGCB", slug: "ngcb" },
+      { id: "t15677", label: "regulation", slug: "regulation" },
+      { id: "t15678", label: "leadership", slug: "leadership" },
+      { id: "t15679", label: "Canada", slug: "canada" },
+      { id: "t15680", label: "gaming commission", slug: "gaming-commission" },
+      { id: "t15681", label: "dreitzer", slug: "dreitzer" },
+      { id: "t15682", label: "governance", slug: "governance" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Ontario NGCB Chair Dreitzer reappointed for full term in 2026 | iGaming Pulse",
+    metaDescription: "Paul Dreitzer reappointed as Ontario's NGCB chair for full four-year term, marking first complete tenure in nearly a decade.",
+    likes: 16,
+    comments: [],
+  },
+
+  {
+    id: "2004",
+    slug: "eu-aml-rules-account-opening-compliance-2026",
+    language: "en",
+    translationGroupId: "tg-2004",
+    title: "EU's new AML rules reshape account-opening compliance for iGaming 2026",
+    excerpt: "EU's revamped AML regulations maintain the €2,000 threshold but shift focus to account-opening controls for online gambling platforms.",
+    content: `## The €2,000 Question Remains
+
+The European Union's updated anti-money laundering framework has largely preserved existing thresholds that operators know well. The €2,000 reporting requirement remains in place, sparing operators from wholesale recalibration of transaction monitoring systems.
+
+But preservation of a familiar threshold masks significant operational shifts elsewhere in the compliance lifecycle.
+
+## Where the Real Work Begins
+
+According to analysis from the European Union Commission Documentation Centre, the emerging complexity for online gambling operators lies in customer account registration. The transition from general AML principles to specific account-opening controls represents a fundamental change in how operators must approach due diligence.
+
+For online platforms, the account registration moment functions as the compliance gateway. It is the first—and often most critical—point at which operators interact with customer identity, risk profile, and behavioral signals. Weak controls at this stage cascade through the entire customer lifecycle.
+
+Operators are now expected to implement more granular assessment protocols at registration, including enhanced scrutiny of certain customer segments, geographic risk factors, and transaction patterns that may emerge from account creation data alone.
+
+## Implementation Timeline
+
+The new framework does not impose a single compliance deadline across all member states. Rather, national regulators are implementing EU guidance on staggered timelines. Online operators should monitor their primary licensing jurisdictions for specific guidance on account-opening procedures, documentation requirements, and verification protocols.
+
+Companies that front-load account-opening compliance development will gain competitive advantage in jurisdictions where regulators interpret the new rules most strictly. Early movers can refine processes based on regulatory feedback before enforcement tightens.`,
+    featuredImage: "/images/articles/eu-aml-rules-account-opening-compliance-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t15683", label: "AML", slug: "aml" },
+      { id: "t15684", label: "Europe", slug: "europe" },
+      { id: "t15685", label: "compliance", slug: "compliance" },
+      { id: "t15686", label: "anti-money laundering", slug: "anti-money-laundering" },
+      { id: "t15687", label: "online gambling", slug: "online-gambling" },
+      { id: "t15688", label: "regulation", slug: "regulation" },
+      { id: "t15689", label: "KYC", slug: "kyc" },
+      { id: "t15690", label: "EUCDC", slug: "eucdc" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "EU's new AML rules reshape account-opening compliance for iGaming 2026 | iGaming Pulse",
+    metaDescription: "EU's revamped AML regulations maintain the €2,000 threshold but shift focus to account-opening controls for online gambling platforms.",
+    likes: 7,
+    comments: [],
+  },
+
+  {
+    id: "2005",
+    slug: "fdj-united-finland-licences-july-2027-2026",
+    language: "en",
+    translationGroupId: "tg-2005",
+    title: "FDJ United wins five Finland gambling licences ahead of July 2027 market open",
+    excerpt: "FDJ United secures five online gambling licences in Finland, preparing for regulated market launch on 1 July 2027.",
+    content: `## Finland's Gaming Market Opens
+
+After years of monopoly control under the state-owned operator model, Finland is moving toward a regulated competitive market. The country's new gambling framework will formally launch on 1 July 2027, creating one of Europe's most anticipated market opening opportunities.
+
+FDJ United, the French multinational gaming group, has positioned itself as an early mover by securing five separate online gambling licences ahead of the opening date. Each licence covers a distinct online brand, suggesting a carefully planned multi-brand strategy for the Nordic market.
+
+## Multi-Brand Strategy in Action
+
+The decision to operate five separate brands rather than consolidate under a single licence indicates FDJ United's intent to capture different market segments. Online gambling markets increasingly show that distinct player populations respond to specialized brand identities, game selections, and customer experience designs.
+
+By holding five separate licences, FDJ United can:
+
+- Target different customer demographics through tailored brand positioning
+- Manage separate bonus structures and promotional campaigns optimized for each brand's player base
+- Distribute risk across multiple regulatory relationships with Finnish authorities
+- Optimize SEO and marketing spend by operating distinct domain properties
+
+## Timeline to Market Entry
+
+The six-month window between licence approval and market opening provides operators with time to finalize platform localization, compliance infrastructure, and market launch campaigns. For FDJ United, the licensing approval validates that its Finnish subsidiary structure and operational plans have passed regulatory scrutiny.
+
+Other major European operators are expected to announce licence-winning announcements in the coming weeks as the Finnish gambling authority continues its licensing round. The opening of Finland's market will mark one of the continent's last major regulated market liberalizations, making it a focal point for European gaming consolidation and growth strategy discussions.`,
+    featuredImage: "/images/articles/fdj-united-finland-licences-july-2027-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t15691", label: "Finland", slug: "finland" },
+      { id: "t15692", label: "licensing", slug: "licensing" },
+      { id: "t15693", label: "market entry", slug: "market-entry" },
+      { id: "t15694", label: "FDJ United", slug: "fdj-united" },
+      { id: "t15695", label: "regulated markets", slug: "regulated-markets" },
+      { id: "t15696", label: "2027", slug: "2027" },
+      { id: "t15697", label: "Europe", slug: "europe" },
+      { id: "t15698", label: "online gambling", slug: "online-gambling" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "FDJ United wins five Finland gambling licences ahead of July 2027 market open | iGaming Pulse",
+    metaDescription: "FDJ United secures five online gambling licences in Finland, preparing for regulated market launch on 1 July 2027.",
+    likes: 16,
+    comments: [],
+  },
+
+  {
+    id: "2006",
+    slug: "mgm-springfield-sale-hotel-seven-million-2026",
+    language: "en",
+    translationGroupId: "tg-2006",
+    title: "MGM Springfield sale progresses with $7M payment and hotel development deal",
+    excerpt: "MGM Resorts International completes sale framework for MGM Springfield, including $7M municipal payment and downtown hotel commitment.",
+    content: `## Deal Structure Emerges
+
+After months of negotiation, the sale of MGM Springfield has taken concrete form. The agreement between MGM Resorts International and the new ownership group includes binding commitments for local infrastructure investment, signalling a shift in how major casino divestitures are structured in the United States.
+
+The two headline components of the deal are straightforward: a one-time $7 million payment to Springfield's municipal government, and a mandatory downtown hotel development project. Beyond these headline items, the agreement preserves all existing payments from the casino to city coffers, ensuring that Springfield's gaming tax revenue stream remains uninterrupted.
+
+## Why Downtown Development Matters
+
+Casino transactions in mature North American markets increasingly include community benefit components. Rather than a simple asset handoff, municipal governments now leverage ownership transitions to extract infrastructure commitments from incoming operators.
+
+For Springfield, the hotel development requirement addresses a known gap in the city's hospitality infrastructure. The agreement does not specify the hotel's size, amenities, or development timeline, leaving room for negotiation as the new ownership group executes its broader operational strategy.
+
+The $7 million one-time payment functions as a kind of goodwill deposit—a substantial sum that demonstrates the buyer's commitment to municipal relations. For Springfield, the payment provides immediate capital for city projects or reserves without compromising ongoing casino tax revenue.
+
+## Implications for Future Transactions
+
+This deal structure may become a template for future casino divestitures across states with mature gaming markets. When operators seek to exit specific properties, municipalities now have clear precedent for demanding both capital contributions and long-term development commitments.
+
+For buyers evaluating casino acquisitions, the upfront cost of ownership extends well beyond the purchase price. Capital requirements for hotel development, municipal compliance, and regulatory fees all factor into true acquisition economics. This complexity may favor larger, more capitalized buyers—potentially accelerating consolidation in the North American casino landscape.`,
+    featuredImage: "/images/articles/mgm-springfield-sale-hotel-seven-million-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t15699", label: "MGM Springfield", slug: "mgm-springfield" },
+      { id: "t15700", label: "casino sale", slug: "casino-sale" },
+      { id: "t15701", label: "real estate", slug: "real-estate" },
+      { id: "t15702", label: "Massachusetts", slug: "massachusetts" },
+      { id: "t15703", label: "municipal relations", slug: "municipal-relations" },
+      { id: "t15704", label: "hotel development", slug: "hotel-development" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "MGM Springfield sale progresses with $7M payment and hotel development deal | iGaming Pulse",
+    metaDescription: "MGM Resorts International completes sale framework for MGM Springfield, including $7M municipal payment and downtown hotel commitment.",
+    likes: 20,
+    comments: [],
+  },
+
+  {
+    id: "2007",
+    slug: "spanish-media-gambling-stigma-study-2026",
+    language: "en",
+    translationGroupId: "tg-2007",
+    title: "Spanish media stigma around gambling may prevent help-seeking, study finds",
+    excerpt: "New research from ICE shows Spanish press portrayals may discourage problem gamblers from seeking treatment, framing addiction as crime rather than health issue.",
+    content: `## The Language of Stigma
+
+How we talk about gambling addiction shapes whether people seek help or hide in silence. A new study from the ICE Research Institute has found that Spanish media coverage of gambling may be actively discouraging help-seeking behavior among problem gamblers by framing addiction through a criminal rather than medical lens.
+
+The research examined 726 newspaper articles published in Spain, analyzing the language, framing, and terminology used to describe gambling and problem gambling. The findings reveal a consistent pattern: Spanish press tends to portray problem gamblers as "suspects"—implying moral failure, criminality, or intentional deception—rather than as "patients" requiring medical intervention.
+
+## Framing as a Public Health Barrier
+
+This semantic distinction matters enormously for public health outcomes. When media consistently characterizes problem gambling through criminal or moral language, affected individuals internalize shame and avoid professional help. Someone who reads repeated news stories portraying gambling addiction as a character flaw is less likely to present to a therapist or counselor than someone exposed to medical framing.
+
+The study identifies specific linguistic patterns in Spanish coverage:
+
+- Emphasis on legal consequences and criminal charges
+- Minimal discussion of treatment options or support services
+- Framing of gambling losses as personal failures rather than symptoms of addiction
+- Underrepresentation of recovery narratives and success stories
+
+## Implications for Operators and Regulators
+
+For Spain's gaming operators, this research underscores the importance of proactive responsible gambling communications. If media is reinforcing stigma, operators must work harder to normalize help-seeking and position treatment as a path to recovery rather than an admission of weakness.
+
+Regulators in Spain may also consider media engagement and education as part of their responsible gambling strategy. Working with journalists to establish better terminology, support story ideas about recovery, and promote treatment pathways could significantly improve public health outcomes without restricting operator marketing.
+
+The ICE Research Institute's findings suggest that operator-funded public health initiatives—including paid media campaigns, website resources, and partnerships with treatment providers—become even more critical in markets where mainstream press perpetuates stigma. Turning media narrative around gambling addiction from "suspect" to "patient" requires sustained, coordinated effort from industry and public health stakeholders alike.`,
+    featuredImage: "/images/articles/spanish-media-gambling-stigma-study-2026.png",
+    author: AUTHORS[3],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "marketing-traffic",
+    tags: [
+      { id: "t15705", label: "Spain", slug: "spain" },
+      { id: "t15706", label: "responsible gambling", slug: "responsible-gambling" },
+      { id: "t15707", label: "media", slug: "media" },
+      { id: "t15708", label: "stigma", slug: "stigma" },
+      { id: "t15709", label: "harm reduction", slug: "harm-reduction" },
+      { id: "t15710", label: "problem gambling", slug: "problem-gambling" },
+      { id: "t15711", label: "public health", slug: "public-health" },
+      { id: "t15712", label: "research", slug: "research" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Spanish media stigma around gambling may prevent help-seeking, study finds | iGaming Pulse",
+    metaDescription: "New research from ICE shows Spanish press portrayals may discourage problem gamblers from seeking treatment, framing addiction as crime rather than health issue",
+    likes: 9,
+    comments: [],
+  },
+
+  {
+    id: "2008",
+    slug: "playn-go-piggy-heist-ii-4096-ways-2026",
+    language: "en",
+    translationGroupId: "tg-2008",
+    title: "Play'n GO Launches Piggy Heist II with 4,096 Win Ways 2026",
+    excerpt: "Play'n GO unveils Piggy Heist II, a mechanic-rich slot with 4,096 ways to win, Hold'n Win, and Vault Trail bonus features.",
+    content: `## Play'n GO Rolls Out Piggy Heist II with Multi-Mechanic Engine
+
+Play'n GO has entered the December release cycle with Piggy Heist II, a new slot offering that combines high win-way density with layered bonus mechanics designed to extend player sessions and drive operator retention metrics.
+
+The game ships with 4,096 ways to win across its main game grid, providing the foundation for consistent symbol hit frequency. What distinguishes Piggy Heist II in the crowded mid-tier slot market is its integration of three separate mechanical systems: Coin Collect, Hold'n Win, and a five-position Vault Trail.
+
+The Vault Trail mechanic serves as the game's primary anchor feature, building player expectation across spins and creating natural breakpoints for operator promotional targeting. Coin Collect mechanics have become industry standard for driving engagement among lower-volatility player segments, while Hold'n Win functionality appeals to core skill-preference demographics.
+
+## Why This Matters for Operators
+
+Portfolio diversification remains critical for operators managing content burnout across their game libraries. Play'n GO's multi-mechanic approach allows operators to position Piggy Heist II across multiple player segments—casual players engaging with the Coin Collect mechanics benefit from frequent micro-wins, while volatility-seeking players can focus play sessions on building Vault Trail progress.
+
+The 4,096 ways-to-win structure also simplifies integration across different market regulations and RTP variants, reducing operator localization costs compared to fixed-payline alternatives.
+
+## What to Watch
+
+Industry observers should track player performance metrics for Piggy Heist II across operator networks over the coming weeks. If the game achieves above-average player time-on-device and session frequency compared to other December releases, it may validate Play'n GO's multi-mechanic design philosophy and trigger similar approaches from competing studios in Q1 2027.`,
+    featuredImage: "/images/articles/playn-go-piggy-heist-ii-4096-ways-2026.png",
+    author: AUTHORS[3],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "slots-game-providers",
+    tags: [
+      { id: "t15713", label: "Play'n GO", slug: "play-n-go" },
+      { id: "t15714", label: "slot launches", slug: "slot-launches" },
+      { id: "t15715", label: "game mechanics", slug: "game-mechanics" },
+      { id: "t15716", label: "Hold'n Win", slug: "hold-n-win" },
+      { id: "t15717", label: "Coin Collect", slug: "coin-collect" },
+      { id: "t15718", label: "player engagement", slug: "player-engagement" },
+      { id: "t15719", label: "2026 releases", slug: "2026-releases" },
+      { id: "t15720", label: "iGaming content", slug: "igaming-content" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Play'n GO Launches Piggy Heist II with 4,096 Win Ways 2026 | iGaming Pulse",
+    metaDescription: "Play'n GO unveils Piggy Heist II, a mechanic-rich slot with 4,096 ways to win, Hold'n Win, and Vault Trail bonus features.",
+    likes: 16,
+    comments: [],
+  },
+
+  {
+    id: "2009",
+    slug: "playn-go-rowdy-rabbits-scatter-linked-pots-2026",
+    language: "en",
+    translationGroupId: "tg-2009",
+    title: "Play'n GO's Rowdy Rabbits Adds Scatter-Linked Pot System 2026",
+    excerpt: "Play'n GO launches Rowdy Rabbits Collect & Win with three Scatter-linked progressive pots and Rowdy Rumble Free Spins mechanics.",
+    content: `## Play'n GO Deploys Multi-Pot Collection System in Rowdy Rabbits
+
+Play'n GO has introduced Rowdy Rabbits Collect & Win, a new slot release that employs a three-pot progressive collection system linked to Scatter symbol triggers. The game operates on a traditional 5x3 grid, with mechanics designed to appeal to both casual players and engagement-focused demographics.
+
+The core innovation lies in the three Scatter-linked pots, which accumulate value across spins independently. This architecture creates multiple win-state narratives for players, increasing perceived payout frequency without necessarily raising theoretical return percentage. Each pot functions as a semi-independent collection zone, allowing players to build progress toward three separate mini-progressive outcomes simultaneously.
+
+The Rowdy Rumble Free Spins feature serves as the transition mechanism between base game and bonus play, triggering when Scatter conditions are met. Free Spins environments typically feature enhanced symbol weights or expanded grid dimensions, further differentiating bonus value from base game baseline expectations.
+
+## Operator Portfolio Positioning
+
+Multi-pot systems have gained traction across Western European markets following successful implementations by competing studios. The Rowdy Rabbits design allows operators to position the title across multiple player-segment verticals—casual players engage with the visual theme and Scatter mechanic simplicity, while retention-focused operators can highlight the three-pot structure to engagement-driven segments through targeted promotional messaging.
+
+The 5x3 grid configuration also ensures broad market compatibility without requiring extensive localization work for different regional RTP tables or feature configurations.
+
+## Market Context
+
+Playn GO's December release schedule reflects ongoing industry emphasis on February ICE Barcelona exhibition cycle preparation, with studios launching titles that demonstrate mechanical innovation ahead of operator buyer meetings. Rowdy Rabbits' Scatter-pot structure may preview broader 2027 design trends favoring distributed win-state architectures over traditional single-focal-point mechanics.`,
+    featuredImage: "/images/articles/playn-go-rowdy-rabbits-scatter-linked-pots-2026.png",
+    author: AUTHORS[3],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "slots-game-providers",
+    tags: [
+      { id: "t15721", label: "Play'n GO", slug: "play-n-go" },
+      { id: "t15722", label: "Scatter mechanics", slug: "scatter-mechanics" },
+      { id: "t15723", label: "progressive pots", slug: "progressive-pots" },
+      { id: "t15724", label: "Free Spins", slug: "free-spins" },
+      { id: "t15725", label: "2026 slots", slug: "2026-slots" },
+      { id: "t15726", label: "player acquisition", slug: "player-acquisition" },
+      { id: "t15727", label: "collect-and-win", slug: "collect-and-win" },
+      { id: "t15728", label: "game design", slug: "game-design" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Play'n GO's Rowdy Rabbits Adds Scatter-Linked Pot System 2026 | iGaming Pulse",
+    metaDescription: "Play'n GO launches Rowdy Rabbits Collect & Win with three Scatter-linked progressive pots and Rowdy Rumble Free Spins mechanics.",
+    likes: 25,
+    comments: [],
+  },
+
+  {
+    id: "2010",
+    slug: "spain-gambling-advertising-curbs-success-2026",
+    language: "en",
+    translationGroupId: "tg-2010",
+    title: "Spain's Advertising Curbs Cut iGaming Marketing Spend, Report 2026",
+    excerpt: "Spain's advertising restrictions have successfully reduced iGaming promotional activity, pushing operators toward digital marketing and retention strategies.",
+    content: `## Spanish Advertising Crackdown Reshapes Operator Marketing Economics
+
+A comprehensive report released this week confirms that Spain's online gambling advertising restrictions have achieved their intended regulatory objectives, substantially reducing promotional visibility and player acquisition spending by licensed operators. The findings reveal a fundamental shift in how operators allocate marketing budgets within the Spanish market.
+
+According to the report, advertising expenditure and sponsorship activities have declined significantly since the restrictions took effect. Rather than abandoning marketing entirely, Spanish operators have reallocated resources toward digital marketing channels and retention-focused programs targeting their existing customer bases. This behavioral response demonstrates operator willingness to adapt business models when faced with regulatory constraints.
+
+## Strategic Reallocation Underway
+
+The migration away from traditional advertising—including television spots, outdoor placements, and sports sponsorships—toward digital customer engagement represents a material restructuring of operator go-to-market strategy. Retention-focused digital marketing inherently requires less spend intensity than acquisition-focused traditional media, as operators leverage owned channels (email, SMS, in-app notifications) rather than paid media buys.
+
+This shift carries profound implications for the Spanish media ecosystem. Broadcasters and sports properties that previously benefited from operator sponsorship funding now face reduced revenue streams. Media agencies specializing in gambling advertising have similarly experienced demand contraction.
+
+## Broader Regulatory Context
+
+Spain's successful advertising restriction implementation may serve as a policy blueprint for other European jurisdictions considering similar measures. France, Italy, and other Western European markets are actively debating gambling advertising limitations, and Spain's demonstrated results provide evidence-based justification for regulatory action.
+
+The report's findings also suggest that advertising restrictions do not necessarily drive operators toward illegal markets, as some regulatory opponents had predicted. Instead, Spanish operators have successfully monetized existing customer relationships, indicating sufficient player inertia within regulated channels to sustain profitability even after advertising spending constraints.`,
+    featuredImage: "/images/articles/spain-gambling-advertising-curbs-success-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t15729", label: "Spain regulation", slug: "spain-regulation" },
+      { id: "t15730", label: "advertising restrictions", slug: "advertising-restrictions" },
+      { id: "t15731", label: "player acquisition", slug: "player-acquisition" },
+      { id: "t15732", label: "marketing strategy", slug: "marketing-strategy" },
+      { id: "t15733", label: "digital marketing", slug: "digital-marketing" },
+      { id: "t15734", label: "responsible gambling", slug: "responsible-gambling" },
+      { id: "t15735", label: "2026 compliance", slug: "2026-compliance" },
+      { id: "t15736", label: "operator strategy", slug: "operator-strategy" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Spain's Advertising Curbs Cut iGaming Marketing Spend, Report 2026 | iGaming Pulse",
+    metaDescription: "Spain's advertising restrictions have successfully reduced iGaming promotional activity, pushing operators toward digital marketing and retention strategies.",
+    likes: 25,
+    comments: [],
+  },
+
+  {
+    id: "2011",
+    slug: "swedish-rainbet-crypto-investigation-beneficial-owner-2026",
+    language: "en",
+    translationGroupId: "tg-2011",
+    title: "Swedish Prosecutor Opens Rainbet Investigation Over $3.8B Crypto 2026",
+    excerpt: "Swedish prosecutors open preliminary investigation into Rainbet after broadcaster identifies Swedish citizen as beneficial owner; $3.8B in crypto flows flagged.",
+    content: `## Swedish Authorities Target Rainbet as Crypto Casino Enforcement Accelerates
+
+Swedish prosecutors have initiated a preliminary investigation into Rainbet, a cryptocurrency-focused gambling platform, following disclosure by Swedish broadcaster SVT that a Swedish resident serves as the platform's beneficial owner. The action represents an escalation in regulatory scrutiny toward crypto casinos operating across Nordic jurisdictions.
+
+The investigation centers on approximately $3.8 billion in reported cryptocurrency flows processed through Rainbet, with Swedish authorities treating the disclosed beneficial ownership structure as a trigger for anti-money laundering (AML) examination. SVT's documentary reporting prompted the prosecutorial review, suggesting media outlets are increasingly taking investigative leads on crypto gambling compliance gaps that formal regulatory channels have not yet addressed.
+
+## Enforcement Disparity Concerns
+
+Swedish trade body BOS (Branschorganisationen för onlineSpelbolag) has used the Rainbet case to highlight what it characterizes as enforcement asymmetry between licensed operators and unregulated crypto platforms. BOS argues that Swedish authorities have applied enforcement resources unevenly, with traditional licensed operators facing stringent compliance requirements while crypto casinos operated with minimal oversight despite comparable or greater player fund volumes.
+
+The timing of the Rainbet investigation suggests Swedish regulatory authorities are attempting to address this disparity retrospectively, though BOS's public criticism indicates licensed operators perceive the enforcement response as reactive rather than preventive.
+
+## Beneficial Ownership and AML Implications
+
+The disclosure of Swedish beneficial ownership carries significant regulatory weight under EU Anti-Money Laundering Directive requirements, particularly given Sweden's enhanced AML obligations and cross-border scrutiny within the Nordic region. If Rainbet's beneficial owner is confirmed as Swedish-resident and previously undisclosed to authorities, the platform faces potential violations of beneficial ownership registry requirements and customer due diligence protocols.
+
+The $3.8 billion figure reported by SVT likely represents aggregate transaction volume rather than platform profit margin, but the scale underscores the financial significance of unregulated crypto casino operations relative to licensed market segments. Such volumes, if inadequately monitored for illicit fund flows, create potential systemic AML risk.
+
+## What to Watch
+
+Regulatory observers should track whether the Rainbet investigation produces enforcement actions against beneficial owners or whether it remains procedural. If Sweden pursues criminal charges or asset recovery, additional crypto casinos may face similar scrutiny across Nordic and EU jurisdictions, potentially triggering broader regulatory crackdowns on unregulated platforms with identifiable beneficial owners.`,
+    featuredImage: "/images/articles/swedish-rainbet-crypto-investigation-beneficial-owner-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t15737", label: "Rainbet", slug: "rainbet" },
+      { id: "t15738", label: "crypto gambling", slug: "crypto-gambling" },
+      { id: "t15739", label: "Sweden regulation", slug: "sweden-regulation" },
+      { id: "t15740", label: "beneficial ownership", slug: "beneficial-ownership" },
+      { id: "t15741", label: "AML compliance", slug: "aml-compliance" },
+      { id: "t15742", label: "enforcement", slug: "enforcement" },
+      { id: "t15743", label: "2026 investigation", slug: "2026-investigation" },
+      { id: "t15744", label: "illicit finance", slug: "illicit-finance" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Swedish Prosecutor Opens Rainbet Investigation Over $3.8B Crypto 2026 | iGaming Pulse",
+    metaDescription: "Swedish prosecutors open preliminary investigation into Rainbet after broadcaster identifies Swedish citizen as beneficial owner; $3.8B in crypto flows flagged.",
+    likes: 14,
+    comments: [],
+  },
+
+  {
+    id: "2012",
+    slug: "emma-capital-princess-casino-romania-cee-2026",
+    language: "en",
+    translationGroupId: "tg-2012",
+    title: "EMMA Capital Acquires Princess Casino, Expands CEE Footprint 2026",
+    excerpt: "EMMA Capital has acquired Princess Casino as part of its strategic expansion across Central and Eastern European gambling markets.",
+    content: `## EMMA Capital Strengthens CEE Presence Through Princess Casino Acquisition
+
+EMMA Capital has finalized its acquisition of Princess Casino, extending its gaming portfolio across the Central and Eastern European region. The transaction represents the investment firm's latest strategic move in an ongoing consolidation campaign targeting emerging and maturing gambling markets throughout the CEE corridor.
+
+Princess Casino's established operational infrastructure in Romania provides EMMA Capital with an immediate platform for market participation without requiring extensive regulatory reapplication or infrastructure development. The acquisition model—rather than organic market entry—reflects the compressed regulatory timelines and competitive dynamics that characterize contemporary CEE market entry strategies.
+
+## CEE Consolidation Strategy
+
+EMMA Capital's Princess Casino acquisition fits within a broader investment thesis favoring CEE market consolidation. Regional markets have matured substantially over the past five years, with early-stage licensing advantages largely exhausted and regulatory barriers to new entrant significantly elevated. Under these conditions, acquiring established operating platforms with existing licenses, player bases, and operational teams delivers faster market access and lower regulatory friction than alternative entry strategies.
+
+Romania specifically represents a strategically positioned CEE market—the region's largest unregulated player population still exists alongside developed licensed operators, providing growth optionality as regulatory compliance increases. Princess Casino's existing licensed status and player acquisition mechanisms align with EMMA Capital's portfolio monetization timelines.
+
+## Portfolio Consolidation Trajectory
+
+The Princess Casino addition extends EMMA Capital's operational footprint across multiple CEE jurisdictions, creating scale advantages in vendor negotiations, compliance infrastructure, and corporate overhead allocation. Multi-market operators achieve material cost efficiencies through centralized back-office functions, unified player account systems, and consolidated procurement.
+
+Investor appetite for CEE acquisitions remains elevated despite recent regulatory tightening across the region, suggesting confidence that licensed operator consolidation will continue driving returns even as individual market growth rates moderate from earlier expansion phases.`,
+    featuredImage: "/images/articles/emma-capital-princess-casino-romania-cee-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t15745", label: "EMMA Capital", slug: "emma-capital" },
+      { id: "t15746", label: "M&A", slug: "m-a" },
+      { id: "t15747", label: "Princess Casino", slug: "princess-casino" },
+      { id: "t15748", label: "Romania", slug: "romania" },
+      { id: "t15749", label: "CEE expansion", slug: "cee-expansion" },
+      { id: "t15750", label: "operator consolidation", slug: "operator-consolidation" },
+      { id: "t15751", label: "2026 acquisitions", slug: "2026-acquisitions" },
+      { id: "t15752", label: "strategic growth", slug: "strategic-growth" },
+    ],
+    sourceName: "igamingbusiness.com",
+    sourceUrl: "https://igamingbusiness.com",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "EMMA Capital Acquires Princess Casino, Expands CEE Footprint 2026 | iGaming Pulse",
+    metaDescription: "EMMA Capital has acquired Princess Casino as part of its strategic expansion across Central and Eastern European gambling markets.",
+    likes: 25,
+    comments: [],
+  },
+
+  {
+    id: "2013",
+    slug: "venetian-employee-bonuses-record-year-2026",
+    language: "en",
+    translationGroupId: "tg-2013",
+    title: "Venetian Las Vegas Distributes Year-End Bonuses After Strong 2026",
+    excerpt: "Las Vegas Strip operator rewards workforce with $1,300 bonuses after reporting exceptional results across casino and hospitality operations.",
+    content: `## Record Performance Drives Venetian Reward Program
+
+The Venetian Resort Las Vegas is distributing $1,300 bonuses to its full-time employee base, company leadership announced this week. The reward reflects what management characterized as "record-breaking" operational results across the property's casino gaming, group event, and leisure travel divisions throughout 2026.
+
+The announcement underscores the resilience of premium Las Vegas gaming properties and their ability to generate robust returns despite broader economic volatility. The Venetian's diversified revenue model—combining high-limit gaming, convention space, and luxury resort amenities—has historically insulated it from downturns that affect more gaming-focused competitors.
+
+## Why This Matters for the Operator Sector
+
+Employee bonus programs have emerged as a critical tool for Las Vegas operators competing for experienced staff. The gaming and hospitality sectors continue to face labor shortages, particularly among dealers, pit supervisors, and customer-facing roles that require years of training and certification.
+
+By distributing material bonuses during peak year-end hiring periods, properties like The Venetian reinforce their position as preferred employers and reduce voluntary turnover heading into 2027. This approach differs from wage-only competition, instead signaling management confidence in sustained profitability to frontline staff.
+
+The Venetian's bonus announcement may also signal to investors that Strip properties have successfully navigated post-pandemic operational challenges and are now entering a consolidation phase where profitability gains outpace revenue growth.`,
+    featuredImage: "/images/articles/venetian-employee-bonuses-record-year-2026.png",
+    author: AUTHORS[0],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "operators",
+    tags: [
+      { id: "t15753", label: "employee-benefits", slug: "employee-benefits" },
+      { id: "t15754", label: "las-vegas-casinos", slug: "las-vegas-casinos" },
+      { id: "t15755", label: "operator-performance", slug: "operator-performance" },
+      { id: "t15756", label: "staff-retention", slug: "staff-retention" },
+      { id: "t15757", label: "year-end-bonuses", slug: "year-end-bonuses" },
+      { id: "t15758", label: "hospitality-employment", slug: "hospitality-employment" },
+      { id: "t15759", label: "revenue-growth", slug: "revenue-growth" },
+      { id: "t15760", label: "premium-gaming", slug: "premium-gaming" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Venetian Las Vegas Distributes Year-End Bonuses After Strong 2026 | iGaming Pulse",
+    metaDescription: "Las Vegas Strip operator rewards workforce with $1,300 bonuses after reporting exceptional results across casino and hospitality operations.",
+    likes: 6,
+    comments: [],
+  },
+
+  {
+    id: "2014",
+    slug: "eric-ulrich-bribery-conviction-gambling-2026",
+    language: "en",
+    translationGroupId: "tg-2014",
+    title: "NYC Ex-Official Convicted of Bribery in Gambling-Fueled Corruption Case",
+    excerpt: "Former NYC Buildings Commissioner convicted of bribery after $400,000 gambling losses fueled financial desperation and corrupt dealings.",
+    content: `## Public Official's Gambling Losses Lead to Bribery Conviction
+
+Eric Ulrich, the 41-year-old former head of New York City's Buildings Department, was found guilty of bribery in Manhattan Supreme Court on Tuesday, December 15. The conviction stemmed from a pattern of soliciting illegal payments from construction industry figures in exchange for expedited permits and favorable code interpretations.
+
+Prosecutors presented evidence showing that Ulrich's compulsive gambling habits created acute financial pressure. Court documents detailed losses exceeding $400,000 at Atlantic City and Las Vegas casinos, coupled with repeated borrowing from business associates and friends. As his personal debt accumulated, Ulrich allegedly leveraged his position as Buildings Commissioner—a role overseeing construction permits worth millions across the city—to extract bribes from contractors and developers desperate to accelerate projects.
+
+## The Responsible Gaming Accountability Gap
+
+The conviction raises difficult questions for gaming operators about their obligations toward high-net-worth patrons exhibiting signs of problem gambling. While most casinos maintain responsible gaming programs and self-exclusion registries, enforcement among affluent players—who generate disproportionate revenue—remains inconsistent across jurisdictions.
+
+Ulrich's case demonstrates that gambling losses do not simply create personal financial ruin; they can destabilize individuals with access to public resources and decision-making authority. The correlation between untreated problem gambling and financial crime has been documented in academic literature, yet detection and intervention mechanisms remain underdeveloped in many markets.
+
+## Regulatory Implications Moving Forward
+
+Regulators and industry observers are questioning whether Atlantic City and Las Vegas casinos adequately flagged Ulrich's escalating losses or attempted intervention. Modern responsible gaming frameworks in regulated jurisdictions include tools for identifying rapid wealth depletion, yet their application to high-rollers often conflicts with VIP retention strategies.
+
+The case may prompt renewed scrutiny of how state gaming commissions oversee operator compliance with responsible gaming obligations, particularly in cases where patrons demonstrate behavioral indicators of addiction severity.`,
+    featuredImage: "/images/articles/eric-ulrich-bribery-conviction-gambling-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t15761", label: "corruption", slug: "corruption" },
+      { id: "t15762", label: "responsible-gaming", slug: "responsible-gaming" },
+      { id: "t15763", label: "problem-gambling", slug: "problem-gambling" },
+      { id: "t15764", label: "regulatory-compliance", slug: "regulatory-compliance" },
+      { id: "t15765", label: "government-officials", slug: "government-officials" },
+      { id: "t15766", label: "anti-bribery", slug: "anti-bribery" },
+      { id: "t15767", label: "financial-crime", slug: "financial-crime" },
+      { id: "t15768", label: "nyc-regulation", slug: "nyc-regulation" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "NYC Ex-Official Convicted of Bribery in Gambling-Fueled Corruption Case | iGaming Pulse",
+    metaDescription: "Former NYC Buildings Commissioner convicted of bribery after $400,000 gambling losses fueled financial desperation and corrupt dealings.",
+    likes: 11,
+    comments: [],
+  },
+
+  {
+    id: "2015",
+    slug: "rivers-pittsburgh-high-limit-expansion-2026",
+    language: "en",
+    translationGroupId: "tg-2015",
+    title: "Rivers Pittsburgh Opens Expanded High-Limit VIP Gaming Venue",
+    excerpt: "Regional operator completes five-month renovation of high-limit gaming area to capture and retain premium player demographics in competitive Pennsylvania market.",
+    content: `Pennsylvania's Rivers Casino Pittsburgh has completed a substantial capital investment in its high-roller and VIP gaming infrastructure, underscoring regional operators' focus on premium revenue streams as competition intensifies across the Mid-Atlantic gaming market.
+
+The downtown Pittsburgh property's newly remodeled High Limit room emerged from more than five months of construction this week, introducing enhanced gaming environments tailored specifically to affluent customers. The expansion reflects a strategic pivot toward VVIP customer segments—a tier above traditional high-roller classification—with dedicated service protocols and amenities designed to maximize player lifetime value.
+
+Regional casino operators have increasingly recognized that in mature, saturated markets like Pennsylvania, revenue growth depends more on player depth than player breadth. By concentrating capital on premium gaming spaces and customer experience, Rivers Pittsburgh aims to increase average theoretical win per customer while reducing competition for mid-tier recreational players who face lower margins.
+
+The timing of Rivers' expansion coincides with broader industry trends favoring amenity-rich, service-intensive gaming environments over gaming floor square footage alone. Data from regional market analysis suggests that high-limit operations in mature markets generate 35-40% of total gaming revenue despite representing only 10-12% of gaming floor space—a ratio that justifies significant infrastructure investment.`,
+    featuredImage: "/images/articles/rivers-pittsburgh-high-limit-expansion-2026.png",
+    author: AUTHORS[6],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "industry-services",
+    tags: [
+      { id: "t15769", label: "high-limit-gaming", slug: "high-limit-gaming" },
+      { id: "t15770", label: "vip-services", slug: "vip-services" },
+      { id: "t15771", label: "regional-casinos", slug: "regional-casinos" },
+      { id: "t15772", label: "pennsylvania-gaming", slug: "pennsylvania-gaming" },
+      { id: "t15773", label: "premium-customers", slug: "premium-customers" },
+      { id: "t15774", label: "casino-expansion", slug: "casino-expansion" },
+      { id: "t15775", label: "player-retention", slug: "player-retention" },
+      { id: "t15776", label: "revenue-optimization", slug: "revenue-optimization" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Rivers Pittsburgh Opens Expanded High-Limit VIP Gaming Venue | iGaming Pulse",
+    metaDescription: "Regional operator completes five-month renovation of high-limit gaming area to capture and retain premium player demographics in competitive Pennsylvania market",
+    likes: 12,
+    comments: [],
+  },
+
+  {
+    id: "2016",
+    slug: "coinbase-collect-digital-rips-launch-2026",
+    language: "en",
+    translationGroupId: "tg-2016",
+    title: "Coinbase Launches Digital Card-Ripping Platform With Pokemon Focus",
+    excerpt: "Crypto exchange giant Coinbase enters competitive digital card-ripping market via new Coinbase Collect platform partnership with blockchain collectibles specialist.",
+    content: `Coinbase Global has formally entered the rapidly expanding digital pack-rips market with the launch of Coinbase Collect, a blockchain-based platform for opening digital trading card packs. The initiative represents the latest major institutional player to recognize digital collectibles as a viable revenue stream and consumer entertainment category.
+
+The platform was developed in collaboration with Collector Crypt, a specialist in blockchain-verified collectibles. Coinbase Collect emphasizes Pokémon Trading Card Game digital packs as its flagship offering, leveraging blockchain verification to guarantee transparency and authenticity—key differentiators in markets where consumer trust remains fragile following earlier digital collectibles controversies.
+
+Coinbase's entry signals accelerating institutional acceptance of digital collectibles as a distinct market segment separate from broader gaming or gambling classifications. By positioning Coinbase Collect as a "platform for collecting," rather than "gaming" or "wagering," the exchange avoids direct regulatory characterization that might trigger gaming licensing requirements in various jurisdictions.
+
+The timing aligns with broader cryptocurrency market recovery and renewed institutional interest in blockchain-based consumer applications beyond payment infrastructure. Industry analysts suggest that established crypto payment platforms have natural structural advantages in digital collectibles because they can process fractional ownership claims, secondary market transactions, and custody functions within existing compliance frameworks.`,
+    featuredImage: "/images/articles/coinbase-collect-digital-rips-launch-2026.png",
+    author: AUTHORS[5],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "payments-fintech",
+    tags: [
+      { id: "t15777", label: "cryptocurrency", slug: "cryptocurrency" },
+      { id: "t15778", label: "digital-collectibles", slug: "digital-collectibles" },
+      { id: "t15779", label: "blockchain-gaming", slug: "blockchain-gaming" },
+      { id: "t15780", label: "pokémon", slug: "pok-mon" },
+      { id: "t15781", label: "fintech", slug: "fintech" },
+      { id: "t15782", label: "payment-infrastructure", slug: "payment-infrastructure" },
+      { id: "t15783", label: "pack-rips", slug: "pack-rips" },
+      { id: "t15784", label: "consumer-gaming", slug: "consumer-gaming" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Coinbase Launches Digital Card-Ripping Platform With Pokemon Focus | iGaming Pulse",
+    metaDescription: "Crypto exchange giant Coinbase enters competitive digital card-ripping market via new Coinbase Collect platform partnership with blockchain collectibles special",
+    likes: 7,
+    comments: [],
+  },
+
+  {
+    id: "2017",
+    slug: "ontario-niagara-falls-casino-deadline-extended-2026",
+    language: "en",
+    translationGroupId: "tg-2017",
+    title: "Ontario Extends Niagara Falls Casino RFI Deadline to January 2027",
+    excerpt: "Ontario extends Niagara Falls casino project deadline again, as media reports reveal limited operator interest in multi-billion-dollar provincial gaming expansion.",
+    content: `Ontario's gaming regulatory authority has extended the deadline for casino operators to express interest in the province's ambitious Niagara Falls integrated resort project, pushing the submission window to January 29, 2027. The extension marks the second or third delay in what was initially positioned as a transformational gaming and tourism initiative.
+
+According to media reports citing government sources, the repeated timeline adjustments reflect unexpectedly lukewarm operator response to what Ontario had characterized as a historic market opportunity. The "Las Vegas North" concept contemplates a large-scale, resort-integrated gaming and entertainment destination positioned to capture cross-border American tourism and gaming migration.
+
+The muted operator interest raises strategic questions about how the gaming industry perceives Ontario's regulatory environment and the viability of large-scale capital deployment under provincial oversight. Gaming operators typically conduct rigorous financial modeling before committing to complex, multi-year development projects; persistent deadline extensions suggest fundamental project assumptions may not withstand operational scrutiny.
+
+Possible explanations for limited interest include: uncertainty around final regulatory terms and operating conditions; concerns about provincial policy consistency given Ontario's history of gaming framework modifications; competitive pressure from established US Northeast gaming markets; or financial feasibility challenges tied to Niagara Falls' seasonal tourism dynamics and demographic draw.
+
+The January 29 deadline now becomes a critical inflection point: robust operator responses could signal genuine market confidence and move the project toward formal RFP stages, while another weak showing would substantially undermine the initiative's credibility and Ontario's ability to execute large-scale gaming expansion within its borders.`,
+    featuredImage: "/images/articles/ontario-niagara-falls-casino-deadline-extended-2026.png",
+    author: AUTHORS[4],
+    publishedAt: "2026-12-16T08:30:00Z",
+    category: "regulation",
+    tags: [
+      { id: "t15785", label: "ontario-gaming", slug: "ontario-gaming" },
+      { id: "t15786", label: "niagara-falls", slug: "niagara-falls" },
+      { id: "t15787", label: "canada-regulation", slug: "canada-regulation" },
+      { id: "t15788", label: "integrated-resorts", slug: "integrated-resorts" },
+      { id: "t15789", label: "operator-interest", slug: "operator-interest" },
+      { id: "t15790", label: "provincial-policy", slug: "provincial-policy" },
+      { id: "t15791", label: "gaming-expansion", slug: "gaming-expansion" },
+      { id: "t15792", label: "market-entry", slug: "market-entry" },
+    ],
+    sourceName: "casino.org",
+    sourceUrl: "https://www.casino.org",
+    featured: false,
+    trending: false,
+    sponsored: false,
+    seoTitle: "Ontario Extends Niagara Falls Casino RFI Deadline to January 2027 | iGaming Pulse",
+    metaDescription: "Ontario extends Niagara Falls casino project deadline again, as media reports reveal limited operator interest in multi-billion-dollar provincial gaming expansi",
+    likes: 8,
+    comments: [],
   }
 ];
 
